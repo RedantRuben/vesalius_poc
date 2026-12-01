@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import { AppCard, DetailRow } from '../app-ui';
 import {
   AgendaCaseDemo,
@@ -60,41 +62,44 @@ export function UrologyTriageDemo() {
 }
 
 export function UrologyAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={PAUL}
       visits={VISITS}
       urgentInitials="RE"
-      referrals="3 patiënten doorgestuurd naar een collega"
-      readyLabel="IPSS en plasdagboek ingevuld"
+      referrals={t("3 patiënten doorgestuurd naar een collega")}
+      readyLabel={t("IPSS en plasdagboek ingevuld")}
     />
   );
 }
 
 function BladderDiary() {
+  const t = useDemoText();
   return (
     <AppCard
       icon="clipboard-notes"
-      title="Plasdagboek · gemiddelde van 3 dagen"
-      action={<span className="text-[10.5px] font-medium text-[#949CB1]">Voorbeelddata</span>}
+      title={t("Plasdagboek · gemiddelde van 3 dagen")}
+      action={<span className="text-[10.5px] font-medium text-[#949CB1]">{t("Voorbeelddata")}</span>}
       className="my-3"
       bodyClassName="px-3 py-2"
     >
       {DIARY.map(([label, value]) => (
-        <DetailRow key={label} label={label} value={label.startsWith("'s Nachts") ? <mark className="rounded-sm bg-[#EBF6F8] font-medium text-inherit">{value}</mark> : value} />
+        <DetailRow key={label} label={t(label)} value={label.startsWith("'s Nachts") ? <mark className="rounded-sm bg-[#EBF6F8] font-medium text-inherit">{t(value)}</mark> : t(value)} />
       ))}
     </AppCard>
   );
 }
 
 export function UrologyPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={PAUL}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Plasklachten', 'Baseline']}
-      highlightField="IPSS"
+      highlightField={t("IPSS")}
       revealAt={{ 'Reden van consultatie': 2, Plasklachten: 4 }}
       finalOptions={['Ja, start vandaag', 'Liever morgen']}
       summaryLead={<BladderDiary />}
@@ -107,14 +112,15 @@ export function UrologyVoiceDemo() {
 }
 
 export function UrologyScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={PAUL}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Urologie"
+      template={t("Urologie")}
       options={['Plasklachten', 'Stenen', 'Uro-oncologie', 'Bekkenbodem']}
-      questionnaire="Plasklachten man (met plasdagboek)"
+      questionnaire={t("Plasklachten man (met plasdagboek)")}
     />
   );
 }
@@ -127,6 +133,7 @@ export function UrologyMedicationDemo() {
 }
 
 export function UrologyDocumentDemo() {
+  const t = useDemoText();
   return (
     <DocumentCaseDemo
       patient={PAUL}
@@ -134,7 +141,7 @@ export function UrologyDocumentDemo() {
       letter={LETTER}
       letterPreview={LETTER_PREVIEW}
       generationOrder={[0, 2, 1]}
-      letterHighlight="Let op: dutasteride halveert de PSA-waarde; bij een latere controle de waarde verdubbelen."
+      letterHighlight={t("Let op: dutasteride halveert de PSA-waarde; bij een latere controle de waarde verdubbelen.")}
     />
   );
 }
@@ -145,19 +152,21 @@ const MEASURES = [
 ];
 
 function NocturiaTrend() {
+  const t = useDemoText();
   return (
     <div className="mt-3 rounded-lg border border-[#E8EAEC] px-2.5 py-1.5">
-      <p className="text-[10px] leading-tight text-[#949CB1]">Nocturie</p>
+      <p className="text-[10px] leading-tight text-[#949CB1]">{t("Nocturie")}</p>
       <p className="flex flex-wrap items-center gap-2 text-[12px] tabular-nums">
-        <span className="text-[#4E5670]"><span aria-hidden="true">☾ ☾ ☾ </span>3× per nacht</span>
+        <span className="text-[#4E5670]"><span aria-hidden="true">☾ ☾ ☾ </span>{t("3× per nacht")}</span>
         <span aria-hidden="true">→</span>
-        <b style={{ color: PAUL.color }}><span aria-hidden="true">☾ <span className="text-[#D5D9E0]">☾ ☾ </span></span>1× per nacht</b>
+        <b style={{ color: PAUL.color }}><span aria-hidden="true">☾ <span className="text-[#D5D9E0]">☾ ☾ </span></span>{t("1× per nacht")}</b>
       </p>
     </div>
   );
 }
 
 export function UrologyFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={PAUL}
@@ -165,11 +174,11 @@ export function UrologyFollowUpDemo() {
       initials={['TR', 'PP', 'ME', 'DE']}
       alert={{ name: 'T. Rigonum', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in maand 6"
+      checkInTitle={t("Check-in maand 6")}
       checkInNote={FOLLOW_COMMENT}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Baseline → maand 6" color={PAUL.color} />
+          <RecoveryScoreBars measures={MEASURES} period={t("Baseline → maand 6")} color={PAUL.color} />
           <NocturiaTrend />
         </div>
       }
@@ -177,8 +186,8 @@ export function UrologyFollowUpDemo() {
       scoreHeaders={['Meting', 'Baseline', 'Maand 6']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
-      treatment="Medicatie (Paul)"
-      completedMoment="Maand 6"
+      treatment={t("Medicatie (Paul)")}
+      completedMoment={t("Maand 6")}
     />
   );
 }

@@ -132,6 +132,6 @@ export const DERMATOLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, st
 
 export const DERMATOLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Koen Dermis, 44, psoriasis · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Koen Dermis, 44, psoriasis · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Koen Dermis, 44 ans, psoriasis · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Koen Dermis, 44, psoriasis · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Koen Dermis, 44 ans, psoriasis · étape ${step} sur ${total}`,
 };

@@ -1,0 +1,1426 @@
+{
+  "C. Spinalis": {
+    "en": "C. Spinalis",
+    "fr": "C. Spinalis"
+  },
+  "CS": {
+    "en": "CS",
+    "fr": "CS"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Rugpijn, sinds gisteren moeite met plassen en een doof gevoel in het zitvlak": {
+    "en": "Back pain, difficulty urinating since yesterday and a numb feeling in the buttocks",
+    "fr": "Maux de dos, difficulté à uriner depuis hier et sensation d'engourdissement au niveau des fesses"
+  },
+  "Spoed": {
+    "en": "Emergency care",
+    "fr": "Urgences"
+  },
+  "I. Sacrum": {
+    "en": "I. Sacrum",
+    "fr": "I. Sacrum"
+  },
+  "IS": {
+    "en": "IS",
+    "fr": "IS"
+  },
+  "Lage rugpijn sinds 3 jaar, 4 eerdere behandelaars, 2 infiltraties met kort effect, dagelijks tramadol": {
+    "en": "Low back pain for 3 years, 4 previous practitioners, 2 infiltrations with short effect, daily tramadol",
+    "fr": "Lombalgie depuis 3 ans, 4 anciens praticiens, 2 infiltrations à effet court, tramadol quotidien"
+  },
+  "Chronisch · 60 min": {
+    "en": "Chronic · 60 min",
+    "fr": "Chronique · 60 min"
+  },
+  "M. Multifidus": {
+    "en": "M. Multifidus",
+    "fr": "M. Multifidus"
+  },
+  "MM": {
+    "en": "MM",
+    "fr": "MM"
+  },
+  "Lage rugpijn sinds 7 weken, eerste keer, enkel paracetamol en kine": {
+    "en": "Low back pain since 7 weeks, first time, only paracetamol and physio",
+    "fr": "Lombalgie depuis 7 semaines, première fois, uniquement du paracétamol et de la physio"
+  },
+  "Niet chronisch · 30 min": {
+    "en": "Non-chronic · 30 min",
+    "fr": "Non chronique · 30 min"
+  },
+  "S. Sacroiliaca": {
+    "en": "S. Sacroiliaca",
+    "fr": "S. Sacroiliaca"
+  },
+  "SS": {
+    "en": "SS",
+    "fr": "SS"
+  },
+  "Gekende patiënt, SI-infiltratie in maart, 5 maanden ±70 % minder pijn, geen nieuwe klachten": {
+    "en": "Known patient, SI infiltration in March, 5 months ±70% less pain, no new complaints",
+    "fr": "Patient connu, infiltration SI en mars, 5 mois ±70% de douleur en moins, aucune nouvelle plainte"
+  },
+  "Inspuiting · 5 min": {
+    "en": "Injection · 5 min",
+    "fr": "Injection · 5 minutes"
+  },
+  "Indicatie gesteld door Dr. Vesalius in maart": {
+    "en": "Indication given by Dr. Vesalius in March",
+    "fr": "Indication donnée par le Dr Vésale en mars"
+  },
+  "R. Radius": {
+    "en": "R. Radius",
+    "fr": "R. Radius"
+  },
+  "RR": {
+    "en": "RR",
+    "fr": "RR"
+  },
+  "Hand gezwollen, rood en warm, zes weken na polsfractuur": {
+    "en": "Hand swollen, red and warm, six weeks after wrist fracture",
+    "fr": "Main enflée, rouge et chaude, six semaines après une fracture du poignet"
+  },
+  "Voorrang": {
+    "en": "Priority",
+    "fr": "Prioritaire"
+  },
+  "T. Trapezius": {
+    "en": "T. Trapezius",
+    "fr": "T. Trapezius"
+  },
+  "TT": {
+    "en": "TT",
+    "fr": "TT"
+  },
+  "Vraag over afspraak": {
+    "en": "Question about an appointment",
+    "fr": "Question concernant un rendez-vous"
+  },
+  "Rugpijn met sinds gisteren moeite met plassen en een doof gevoel in het zitvlak. Patiënt kreeg het advies naar de spoed te gaan; secretariaat volgt op.": {
+    "en": "Back pain with difficulty urinating since yesterday and a numb feeling in the buttocks. The patient was advised to go to the emergency room; secretariat follows up.",
+    "fr": "Maux de dos avec difficulté à uriner depuis hier et sensation d'engourdissement au niveau des fesses. Il a été conseillé au patient de se rendre aux urgences ; le secrétariat assure le suivi."
+  },
+  "Dringend · plasproblemen, doof gevoel in het zitvlak · doorgestuurd naar spoed": {
+    "en": "Urgent · urinary problems, numbness in the buttocks · referred to emergency",
+    "fr": "Urgent · problèmes urinaires, engourdissement des fesses · référé aux urgences"
+  },
+  "Chronisch · eerste consultatie, lage rugpijn sinds 3 jaar": {
+    "en": "Chronic · first consultation, lower back pain since 3 years",
+    "fr": "Chronique · première consultation, lombalgie depuis 3 ans"
+  },
+  "Niet chronisch · lage rugpijn sinds 7 weken": {
+    "en": "Non-chronic · low back pain since 7 weeks",
+    "fr": "Non chronique · lombalgie depuis 7 semaines"
+  },
+  "Vermoeden CRPS na polsfractuur": {
+    "en": "Suspect CRPS after wrist fracture",
+    "fr": "Suspecter un SDRC après une fracture du poignet"
+  },
+  "G. Ganglion": {
+    "en": "G. Ganglion",
+    "fr": "G. Ganglion"
+  },
+  "GG": {
+    "en": "GG",
+    "fr": "GG"
+  },
+  "Wondcontrole neurostimulator": {
+    "en": "Wound control neurostimulator",
+    "fr": "Neurostimulateur de contrôle des plaies"
+  },
+  "Inspuiting · herhaling SI-infiltratie rechts": {
+    "en": "Injection · repeat SI infiltration on the right",
+    "fr": "Injection · répéter l'infiltration SI à droite"
+  },
+  "P. Piriformis": {
+    "en": "P. Piriformis",
+    "fr": "P. Piriformis"
+  },
+  "PP": {
+    "en": "PP",
+    "fr": "PP"
+  },
+  "Inspuiting · herhaling": {
+    "en": "Injection · repetition",
+    "fr": "Injection · répétition"
+  },
+  "L. Facet": {
+    "en": "L. Facet",
+    "fr": "L. Facet"
+  },
+  "LF": {
+    "en": "LF",
+    "fr": "LF"
+  },
+  "Vertel gerust in uw eigen woorden hoe het begonnen is en wat er sindsdien gebeurd is. U mag stoppen en later verdergaan.": {
+    "en": "Feel free to tell us in your own words how it started and what has happened since then. You may stop and continue later.",
+    "fr": "N'hésitez pas à nous raconter avec vos propres mots comment cela a commencé et ce qui s'est passé depuis. Vous pouvez arrêter et continuer plus tard."
+  },
+  "In 2023 tilde ik een bewoner die viel. Ik voelde iets schieten en sindsdien is het nooit meer weggegaan. Ik ben bij vier dokters geweest. Iedereen zegt dat ze op de scan niets ernstigs zien.": {
+    "en": "In 2023 I lifted a resident who fell. I felt something shoot and it hasn't gone away since. I've been to four doctors. Everyone says they don't see anything serious on the scan.",
+    "fr": "En 2023, j'ai soulevé un résident qui était tombé. J'ai senti quelque chose tirer et cela n'a pas disparu depuis. J'ai consulté quatre médecins. Tout le monde dit ne rien voir de grave au scanner."
+  },
+  "Dank u om dat te delen. U kreeg twee infiltraties in 2024. Hoe lang voelde u verschil?": {
+    "en": "Thank you for sharing that. You had two infiltrations in 2024. How long did you feel a difference?",
+    "fr": "Merci d'avoir partagé cela. Vous avez eu deux infiltrations en 2024. Combien de temps avez-vous ressenti une différence ?"
+  },
+  "Een week of drie. Daarna was het terug zoals voordien.": {
+    "en": "About three weeks. Then it was back as before.",
+    "fr": "Environ trois semaines. Puis c'était revenu comme avant."
+  },
+  "Wat zou u het liefst weer kunnen doen?": {
+    "en": "What would you most like to be able to do again?",
+    "fr": "Qu’aimeriez-vous le plus pouvoir refaire ?"
+  },
+  "Met de hond naar het bos zonder na te denken. En ik wil van die pillen af.": {
+    "en": "Taking the dog to the woods without thinking. And I want to get off those pills.",
+    "fr": "Emmener le chien dans les bois sans réfléchir. Et je veux arrêter ces pilules."
+  },
+  "Chronisch": {
+    "en": "Chronic",
+    "fr": "Chronique"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting concern",
+    "fr": "Motif"
+  },
+  "Chronische lage rugpijn sinds 2023 (tilincident op het werk). Verwezen door dr. Verhaeghe, huisarts: \"al veel geprobeerd, tramadol loopt op\".": {
+    "en": "Chronic low back pain since 2023 (lifting incident at work). Referred by Dr. Verhaeghe, general practitioner: \"I've tried a lot, tramadol is running out.\"",
+    "fr": "Lombalgie chronique depuis 2023 (incident de levage au travail). Renvoyé par le Dr Verhaeghe, médecin généraliste : \"J'ai beaucoup essayé, le tramadol est en train de s'épuiser.\""
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Drie jaar": {
+    "en": "Three years",
+    "fr": "Trois ans"
+  },
+  "Verwachting": {
+    "en": "Expectation",
+    "fr": "Attente"
+  },
+  "\"Weer met de hond naar het bos zonder na te denken. Van die pillen af.\"": {
+    "en": "\"Going to the woods with the dog again without thinking. Get rid of those pills.\"",
+    "fr": "\"Je retourne dans les bois avec le chien sans réfléchir. Débarrassez-vous de ces pilules.\""
+  },
+  "Aard van de pijn": {
+    "en": "Nature of the pain",
+    "fr": "Caractéristiques de la douleur"
+  },
+  "Locatie en uitstraling": {
+    "en": "Location and appearance",
+    "fr": "Emplacement et apparence"
+  },
+  "Lage rug, meest rechts, tot de achterkant van de rechterdij, niet onder de knie. Geen tintelingen.": {
+    "en": "Low back, rightmost, to the back of the right thigh, not below the knee. No tingling.",
+    "fr": "Bas du dos, à l’extrême droite, à l’arrière de la cuisse droite, pas en dessous du genou. Aucun picotement."
+  },
+  "NRS laatste week": {
+    "en": "NRS last week",
+    "fr": "NRS la semaine dernière"
+  },
+  "Nu 6 · gemiddeld 6 · ergste 8 · minste 4": {
+    "en": "Now 6 · average 6 · worst 8 · least 4",
+    "fr": "Maintenant 6 · moyenne 6 · pire 8 · moins 4"
+  },
+  "Type": {
+    "en": "Type",
+    "fr": "Tapez"
+  },
+  "Zeurend, soms stekend": {
+    "en": "Nagging, sometimes stabbing",
+    "fr": "Harcelant, parfois poignardant"
+  },
+  "Wanneer heb je pijn": {
+    "en": "When does it hurt?",
+    "fr": "Quand avez-vous mal ?"
+  },
+  "Erger bij": {
+    "en": "Worse with",
+    "fr": "Aggravée par"
+  },
+  "Lang zitten (auto > 30 min), lang staan, tillen, vooroverbuigen": {
+    "en": "Sitting for a long time (car > 30 min), standing for a long time, lifting, bending over",
+    "fr": "Rester assis longtemps (voiture > 30 min), rester debout longtemps, soulever, se pencher"
+  },
+  "Beter bij": {
+    "en": "Better with",
+    "fr": "Soulagée par"
+  },
+  "Afwisselen van houding, warmte, op de zij liggen met een kussen tussen de knieën": {
+    "en": "Alternate positions, heat, lie on the side with a pillow between the knees",
+    "fr": "Alterner les positions, chauffer, s'allonger sur le côté avec un oreiller entre les genoux"
+  },
+  "Nacht en ochtend": {
+    "en": "Night and morning",
+    "fr": "Nuit et matin"
+  },
+  "Wordt 3 × per nacht wakker bij het draaien. Ochtendstijfheid ±15 minuten.": {
+    "en": "Wakes up 3 times a night when turning. Morning stiffness ±15 minutes.",
+    "fr": "Se réveille 3 fois par nuit en se retournant. Raideur matinale ±15 minutes."
+  },
+  "Pijnhistoriek": {
+    "en": "Pain history",
+    "fr": "Histoire de la douleur"
+  },
+  "Huisarts · orthopedist (MRI) · neurochirurg: geen operatie nodig · kine 18 sessies: even beter": {
+    "en": "General practitioner · orthopedist (MRI) · neurosurgeon: no surgery required · physiotherapy 18 sessions: slightly better",
+    "fr": "Médecin généraliste · orthopédiste (IRM) · neurochirurgien : aucune intervention chirurgicale nécessaire · physiothérapie 18 séances : légèrement mieux"
+  },
+  "Fysisch geneesheer · kine 18 sessies: even beter · 2 facetinfiltraties L4-L5 en L5-S1: ±3 weken effect · start tramadol": {
+    "en": "Physical physician · physio 18 sessions: slightly better · 2 facet infiltrations L4-L5 and L5-S1: ±3 weeks effect · start tramadol",
+    "fr": "Médecin physique · kiné 18 séances : légèrement mieux · 2 infiltrations facettaires L4-L5 et L5-S1 : effet ±3 semaines · début du tramadol"
+  },
+  "Osteopaat 4 ×: geen effect · start pregabaline: \"weet niet of het helpt, wel suf\" · tramadol opgedreven tot 2 × 100 mg": {
+    "en": "Osteopath 4 ×: no effect · start pregabalin: \"don't know if it helps, but it's drowsy\" · tramadol increased to 2 × 100 mg",
+    "fr": "Ostéopathe 4 × : aucun effet · commencer la prégabaline : \"je ne sais pas si ça aide, mais c'est somnolent\" · tramadol augmenté à 2 × 100 mg"
+  },
+  "Halftijds werk sinds april · gestopt met het koor in de zomer": {
+    "en": "Part-time work since April · stopped with the choir in the summer",
+    "fr": "Travail à temps partiel depuis avril · arrêté avec la chorale l'été"
+  },
+  "Medicatie": {
+    "en": "Medication",
+    "fr": "Médicaments"
+  },
+  "Huidig": {
+    "en": "Current",
+    "fr": "Actuel"
+  },
+  "Tramadol, paracetamol, pregabaline, lormetazepam, pantoprazol, levothyroxine (via foto in de chat, bevestigd)": {
+    "en": "Tramadol, paracetamol, pregabalin, lormetazepam, pantoprazole, levothyroxine (via photo in the chat, confirmed)",
+    "fr": "Tramadol, paracétamol, prégabaline, lormétazépam, pantoprazole, lévothyroxine (via photo dans le chat, confirmé)"
+  },
+  "Gestopt": {
+    "en": "Stopped",
+    "fr": "Arrêté"
+  },
+  "Ibuprofen (2023, maagklachten)": {
+    "en": "Ibuprofen (2023, stomach complaints)",
+    "fr": "Ibuprofène (2023, maux d'estomac)"
+  },
+  "Impact": {
+    "en": "Impact",
+    "fr": "Impact"
+  },
+  "Slaap / werk": {
+    "en": "Sleep/work",
+    "fr": "Dormir/travailler"
+  },
+  "Slecht, 3 × wakker / zorgkundige, 50 %, tillen lukt niet": {
+    "en": "Bad, 3 times awake / care worker, 50%, unable to lift",
+    "fr": "Mauvais, 3 fois éveillé / soignant, 50 %, incapable de soulever"
+  },
+  "Hobby's": {
+    "en": "Hobbies",
+    "fr": "Loisirs"
+  },
+  "Wandelt nog 15 min met de hond (vroeger 1 uur). Koor gestopt.": {
+    "en": "Walks the dog for another 15 minutes (previously 1 hour). Chorus stopped.",
+    "fr": "Promène le chien pendant encore 15 minutes (auparavant 1 heure). Le chœur s'est arrêté."
+  },
+  "Gele vlaggen": {
+    "en": "Yellow flags",
+    "fr": "Drapeaux jaunes"
+  },
+  "Stemming en gedachten": {
+    "en": "Mood and thoughts",
+    "fr": "Humeur et pensées"
+  },
+  "Prikkelbaar. Piekert 's avonds: \"wat als het nooit beter wordt\". Durft niet meer te bukken.": {
+    "en": "Irritable. Worries in the evening: \"what if it never gets better\". Don't dare to bend down anymore.",
+    "fr": "Irritable. Inquiétudes le soir : \"et si ça ne s'améliore jamais\". N'osez plus vous baisser."
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Plas- en stoelgang, koorts, gewichtsverlies, krachtverlies": {
+    "en": "Urination and bowel movements, fever, weight loss, loss of strength",
+    "fr": "Miction et selles, fièvre, perte de poids, perte de force"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Melding (geen rode vlag)": {
+    "en": "Notification (no red flag)",
+    "fr": "Notification (pas de drapeau rouge)"
+  },
+  "Rechterbeen voelt zwaar na lang staan. Geen krachtverlies of gevoelloosheid.": {
+    "en": "Right leg feels heavy after standing for a long time. No loss of strength or numbness.",
+    "fr": "La jambe droite est lourde après une longue période de repos. Aucune perte de force ni engourdissement."
+  },
+  "Medische achtergrond": {
+    "en": "Medical background",
+    "fr": "Antécédents médicaux"
+  },
+  "Voorgeschiedenis": {
+    "en": "Past medical history",
+    "fr": "Antécédents"
+  },
+  "Sectio (2010), hypothyreoïdie": {
+    "en": "Sectio (2010), hypothyroidism",
+    "fr": "Section (2010), hypothyroïdie"
+  },
+  "Allergieën / bloedverdunners": {
+    "en": "Allergies/blood thinners",
+    "fr": "Allergies/anticoagulants"
+  },
+  "Geen / geen": {
+    "en": "None / none",
+    "fr": "Aucun/aucun"
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Roken / alcohol": {
+    "en": "Smoking / alcohol",
+    "fr": "Tabac / alcool"
+  },
+  "Nee / 1 à 2 glazen per week": {
+    "en": "No / 1 to 2 glasses per week",
+    "fr": "Non / 1 à 2 verres par semaine"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Zorgkundige in een woonzorgcentrum": {
+    "en": "Care worker in a residential care center",
+    "fr": "Agent de soins dans un centre de soins résidentiels"
+  },
+  "Gezin en hobby's": {
+    "en": "Family and hobbies",
+    "fr": "Famille et loisirs"
+  },
+  "Gehuwd, twee tieners. Wandelen met de hond, koor.": {
+    "en": "Married, two teenagers. Walking the dog, choir.",
+    "fr": "Marié, deux adolescents. Promener le chien, chorale."
+  },
+  "Lengte / gewicht / leeftijd": {
+    "en": "Height / weight / age",
+    "fr": "Taille / poids / âge"
+  },
+  "1,68 m / 79 kg / 48 jaar": {
+    "en": "1.68 m / 79 kg / 48 years",
+    "fr": "1,68 m / 79 kg / 48 ans"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "Vragenlijsten (voorbeelddata)": {
+    "en": "Questionnaires (sample data)",
+    "fr": "Questionnaires (échantillons de données)"
+  },
+  "BPI intensiteit 6,0 · BPI interferentie 6,9 (lager = beter) · painDETECT 11 · PCS 31 (lager = beter) · PSEQ 22 (hoger = beter) · HADS angst 9, depressie 8 (lager = beter)": {
+    "en": "BPI intensity 6.0 BPI interference 6.9 (lower = better) painDETECT 11 PCS 31 (lower = better) PSEQ 22 (higher = better) HADS anxiety 9, depression 8 (lower = better)",
+    "fr": "Intensité BPI 6,0 Interférence BPI 6,9 (inférieur = meilleur) painDETECT 11 PCS 31 (inférieur = meilleur) PSEQ 22 (plus élevé = meilleur) HADS anxiété 9, dépression 8 (inférieur = meilleur)"
+  },
+  "Niet chronisch": {
+    "en": "Not chronic",
+    "fr": "Pas chronique"
+  },
+  "Lage rugpijn sinds 7 weken, begonnen na een verhuis": {
+    "en": "Low back pain for 7 weeks, started after moving",
+    "fr": "Lombalgie depuis 7 semaines, débutée après un déménagement"
+  },
+  "NRS / uitstraling": {
+    "en": "NRS / appearance",
+    "fr": "NR / apparition"
+  },
+  "6/10 / geen": {
+    "en": "6/10 / none",
+    "fr": "6/10 / aucun"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Paracetamol, kine sinds 2 weken (4 sessies)": {
+    "en": "Paracetamol, physio for 2 weeks (4 sessions)",
+    "fr": "Paracétamol, physio pendant 2 semaines (4 séances)"
+  },
+  "Plas- en stoelgang, koorts, krachtverlies": {
+    "en": "Urination and bowel movements, fever, loss of strength",
+    "fr": "Miction et selles, fièvre, perte de force"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Bediende / 41 jaar": {
+    "en": "Clerk / 41 years old",
+    "fr": "Commis / 41 ans"
+  },
+  "Inspuiting": {
+    "en": "Injection",
+    "fr": "Injection"
+  },
+  "Vorige inspuiting": {
+    "en": "Previous injection",
+    "fr": "Injection précédente"
+  },
+  "Wat en wanneer": {
+    "en": "What and when",
+    "fr": "Quoi et quand"
+  },
+  "SI-infiltratie rechts, maart 2026": {
+    "en": "SI infiltration right, March 2026",
+    "fr": "Droit d’infiltration SI, mars 2026"
+  },
+  "Effect": {
+    "en": "Effect",
+    "fr": "Effet"
+  },
+  "±70 % minder pijn, gedurende vijf maanden": {
+    "en": "±70% less pain, for five months",
+    "fr": "±70 % de douleur en moins, pendant cinq mois"
+  },
+  "Nu": {
+    "en": "Now",
+    "fr": "Actuellement"
+  },
+  "Klacht": {
+    "en": "Complaint",
+    "fr": "Plainte"
+  },
+  "Dezelfde pijn op dezelfde plaats, sinds 3 weken terug": {
+    "en": "Same pain in the same place since 3 weeks ago",
+    "fr": "Même douleur au même endroit depuis 3 semaines"
+  },
+  "Nieuwe klachten": {
+    "en": "New complaints",
+    "fr": "Nouvelles plaintes"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Veiligheid": {
+    "en": "Safety",
+    "fr": "Sécurité"
+  },
+  "Bloedverdunners / allergieën / koorts": {
+    "en": "Blood thinners / allergies / fever",
+    "fr": "Anticoagulants / allergies / fièvre"
+  },
+  "Geen / geen / nee": {
+    "en": "None / no / no",
+    "fr": "Aucun / non / non"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "66 jaar": {
+    "en": "66 years",
+    "fr": "66 ans"
+  },
+  "Hallo, mijn huisarts stuurt me door naar de pijnkliniek voor mijn rug. Kan ik een afspraak maken?": {
+    "en": "Hello, my GP is referring me to the pain clinic for my back. Can I make an appointment?",
+    "fr": "Bonjour, mon médecin généraliste m'oriente vers la clinique des douleurs du dos. Puis-je prendre rendez-vous ?"
+  },
+  "Natuurlijk. Hoe lang heeft u deze pijn al, en welke behandelingen heeft u al gehad?": {
+    "en": "Of course. How long have you had this pain and what treatments have you had?",
+    "fr": "Bien sûr. Depuis combien de temps souffrez-vous de ces douleurs et quels traitements avez-vous suivis ?"
+  },
+  "Drie jaar. Kine, twee inspuitingen, en ik neem elke dag tramadol.": {
+    "en": "Three years. Kine, two injections, and I take tramadol every day.",
+    "fr": "Trois ans. Kine, deux injections, et je prends du tramadol tous les jours."
+  },
+  "Dank u. Heeft u de laatste tijd problemen met plassen of stoelgang, een doof gevoel in het zitvlak of minder kracht in uw benen?": {
+    "en": "Thank you. Have you recently had problems with urination or bowel movements, a numb feeling in the buttocks or less strength in your legs?",
+    "fr": "Merci. Avez-vous récemment eu des problèmes de miction ou de selles, une sensation d'engourdissement au niveau des fesses ou une perte de force dans les jambes ?"
+  },
+  "Nee, dat niet.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tout cela."
+  },
+  "Dan plan ik een eerste consultatie van een uur, zodat de arts de tijd heeft voor uw volledige verhaal. Het eerste vrije uur bij Dr. Vesalius is donderdag 22 oktober om 14 uur. Past dat?": {
+    "en": "Then I schedule an initial consultation of one hour, so that the doctor has time for your full story. The first free hour with Dr. Vesalius is Thursday, October 22 at 14 h Does that fit?",
+    "fr": "Je programme ensuite une première consultation d'une heure, afin que le médecin ait le temps de raconter votre histoire complète. La première heure gratuite avec le Dr Vesalius aura lieu le jeudi 22 octobre à 14h. Est-ce que ça convient ?"
+  },
+  "Ja, dat past.": {
+    "en": "Yes, that fits.",
+    "fr": "Oui, ça correspond."
+  },
+  "U staat genoteerd. U krijgt een bevestiging en een vragenlijst via WhatsApp, die u in uw eigen tempo kunt invullen.": {
+    "en": "You are noted. You will receive confirmation and a questionnaire via WhatsApp, which you can complete at your own pace.",
+    "fr": "Vous êtes noté. Vous recevrez une confirmation et un questionnaire via WhatsApp, que vous pourrez remplir à votre rythme."
+  },
+  "Afspraak ingeboekt: do 22/10, 14:00, Dr. Vesalius (chronisch · 60 min) · bevestiging en intake verstuurd · geen rode vlaggen": {
+    "en": "Appointment booked: Thu 22/10, 14:00, Dr. Vesalius (chronic · 60 min) · confirmation and intake sent · no red flags",
+    "fr": "Rendez-vous pris : jeu. 22/10, 14h00, Dr Vesalius (chronique · 60 min) · confirmation et admission envoyées · pas de signal d'alarme"
+  },
+  "C. Spinalis (rood)": {
+    "en": "C. Spinalis (red)",
+    "fr": "C. Spinalis (rouge)"
+  },
+  "Rugpijn, sinds gisteren moeite met plassen": {
+    "en": "Back pain, difficulty urinating since yesterday",
+    "fr": "Maux de dos, difficulté à uriner depuis hier"
+  },
+  "Advies naar de spoed te gaan, doorgeschakeld naar het secretariaat met samenvatting": {
+    "en": "Advice to go to the emergency room, transferred to the secretariat with a summary",
+    "fr": "Conseil de se rendre aux urgences, transmis au secrétariat avec une synthèse"
+  },
+  "Doorgeschakeld": {
+    "en": "Transferred",
+    "fr": "Transféré"
+  },
+  "Chronisch: 3 jaar pijn, eerdere behandelingen, opioïden": {
+    "en": "Chronic: 3 years of pain, previous treatments, opioids",
+    "fr": "Chronique : 3 ans de douleur, traitements antérieurs, opioïdes"
+  },
+  "Ingeboekt · 60 min · intake verstuurd": {
+    "en": "Booked · 60 min · intake sent",
+    "fr": "Réservé · 60 min · apport envoyé"
+  },
+  "Ingeboekt": {
+    "en": "Booked",
+    "fr": "Réservé"
+  },
+  "Doorgeschakeld naar de pijnverpleegkundige voor een afspraak met voorrang": {
+    "en": "Transferred to the pain nurse for a priority appointment",
+    "fr": "Transféré à l'infirmière douleur pour un rendez-vous prioritaire"
+  },
+  "Niet chronisch: rugpijn sinds 7 weken": {
+    "en": "Non-chronic: back pain since 7 weeks",
+    "fr": "Non chronique : mal de dos depuis 7 semaines"
+  },
+  "Ingeboekt · 30 min · intake verstuurd": {
+    "en": "Booked · 30 min · intake sent",
+    "fr": "Réservé · 30 min · apport envoyé"
+  },
+  "Gekende patiënt, indicatie herhaling SI-infiltratie, geen nieuwe klachten": {
+    "en": "Known patient, indication of recurrence of sacroiliac infiltration, no new complaints",
+    "fr": "Patient connu, indication de récidive d'infiltration sacro-iliaque, pas de nouvelles plaintes"
+  },
+  "Ingeboekt · procedureslot 5 min · voorbereidingsinstructies verstuurd": {
+    "en": "Booked · procedure slot 5 min · preparation instructions sent",
+    "fr": "Réservé · créneau d'intervention 5 min · instructions de préparation envoyées"
+  },
+  "U schreef dat de infiltraties maar drie weken hielpen. Wat verwacht u zelf van een volgende?": {
+    "en": "You wrote that the infiltrations only helped for three weeks. What do you expect from the next one?",
+    "fr": "Vous avez écrit que les infiltrations n'ont aidé que pendant trois semaines. Qu’attendez-vous du prochain ?"
+  },
+  "Eerlijk? Niet veel meer. Ik wil vooral weer kunnen bewegen zonder bang te zijn.": {
+    "en": "Honestly? Not much more. I especially want to be able to move again without being afraid.",
+    "fr": "Honnêtement ? Pas grand-chose de plus. J'ai surtout envie de pouvoir à nouveau bouger sans avoir peur."
+  },
+  "Dan stel ik voor dat we daar op inzetten: kine die stap voor stap opbouwt, en een psycholoog die helpt met de schrik.": {
+    "en": "Then I propose that we focus on that: physiotherapist who builds up step by step, and a psychologist who helps with the fear.",
+    "fr": "Ensuite je propose qu'on se concentre là-dessus : un kiné qui construit pas à pas, et un psychologue qui aide avec la peur."
+  },
+  "En de pillen? Ik voel me suf van die Lyrica.": {
+    "en": "And the pills? That Lyrica makes me feel drowsy.",
+    "fr": "Et les pilules ? Ce Lyrica me rend somnolent."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Chronische lage rugpijn sinds 2023 na een tilincident, meest rechts, met uitstraling naar de achterkant van de rechterdij tot de knie, zonder tintelingen. NRS gemiddeld 6, ergste 8. Erger bij lang zitten, staan, tillen en vooroverbuigen. Drie keer per nacht wakker. Eerder: orthopedie, neurochirurgie (geen chirurgische indicatie), fysische geneeskunde, 2 × 18 sessies kine met tijdelijk effect, 2 facetinfiltraties (2024) met ±3 weken effect, osteopathie zonder effect. Halftijds aan het werk. Bewegingsangst, piekert over de toekomst. Geen rode vlaggen.": {
+    "en": "Chronic low back pain since 2023 after a lifting incident, most right, radiating to the back of the right thigh up to the knee, without tingling. NRS average 6, worst 8. Worse with prolonged sitting, standing, lifting and bending over. Waking up three times a night. Previously: orthopedics, neurosurgery (no surgical indication), physical medicine, 2 × 18 physiotherapy sessions with temporary effect, 2 facet infiltrations (2024) with ±3 weeks effect, osteopathy without effect. Working part-time. Fear of movement, worries about the future. No red flags.",
+    "fr": "Lombalgie chronique depuis 2023 après un incident de soulèvement, le plus à droite, irradiant vers l'arrière de la cuisse droite jusqu'au genou, sans picotement. Moyenne NRS 6, pire 8. Pire en cas de position assise, debout, levée et penchée prolongée. Se réveiller trois fois par nuit. Précédemment : orthopédie, neurochirurgie (pas d'indication chirurgicale), médecine physique, 2 × 18 séances de kinésithérapie à effet temporaire, 2 infiltrations facettaires (2024) avec effet ±3 semaines, ostéopathie sans effet. Travailler à temps partiel. Peur du mouvement, inquiétudes pour l'avenir. Aucun signal d’alarme."
+  },
+  "Tramadol retard 100 mg 2×/dag, paracetamol 1 g 3×/dag, pregabaline 75 mg 2×/dag (sufheid, onduidelijk effect), lormetazepam 1 mg 's avonds, pantoprazol 20 mg, levothyroxine 75 µg. Geen bloedverdunners, geen allergieën.": {
+    "en": "Tramadol retard 100 mg 2x/day, paracetamol 1 g 3x/day, pregabalin 75 mg 2x/day (drowsiness, unclear effect), lormetazepam 1 mg in the evening, pantoprazole 20 mg, levothyroxine 75 µg. No blood thinners, no allergies.",
+    "fr": "Tramadol retard 100 mg 2x/jour, paracétamol 1 g 3x/jour, prégabaline 75 mg 2x/jour (somnolence, effet peu clair), lormétazépam 1 mg le soir, pantoprazole 20 mg, lévothyroxine 75 µg. Pas d'anticoagulants, pas d'allergies."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Normale gang, hielen- en tenengang mogelijk. Lumbale flexie beperkt door pijn (vingertop-vloerafstand 30 cm), extensie pijnlijk. Diffuse drukpijn paravertebraal L4-S1, rechts meer dan links. Lasègue negatief beiderzijds. Kracht, sensibiliteit en reflexen onderste ledematen normaal en symmetrisch.": {
+    "en": "Normal gait, heel and toe gait possible. Lumbar flexion limited by pain (fingertip-floor distance 30 cm), extension painful. Diffuse pressure pain paravertebral L4-S1, right more than left. Lasègue negative on both sides. Strength, sensation and reflexes of lower limbs normal and symmetrical.",
+    "fr": "Démarche normale, démarche du talon et de la pointe possible. Flexion lombaire limitée par la douleur (distance doigt-sol 30 cm), extension douloureuse. Douleur de pression diffuse paravertébrale L4-S1, plus à droite qu'à gauche. Lasègue négative des deux côtés. Force, sensation et réflexes des membres inférieurs normaux et symétriques."
+  },
+  "Beeldvorming": {
+    "en": "Imaging",
+    "fr": "Imagerie"
+  },
+  "MRI lumbaal (maart 2023, elders): discopathie L4-L5 en L5-S1, lichte facetartrose, geen wortelcompressie.": {
+    "en": "MRI lumbar (March 2023, elsewhere): disc disease L4-L5 and L5-S1, mild facet arthrosis, no root compression.",
+    "fr": "IRM lombaire (mars 2023, ailleurs) : discopathie L4-L5 et L5-S1, arthrose facettaire légère, pas de compression radiculaire."
+  },
+  "Vragenlijsten": {
+    "en": "Questionnaires",
+    "fr": "Questionnaires"
+  },
+  "BPI intensiteit 6,0, interferentie 6,9 · painDETECT 11 · PCS 31 · PSEQ 22 · HADS angst 9, depressie 8.": {
+    "en": "BPI intensity 6.0, interference 6.9 painDETECT 11 PCS 31 PSEQ 22 HADS anxiety 9, depression 8.",
+    "fr": "Intensité BPI 6,0, interférence 6,9 painDETECT 11 PCS 31 PSEQ 22 HADS anxiété 9, dépression 8."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "Chronische lage rugpijn met pseudoradiculaire uitstraling rechts, zonder aanwijzingen voor radiculopathie of neuropathische pijn. Uitgesproken impact op slaap en werk. Gele vlaggen: bewegingsangst, catastroferen, lage zelfeffectiviteit.": {
+    "en": "Chronic low back pain with pseudoradicular appearance on the right, without evidence of radiculopathy or neuropathic pain. Pronounced impact on sleep and work. Yellow flags: fear of movement, catastrophizing, low self-efficacy.",
+    "fr": "Lombalgie chronique d’aspect pseudoradiculaire à droite, sans signe de radiculopathie ni de douleur neuropathique. Impact prononcé sur le sommeil et le travail. Drapeaux jaunes : peur du mouvement, catastrophisme, faible estime de soi."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Gedeelde beslissing: multidisciplinair programma (kine met graduele activiteitsopbouw, pijneducatie, psycholoog). Geen nieuwe infiltratie. Pregabaline afbouwen over vier weken. Tramadol voorlopig behouden, afbouw zodra het programma loopt. Lormetazepam: afbouw bespreken met de huisarts. Overleg met de arbeidsarts over aangepast werk. Vangnet: plas- of stoelgangproblemen, gevoelloosheid in het zitvlak, krachtverlies, koorts of erge sufheid. Opvolging maand 1, 3, 6 en 12.": {
+    "en": "Shared decision: multidisciplinary program (physical therapy with gradual activity build-up, pain education, psychologist). No new infiltration. Taper off pregabalin over four weeks. Keep Tramadol for the time being, reduce it as soon as the program is running. Lormetazepam: discuss tapering with your GP. Consult with the occupational physician about adapted work. Safety net: urinary or bowel movements problems, numbness in the buttocks, loss of strength, fever or severe drowsiness. Follow-up months 1, 3, 6 and 12.",
+    "fr": "Décision partagée : programme multidisciplinaire (kinésithérapie avec montée en activité progressive, éducation à la douleur, psychologue). Pas de nouvelle infiltration. Réduisez progressivement la prégabaline sur quatre semaines. Gardez le Tramadol pour le moment, réduisez-le dès que le programme est lancé. Lormétazépam : discutez de la réduction progressive avec votre médecin généraliste. Consultez le médecin du travail pour un travail adapté. Filet de sécurité : problèmes urinaires ou intestinaux, engourdissements des fesses, perte de force, fièvre ou somnolence importante. Suivi des mois 1, 3, 6 et 12."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Pijnkliniek, voor het patiëntendossier": {
+    "en": "Pain clinic template, for the patient file",
+    "fr": "Modèle de clinique de la douleur, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de huisarts": {
+    "en": "Letter to the GP",
+    "fr": "Lettre au médecin traitant"
+  },
+  "Pijnhistoriek, bevindingen, diagnose en beleid voor de verwijzer": {
+    "en": "Pain history, findings, diagnosis and policy for the referrer",
+    "fr": "Antécédents de douleur, résultats, diagnostic et politique pour le référent"
+  },
+  "Verwijzing multidisciplinair programma": {
+    "en": "Multidisciplinary program referral",
+    "fr": "Référence à un programme multidisciplinaire"
+  },
+  "Kinesitherapie met graduele activiteitsopbouw en psycholoog": {
+    "en": "Physiotherapy with gradual activity building and psychologist",
+    "fr": "Physiothérapie avec renforcement progressif des activités et psychologue"
+  },
+  "Afbouwschema pregabaline": {
+    "en": "Pregabalin tapering schedule",
+    "fr": "Calendrier de réduction progressive de la prégabaline"
+  },
+  "Stap voor stap over vier weken, in begrijpelijke taal": {
+    "en": "Step by step over four weeks, in understandable language",
+    "fr": "Étape par étape sur quatre semaines, dans un langage compréhensible"
+  },
+  "Brief aan de arbeidsarts": {
+    "en": "Letter to the occupational physician",
+    "fr": "Lettre au médecin du travail"
+  },
+  "Aangepast werk: minder tillen, progressieve opbouw": {
+    "en": "Adapted work: less lifting, progressive build-up",
+    "fr": "Travail adapté : moins de soulèvements, montée en puissance progressive"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Uitleg voor de patiënt": {
+    "en": "Patient information",
+    "fr": "Informations au patient"
+  },
+  "Wat chronische pijn is, het plan en wanneer meteen contact opnemen": {
+    "en": "What chronic pain is, the plan and when to contact us immediately",
+    "fr": "Qu'est-ce que la douleur chronique, le plan et quand nous contacter immédiatement"
+  },
+  "Geachte collega, ik zag uw patiënte mevrouw Sacrum voor een eerste multidisciplinaire evaluatie van haar chronische lage rugpijn sinds drie jaar. Er zijn geen aanwijzingen voor radiculopathie of neuropathische pijn. Samen kozen we voor een multidisciplinair programma en een herziening van haar medicatie, zonder nieuwe infiltratie.": {
+    "en": "Dear Colleague, I saw your patient Ms. Sacrum for a first multidisciplinary evaluation of her chronic low back pain in three years. There is no evidence of radiculopathy or neuropathic pain. Together we opted for a multidisciplinary program and a review of her medication, without new infiltration.",
+    "fr": "Cher collègue, J'ai vu votre patiente Mme Sacrum pour une première évaluation multidisciplinaire de sa lombalgie chronique depuis trois ans. Il n’y a aucun signe de radiculopathie ou de douleur neuropathique. Nous avons opté ensemble pour un programme multidisciplinaire et une révision de sa médication, sans nouvelle infiltration."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik zag uw patiënte Ingrid Sacrum, geboren op 9 februari 1978, op de pijnkliniek voor een eerste multidisciplinaire evaluatie.": {
+    "en": "I saw your patient Ingrid Sacrum, born February 9, 1978, in the pain clinic for an initial multidisciplinary evaluation.",
+    "fr": "J'ai vu votre patient Ingrid Sacrum, né le 9 février 1978, à la clinique de la douleur pour une première évaluation multidisciplinaire."
+  },
+  "REDEN VOOR CONTACT Chronische lage rugpijn sinds drie jaar, met een opgedreven tramadoldosis. Vraag naar advies over verdere aanpak.": {
+    "en": "REASON FOR CONTACT Chronic low back pain for three years, with an increased tramadol dose. Ask for advice about further action.",
+    "fr": "MOTIF DE CONTACT Lombalgie chronique depuis trois ans, avec augmentation de la dose de tramadol. Demandez conseil sur les mesures à prendre."
+  },
+  "ANAMNESE Lage rugpijn sinds een tilincident op het werk in 2023, meest rechts, met uitstraling naar de achterkant van de rechterdij tot de knie, zonder tintelingen. NRS gemiddeld 6, ergste 8. Erger bij lang zitten, staan, tillen en vooroverbuigen. Beter bij afwisselen van houding en warmte. Ochtendstijfheid 15 minuten. Wordt drie keer per nacht wakker. Eerder gezien door orthopedie, neurochirurgie (geen chirurgische indicatie) en fysische geneeskunde. Twee reeksen kinesitherapie met tijdelijk effect, twee facetinfiltraties L4-L5 en L5-S1 in 2024 met ongeveer drie weken effect, osteopathie zonder effect. Medicatie: tramadol retard 100 mg 2×/dag, paracetamol 1 g 3×/dag, pregabaline 75 mg 2×/dag (onduidelijk effect, wel sufheid), lormetazepam 1 mg 's avonds, pantoprazol 20 mg, levothyroxine 75 µg. Geen bloedverdunners, geen allergieën. Werkt halftijds als zorgkundige. Wandelt nog 15 minuten met de hond, is gestopt met het koor. Piekert over de toekomst en vermijdt bukken.": {
+    "en": "HISTORY Low back pain since a lifting incident at work in 2023, rightmost, radiating to the back of the right thigh to the knee, without tingling. NRS average 6, worst 8. Worse with prolonged sitting, standing, lifting and bending over. Better when alternating position and heat. Morning stiffness 15 minutes. Wakes up three times a night. Previously seen by orthopedics, neurosurgery (no surgical indication) and physical medicine. Two series of physiotherapy with temporary effect, two facet infiltrations L4-L5 and L5-S1 in 2024 with approximately three weeks of effect, osteopathy with no effect. Medication: tramadol retard 100 mg 2x/day, paracetamol 1 g 3x/day, pregabalin 75 mg 2x/day (unclear effect, but drowsiness), lormetazepam 1 mg in the evening, pantoprazole 20 mg, levothyroxine 75 µg. No blood thinners, no allergies. Works part-time as a healthcare professional. Still walks the dog for 15 minutes, has quit the choir. Worries about the future and avoids bending over.",
+    "fr": "ANAMNÈSE Lombalgie depuis un incident de levage au travail en 2023, l'extrême droite, irradiant vers l'arrière de la cuisse droite jusqu'au genou, sans picotement. Moyenne NRS 6, pire 8. Pire en cas de position assise, debout, levée et penchée prolongée. Mieux en alternant position et chaleur. Raideur matinale 15 minutes. Se réveille trois fois par nuit. Précédemment vu en orthopédie, en neurochirurgie (pas d'indication chirurgicale) et en médecine physique. Deux séries de kinésithérapie à effet temporaire, deux infiltrations facettaires L4-L5 et L5-S1 en 2024 avec environ trois semaines d'effet, ostéopathie sans effet. Médicaments : tramadol retard 100 mg 2x/jour, paracétamol 1 g 3x/jour, prégabaline 75 mg 2x/jour (effet peu clair, mais somnolence), lormétazépam 1 mg le soir, pantoprazole 20 mg, lévothyroxine 75 µg. Pas d'anticoagulants, pas d'allergies. Travaille à temps partiel en tant que professionnel de la santé. Il promène toujours le chien pendant 15 minutes et a quitté la chorale. S'inquiète de l'avenir et évite de se pencher."
+  },
+  "KLINISCH ONDERZOEK Normale gang. Lumbale flexie beperkt door pijn, vingertop-vloerafstand 30 cm. Extensie pijnlijk. Diffuse paravertebrale drukpijn L4-S1, rechts meer dan links. Lasègue negatief beiderzijds. Kracht, sensibiliteit en reflexen onderste ledematen normaal en symmetrisch.": {
+    "en": "CLINICAL EXAMINATION Normal gait. Lumbar flexion limited by pain, fingertip-floor distance 30 cm. Extension painful. Diffuse paravertebral pressure pain L4-S1, right more than left. Lasègue negative on both sides. Strength, sensation and reflexes of lower limbs normal and symmetrical.",
+    "fr": "EXAMEN CLINIQUE Démarche normale. Flexion lombaire limitée par la douleur, distance doigt-sol 30 cm. Extension douloureuse. Douleur diffuse de pression paravertébrale L4-S1, plus à droite qu'à gauche. Lasègue négative des deux côtés. Force, sensation et réflexes des membres inférieurs normaux et symétriques."
+  },
+  "AANVULLENDE ONDERZOEKEN MRI lumbaal (maart 2023): discopathie L4-L5 en L5-S1, lichte facetartrose, geen wortelcompressie. Vragenlijsten: BPI pijnintensiteit 6,0 en interferentie 6,9; painDETECT 11; PCS 31; PSEQ 22; HADS angst 9, depressie 8.": {
+    "en": "FURTHER INVESTIGATIONS MRI lumbar (March 2023): disc disease L4-L5 and L5-S1, mild facet arthrosis, no root compression. Questionnaires: BPI pain intensity 6.0 and interference 6.9; painDETECT 11; PCS 31; PSEQ 22; HADS anxiety 9, depression 8.",
+    "fr": "EXAMENS COMPLÉMENTAIRES IRM lombaire (mars 2023) : discopathie L4-L5 et L5-S1, arthrose facettaire légère, pas de compression radiculaire. Questionnaires : intensité de la douleur BPI 6,0 et interférence 6,9 ; douleurDETECT 11 ; PCS 31 ; PSEQ 22 ; HADS anxiété 9, dépression 8."
+  },
+  "DIAGNOSE Chronische lage rugpijn met pseudoradiculaire uitstraling rechts, zonder aanwijzingen voor radiculopathie of neuropathische pijn, met uitgesproken impact op slaap en werk. Gele vlaggen: bewegingsangst, catastroferen, lage zelfeffectiviteit.": {
+    "en": "DIAGNOSIS Chronic low back pain with pseudoradicular appearance on the right, without evidence of radiculopathy or neuropathic pain, with a pronounced impact on sleep and work. Yellow flags: fear of movement, catastrophizing, low self-efficacy.",
+    "fr": "DIAGNOSTIC Lombalgie chronique d'aspect pseudoradiculaire à droite, sans signe de radiculopathie ni de douleur neuropathique, avec un impact prononcé sur le sommeil et le travail. Drapeaux jaunes : peur du mouvement, catastrophisme, faible estime de soi."
+  },
+  "BELEID Samen met mevrouw besloten tot een multidisciplinair programma (kinesitherapie met graduele activiteitsopbouw, pijneducatie, begeleiding door de psycholoog). Geen nieuwe infiltratie. Pregabaline wordt over vier weken afgebouwd (schema meegegeven). Tramadol voorlopig ongewijzigd, afbouw gepland zodra het programma loopt. Graag uw hulp bij een geleidelijke afbouw van lormetazepam; de combinatie met tramadol en pregabaline verhoogt het risico op sufheid. Overleg met de arbeidsarts over aangepast werk loopt. Opvolging via vragenlijsten na één, drie, zes en twaalf maanden, en een consult na drie maanden. Mevrouw weet dat ze meteen contact moet opnemen bij plas- of stoelgangproblemen, gevoelloosheid in het zitvlak, krachtverlies, koorts of erge sufheid.": {
+    "en": "PLAN Together with Mrs. I decided on a multidisciplinary program (physitherapy with gradual activity building, pain education, guidance by the psychologist). No new infiltration. Pregabalin will be reduced over four weeks (schedule provided). Tramadol unchanged for the time being, phasing out planned as soon as the program is running. Please help with a gradual reduction of lormetazepam; the combination with tramadol and pregabalin increases the risk of drowsiness. Consultation with the occupational physician about adapted work is ongoing. Follow-up via questionnaires after one, three, six and twelve months, and a consultation after three months. The lady knows that she must contact us immediately if she has urinary or bowel movements problems, numbness in the buttocks, loss of strength, fever or severe drowsiness.",
+    "fr": "CONDUITE À TENIR Avec Mme, j'ai opté pour un programme multidisciplinaire (kinésithérapie avec renforcement progressif de l'activité, éducation à la douleur, accompagnement par le psychologue). Pas de nouvelle infiltration. La prégabaline sera réduite sur quatre semaines (calendrier fourni). Tramadol inchangé pour l'instant, suppression progressive prévue dès le lancement du programme. S'il vous plaît, aidez à réduire progressivement le lormétazépam ; l'association avec le tramadol et la prégabaline augmente le risque de somnolence. La concertation avec le médecin du travail sur le travail adapté est en cours. Suivi via questionnaires après un, trois, six et douze mois, et une consultation après trois mois. La dame sait qu'elle doit nous contacter immédiatement si elle a des problèmes urinaires ou intestinaux, un engourdissement des fesses, une perte de force, de la fièvre ou une somnolence importante."
+  },
+  "Met collegiale groeten, Dr. Andreas Vesalius, algoloog": {
+    "en": "With kind regards, Dr. Andreas Vesalius, algologist",
+    "fr": "Cordialement, Dr Andreas Vesalius, algologue"
+  },
+  "Neurostimulator · week 3": {
+    "en": "Neurostimulator · week 3",
+    "fr": "Neurostimulateur · semaine 3"
+  },
+  "Multidisciplinair programma · maand 3 · BPI en PCS ingevuld": {
+    "en": "Multidisciplinary program · month 3 · BPI and PCS completed",
+    "fr": "Programme multidisciplinaire · mois 3 · BPI et PCS complétés"
+  },
+  "SI-infiltratie · week 3": {
+    "en": "SI infiltration week 3",
+    "fr": "Infiltration SI semaine 3"
+  },
+  "Kine en pijneducatie · week 6": {
+    "en": "Kine and pain education week 6",
+    "fr": "Éducation kiné et douleur semaine 6"
+  },
+  "Meldt een rode, vochtige wonde en koorts (38,2 °C), drie weken na de plaatsing van de neurostimulator. Neem vandaag contact op.": {
+    "en": "Reports a red, moist wound and fever (38.2°C) three weeks after neurostimulator placement. Get in touch today.",
+    "fr": "Signale une plaie rouge et humide et de la fièvre (38,2°C) trois semaines après la mise en place du neurostimulateur. Contactez-nous dès aujourd'hui."
+  },
+  "Hoe gaat het met de pijn sinds u met het programma begon?": {
+    "en": "How has the pain been since you started the program?",
+    "fr": "Comment avez-vous ressenti de la douleur depuis que vous avez commencé le programme ?"
+  },
+  "De pijn is er nog, maar ik ben er minder bang van. Sinds de Lyrica weg is, ben ik helderder.": {
+    "en": "The pain is still there, but it scares me less. Since the Lyrica is gone, I am clearer.",
+    "fr": "La douleur est toujours là, mais elle me fait moins peur. Depuis que le Lyrica n’est plus là, je suis plus clair."
+  },
+  "Fijn om te horen. Wat lukt nu beter dan drie maanden geleden?": {
+    "en": "Nice to hear. What is working better now than three months ago?",
+    "fr": "C'est agréable à entendre. Qu’est-ce qui fonctionne mieux aujourd’hui qu’il y a trois mois ?"
+  },
+  "Ik wandel weer 25 minuten met de hond. Bukken durf ik terug, voorzichtig.": {
+    "en": "I walk the dog for another 25 minutes. I dare to stoop again, carefully.",
+    "fr": "Je promène le chien pendant encore 25 minutes. J'ose me baisser à nouveau, avec précaution."
+  },
+  "Heeft u problemen met plassen of stoelgang, of minder kracht in uw benen gekregen?": {
+    "en": "Do you have problems with urination or bowel movements, or have less strength in your legs?",
+    "fr": "Avez-vous des problèmes de miction ou de selles, ou avez-vous moins de force dans vos jambes ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tel."
+  },
+  "BPI pijnintensiteit (0 tot 10, lager = beter)": {
+    "en": "BPI pain intensity (0 to 10, lower = better)",
+    "fr": "Intensité de la douleur BPI (0 à 10, plus faible = meilleure)"
+  },
+  "BPI interferentie (0 tot 10, lager = beter)": {
+    "en": "BPI interference (0 to 10, lower = better)",
+    "fr": "Interférence BPI (0 à 10, inférieur = meilleur)"
+  },
+  "PCS, catastroferen (0 tot 52, lager = beter)": {
+    "en": "PCS, catastrophizing (0 to 52, lower = better)",
+    "fr": "PCS, catastrophique (0 à 52, inférieur = meilleur)"
+  },
+  "PSEQ, zelfeffectiviteit (0 tot 60, hoger = beter)": {
+    "en": "PSEQ, self-efficacy (0 to 60, higher = better)",
+    "fr": "PSEQ, auto-efficacité (0 à 60, plus élevé = meilleur)"
+  },
+  "Slaap": {
+    "en": "Sleep",
+    "fr": "Sommeil"
+  },
+  "3 × per nacht wakker": {
+    "en": "Awake 3 times a night",
+    "fr": "Réveillé 3 fois par nuit"
+  },
+  "2 × per nacht wakker": {
+    "en": "Awake 2× a night",
+    "fr": "Réveillé 2× par nuit"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "50 %, overleg aangepast werk loopt": {
+    "en": "50%, consultation on adapted work is ongoing",
+    "fr": "50%, la concertation sur les travaux adaptés est en cours"
+  },
+  "Wandelen met de hond": {
+    "en": "Walking the dog",
+    "fr": "Promener le chien"
+  },
+  "15 min": {
+    "en": "15 mins",
+    "fr": "15 minutes"
+  },
+  "25 min": {
+    "en": "25 mins",
+    "fr": "25 minutes"
+  },
+  "Tramadol 200 mg, pregabaline, lormetazepam": {
+    "en": "Tramadol 200 mg, pregabalin, lormetazepam",
+    "fr": "Tramadol 200 mg, prégabaline, lormétazépam"
+  },
+  "Tramadol 200 mg, pregabaline gestopt, lormetazepam in afbouw": {
+    "en": "Tramadol 200 mg, pregabalin stopped, lormetazepam being reduced",
+    "fr": "Tramadol 200 mg, prégabaline arrêtée, lormétazépam en réduction"
+  },
+  "Multidisciplinair programma (Ingrid)": {
+    "en": "Multidisciplinary program (Ingrid)",
+    "fr": "Programme multidisciplinaire (Ingrid)"
+  },
+  "Maand 1": {
+    "en": "Month 1",
+    "fr": "Mois 1"
+  },
+  "Start programma": {
+    "en": "Start program",
+    "fr": "Démarrer le programme"
+  },
+  "Deelname kine en psycholoog, activiteiten, slaap, open vragen, rode vlaggen": {
+    "en": "Participation in physiotherapist and psychologist, activities, sleep, open questions, red flags",
+    "fr": "Participation au physiothérapeute et psychologue, activités, sommeil, questions ouvertes, signaux d'alarme"
+  },
+  "Maand 3, 6 en 12": {
+    "en": "Months 3, 6 and 12",
+    "fr": "Mois 3, 6 et 12"
+  },
+  "Opvolging chronische pijn + welzijn": {
+    "en": "Monitoring chronic pain + well-being",
+    "fr": "Suivi douleur chronique + bien-être"
+  },
+  "BPI, PCS, PSEQ, HADS, EQ-5D-5L, globale verandering (PGIC), werk, slaap, hobby's, open vragen, PREM op maand 12": {
+    "en": "BPI, PCS, PSEQ, HADS, EQ-5D-5L, global change (PGIC), work, sleep, hobbies, open questions, PREM at month 12",
+    "fr": "BPI, PCS, PSEQ, HADS, EQ-5D-5L, changement global (PGIC), travail, sommeil, loisirs, questions ouvertes, PREM au 12 mois"
+  },
+  "Medicatieafbouw": {
+    "en": "Medication reduction",
+    "fr": "Réduction des médicaments"
+  },
+  "Week 1, 2 en 4 na elke stap": {
+    "en": "Week 1, 2 and 4 after each step",
+    "fr": "Semaine 1, 2 et 4 après chaque étape"
+  },
+  "Afbouw": {
+    "en": "Dismantling",
+    "fr": "Démantèlement"
+  },
+  "Pijn, slaap, onrust, zweten, misselijkheid, sufheid, inname volgens schema": {
+    "en": "Pain, sleep, restlessness, sweating, nausea, drowsiness, intake according to schedule",
+    "fr": "Douleur, sommeil, agitation, transpiration, nausée, somnolence, consommation conforme au programme"
+  },
+  "Infiltratie of RF-denervatie": {
+    "en": "Infiltration or RF denervation",
+    "fr": "Infiltration ou dénervation RF"
+  },
+  "Dag 1": {
+    "en": "Day 1",
+    "fr": "Jour 1"
+  },
+  "Controle na procedure": {
+    "en": "Check after procedure",
+    "fr": "Vérifier après la procédure"
+  },
+  "Koorts, toenemende pijn, krachtverlies, gevoelloosheid": {
+    "en": "Fever, increasing pain, loss of strength, numbness",
+    "fr": "Fièvre, douleur croissante, perte de force, engourdissement"
+  },
+  "Week 3 en maand 3": {
+    "en": "Week 3 and month 3",
+    "fr": "Semaine 3 et mois 3"
+  },
+  "Effect procedure": {
+    "en": "Procedure response",
+    "fr": "Procédure d'effet"
+  },
+  "Hoeveel minder pijn en hoe lang, BPI-interferentie, PGIC": {
+    "en": "How much less pain and for how long, BPI interference, PGIC",
+    "fr": "Combien moins de douleur et pendant combien de temps, interférence BPI, PGIC"
+  },
+  "Neuromodulatie": {
+    "en": "Neuromodulation",
+    "fr": "Neuromodulation"
+  },
+  "Proefperiode, dagelijks": {
+    "en": "Trial period, daily",
+    "fr": "Période d'essai, quotidiennement"
+  },
+  "Proefevaluatie": {
+    "en": "Trial evaluation",
+    "fr": "Évaluation de l'essai"
+  },
+  "Pijnscore, % pijnvermindering, slaap, activiteit, wonde": {
+    "en": "Pain score, % pain reduction, sleep, activity, wound",
+    "fr": "Score de douleur, % de réduction de la douleur, sommeil, activité, plaie"
+  },
+  "Week 2, maand 3, 6 en 12": {
+    "en": "Week 2, month 3, 6 and 12",
+    "fr": "Semaine 2, mois 3, 6 et 12"
+  },
+  "Opvolging neuromodulatie": {
+    "en": "Follow-up neuromodulation",
+    "fr": "Neuromodulation de suivi"
+  },
+  "Wonde, koorts, BPI, PSEQ, EQ-5D-5L, tevredenheid": {
+    "en": "Wound, fever, BPI, PSEQ, EQ-5D-5L, satisfaction",
+    "fr": "Blessure, fièvre, BPI, PSEQ, EQ-5D-5L, satisfaction"
+  },
+  "De opvolging volgt de behandeling die de arts kiest. Kiest hij later voor een procedure of neuromodulatie, dan schakelt de opvolging mee.": {
+    "en": "Follow-up follows the treatment chosen by the doctor. If he later opts for a procedure or neuromodulation, the follow-up will follow suit.",
+    "fr": "Le suivi suit le traitement choisi par le médecin. S’il opte par la suite pour une intervention ou une neuromodulation, le suivi suivra."
+  },
+  "Elke vragenlijst gaat opnieuw de rode vlaggen na.": {
+    "en": "Every questionnaire checks for red flags again.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte."
+  },
+  "Neemt u geneesmiddelen? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Do you take any medicines? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ? Vous pouvez simplement envoyer une photo de votre schéma de médication, d’une ordonnance ou des boîtes."
+  },
+  "Dank u, ik heb 6 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 6 medicines:",
+    "fr": "Merci, j'ai trouvé 6 médicaments :"
+  },
+  "Ja. De Loramet was ik vergeten, dat is maar een slaappilletje. En de Pantomed is voor mijn maag.": {
+    "en": "Yes. I forgot about the Loramet, it's just a sleeping pill. And the Pantomed is for my stomach.",
+    "fr": "Oui. J'avais oublié le Loramet, c'est juste un somnifère. Et le Pantomed est pour mon estomac."
+  },
+  "Genoteerd, ook een slaappil is belangrijk voor de arts. Neemt u bloedverdunners, zoals Marevan, Xarelto of Eliquis?": {
+    "en": "Noted, a sleeping pill is also important for the doctor. Are you taking blood thinners, such as Marevan, Xarelto or Eliquis?",
+    "fr": "A noter, un somnifère est également important pour le médecin. Prenez-vous des anticoagulants, comme Marevan, Xarelto ou Eliquis ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Apotheek Sint-Jan · Medicatieschema · I. Sacrum, ° 09-02-1978": {
+    "en": "Sint-Jan Pharmacy · Medication schedule · I. Sacrum, ° 09-02-1978",
+    "fr": "Pharmacie Sint-Jan · Calendrier des médicaments · I. Sacrum, ° 09-02-1978"
+  },
+  "Contramal Retard 100 mg tabletten met verlengde afgifte": {
+    "en": "Contramal Retard 100 mg prolonged-release tablets",
+    "fr": "Contramal Retard 100 mg comprimés à libération prolongée"
+  },
+  "1 tablet om 8 u en om 20 u": {
+    "en": "1 tablet at 8 h and at 20 h",
+    "fr": "1 comprimé à 8h et à 20h"
+  },
+  "Dafalgan Forte 1 g tabletten": {
+    "en": "Dafalgan Forte 1 g tablets",
+    "fr": "Dafalgan Forte 1 g comprimés"
+  },
+  "1 tablet 3× per dag": {
+    "en": "1 tablet 3x per day",
+    "fr": "1 comprimé 3x par jour"
+  },
+  "Lyrica 75 mg harde capsules": {
+    "en": "Lyrica 75 mg hard capsules",
+    "fr": "Lyrica 75 mg gélules"
+  },
+  "1 capsule 's ochtends en 's avonds": {
+    "en": "1 capsule morning and evening",
+    "fr": "1 gélule matin et soir"
+  },
+  "L-Thyroxine Christiaens 75 µg tabletten": {
+    "en": "L-Thyroxine Christiaens 75 µg tablets",
+    "fr": "Comprimés de L-Thyroxine Christiaens 75 µg"
+  },
+  "1 tablet 's ochtends, nuchter": {
+    "en": "1 tablet in the morning, fasting",
+    "fr": "1 comprimé le matin, à jeun"
+  },
+  "Loramet 1 mg tabletten": {
+    "en": "Loramet 1 mg tablets",
+    "fr": "Comprimés Loramet 1 mg"
+  },
+  "1 tablet bij het slapengaan": {
+    "en": "1 tablet at bedtime",
+    "fr": "1 comprimé au coucher"
+  },
+  "Pantomed 20 mg maagsapresistente tabletten": {
+    "en": "Pantomed 20 mg gastro-resistant tablets",
+    "fr": "Comprimés gastro-résistants Pantomed 20 mg"
+  },
+  "1 tablet 's ochtends, voor het ontbijt": {
+    "en": "1 tablet in the morning, before breakfast",
+    "fr": "1 comprimé le matin, avant le petit-déjeuner"
+  },
+  "Contramal Retard": {
+    "en": "Contramal Retard",
+    "fr": "Contramal Retard"
+  },
+  "Tramadol": {
+    "en": "Tramadol",
+    "fr": "Tramadol"
+  },
+  "100 mg": {
+    "en": "100 mg",
+    "fr": "100 mg"
+  },
+  "Tablet met verlengde afgifte": {
+    "en": "Extended-release tablet",
+    "fr": "Comprimé à libération prolongée"
+  },
+  "2× per dag (8 u, 20 u)": {
+    "en": "2× per day (8 h, 20 h)",
+    "fr": "2x par jour (8h, 20h)"
+  },
+  "Pijn (opioïd)": {
+    "en": "Pain (opioid)",
+    "fr": "Douleur (opioïde)"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Contramal Retard 100 mg · 2× per dag": {
+    "en": "Contramal Retard 100 mg · 2x per day",
+    "fr": "Contramal Retard 100 mg · 2x par jour"
+  },
+  "Dafalgan Forte": {
+    "en": "Dafalgan Forte",
+    "fr": "Dafalgan Forte"
+  },
+  "Paracetamol": {
+    "en": "Paracetamol",
+    "fr": "Paracétamol"
+  },
+  "1 g": {
+    "en": "1 g",
+    "fr": "1 g"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "3× per dag": {
+    "en": "3x per day",
+    "fr": "3x par jour"
+  },
+  "Pijn": {
+    "en": "Pain",
+    "fr": "Douleur"
+  },
+  "Dafalgan Forte 1 g · 3× per dag": {
+    "en": "Dafalgan Forte 1 g · 3× per day",
+    "fr": "Dafalgan Forte 1 g · 3× par jour"
+  },
+  "Lyrica": {
+    "en": "Lyrica",
+    "fr": "Lyrique"
+  },
+  "Pregabaline": {
+    "en": "Pregabalin",
+    "fr": "Prégabaline"
+  },
+  "75 mg": {
+    "en": "75 mg",
+    "fr": "75 mg"
+  },
+  "Capsule": {
+    "en": "Capsule",
+    "fr": "Gélule"
+  },
+  "2× per dag": {
+    "en": "2× a day",
+    "fr": "2× par jour"
+  },
+  "Lyrica 75 mg · 2× per dag": {
+    "en": "Lyrica 75 mg · 2x per day",
+    "fr": "Lyrica 75 mg · 2x par jour"
+  },
+  "L-Thyroxine Christiaens": {
+    "en": "L-Thyroxine Christiaens",
+    "fr": "L-Thyroxine Christiaens"
+  },
+  "Levothyroxine": {
+    "en": "Levothyroxine",
+    "fr": "Lévothyroxine"
+  },
+  "75 µg": {
+    "en": "75 µg",
+    "fr": "75 µg"
+  },
+  "1× per dag, nuchter": {
+    "en": "1× a day, fasting",
+    "fr": "1× par jour, à jeun"
+  },
+  "Schildklier": {
+    "en": "Thyroid gland",
+    "fr": "Glande thyroïde"
+  },
+  "L-Thyroxine 75 µg · 1× per dag nuchter": {
+    "en": "L-Thyroxine 75 µg · 1x per day on an empty stomach",
+    "fr": "L-Thyroxine 75 µg · 1x par jour à jeun"
+  },
+  "Loramet": {
+    "en": "Loramet",
+    "fr": "Loramet"
+  },
+  "Lormetazepam": {
+    "en": "Lormetazepam",
+    "fr": "Lormétazépam"
+  },
+  "1 mg": {
+    "en": "1 mg",
+    "fr": "1 mg"
+  },
+  "1× per dag, bij het slapengaan": {
+    "en": "1× a day, at bedtime",
+    "fr": "1× par jour, au coucher"
+  },
+  "Slaap (benzodiazepine)": {
+    "en": "Sleep (benzodiazepine)",
+    "fr": "Sommeil (benzodiazépine)"
+  },
+  "Loramet 1 mg · ’s avonds": {
+    "en": "Loramet 1 mg · in the evening",
+    "fr": "Loramet 1 mg · le soir"
+  },
+  "Zelf niet vermeld": {
+    "en": "Not mentioned myself",
+    "fr": "Je ne me suis pas mentionné"
+  },
+  "Pantomed": {
+    "en": "Pantomed",
+    "fr": "Pantomé"
+  },
+  "Pantoprazol": {
+    "en": "Pantoprazole",
+    "fr": "Pantoprazole"
+  },
+  "20 mg": {
+    "en": "20 mg",
+    "fr": "20 mg"
+  },
+  "Maagsapresistente tablet": {
+    "en": "Gastro-resistant tablet",
+    "fr": "Comprimé gastro-résistant"
+  },
+  "1× per dag, 's ochtends": {
+    "en": "1× a day, in the morning",
+    "fr": "1× par jour, le matin"
+  },
+  "Maagbescherming": {
+    "en": "Stomach protection",
+    "fr": "Protection de l'estomac"
+  },
+  "Pantomed 20 mg · 1× per dag": {
+    "en": "Pantomed 20 mg · 1x per day",
+    "fr": "Pantomed 20 mg · 1× par jour"
+  },
+  "Opioïden": {
+    "en": "Opioids",
+    "fr": "Opioïdes"
+  },
+  "Tramadol 200 mg per dag": {
+    "en": "Tramadol 200 mg per day",
+    "fr": "Tramadol 200 mg par jour"
+  },
+  "Aandachtspunt": {
+    "en": "Attention required",
+    "fr": "Point d’attention"
+  },
+  "Opioïd + pregabaline + benzodiazepine": {
+    "en": "Opioid + pregabalin + benzodiazepine",
+    "fr": "Opioïde + prégabaline + benzodiazépine"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Antithrombotiques"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par la patiente"
+  },
+  "use client": {
+    "en": "useclient",
+    "fr": "utiliser le client"
+  },
+  "Ingrid Sacrum": {
+    "en": "Ingrid Sacrum",
+    "fr": "Ingrid Sacrum"
+  },
+  "Voorbeeldduur: elk centrum stelt de afspraaktypes zelf in.": {
+    "en": "Example duration: Each center sets the appointment types itself.",
+    "fr": "Exemple de durée : Chaque centre définit lui-même les types de rendez-vous."
+  },
+  "Procedureslots · Room 3": {
+    "en": "Procedural Slots · Room 3",
+    "fr": "Créneaux procéduraux · Salle 3"
+  },
+  "p-3": {
+    "en": "p-3",
+    "fr": "p-3"
+  },
+  "Herhaalinspuitingen · Voorbeelddata": {
+    "en": "Repeat injections · Sample data",
+    "fr": "Injections répétées · Données d'échantillon"
+  },
+  "Uur": {
+    "en": "Hour",
+    "fr": "Heure"
+  },
+  "Patiënt": {
+    "en": "Patient",
+    "fr": "Patient"
+  },
+  "Reden": {
+    "en": "Reason",
+    "fr": "Raison"
+  },
+  "Room 1 · consultatie": {
+    "en": "Room 1 · consultation",
+    "fr": "Salle 1 · consultation"
+  },
+  "Room 2": {
+    "en": "Room 2",
+    "fr": "Salle 2"
+  },
+  "Room 3 · ingrepen": {
+    "en": "Room 3 · interventions",
+    "fr": "Salle 3 · interventions"
+  },
+  "Uitgebreide intake ingevuld": {
+    "en": "Completed extensive intake",
+    "fr": "Apprentissage approfondi terminé"
+  },
+  "1 patiënt doorgestuurd naar fysische geneeskunde": {
+    "en": "1 patient referred to physical medicine",
+    "fr": "1 patient référé en médecine physique"
+  },
+  "Pijnhistoriek 2023 tot 2026": {
+    "en": "Pain history 2023 to 2026",
+    "fr": "Historique de la douleur de 2023 à 2026"
+  },
+  "true": {
+    "en": "true",
+    "fr": "true"
+  },
+  "·": {
+    "en": "·",
+    "fr": "·"
+  },
+  "Gesprekken vandaag": {
+    "en": "Conversations today",
+    "fr": "Conversations aujourd'hui"
+  },
+  "Elke oproep eindigt in een ingeboekte afspraak of een doorschakeling naar een persoon.": {
+    "en": "Every call ends in a booked appointment or a transfer to a person.",
+    "fr": "Chaque appel se termine par une prise de rendez-vous ou un transfert vers une personne."
+  },
+  "Naam": {
+    "en": "Name",
+    "fr": "Nom"
+  },
+  "Triage": {
+    "en": "Triage",
+    "fr": "Triage"
+  },
+  "Afloop": {
+    "en": "Expiration",
+    "fr": "Expiration"
+  },
+  "Status": {
+    "en": "Status",
+    "fr": "Statut"
+  },
+  "col": {
+    "en": "col",
+    "fr": "col"
+  },
+  "row": {
+    "en": "row",
+    "fr": "rangée"
+  },
+  "(rood)": {
+    "en": "(red)",
+    "fr": "(rouge)"
+  },
+  "exclamation-triangle": {
+    "en": "exclamation triangle",
+    "fr": "triangle d'exclamation"
+  },
+  "Rode vlag": {
+    "en": "Red flag",
+    "fr": "Drapeau rouge"
+  },
+  "min": {
+    "en": "min",
+    "fr": "min"
+  },
+  "Pijnkliniek": {
+    "en": "Pain clinic",
+    "fr": "Clinique de la douleur"
+  },
+  "Eerste consultatie chronisch": {
+    "en": "First consultation chronic",
+    "fr": "Première consultation chronique"
+  },
+  "Consultatie niet chronisch": {
+    "en": "Consultation not chronic",
+    "fr": "Consultation non chronique"
+  },
+  "Procedure": {
+    "en": "Procedure",
+    "fr": "Procédure"
+  },
+  "Chronische pijn · uitgebreide intake": {
+    "en": "Chronic pain · extensive intake",
+    "fr": "Douleur chronique · consommation importante"
+  },
+  "BPI pijnintensiteit": {
+    "en": "BPI pain intensity",
+    "fr": "Intensité de la douleur BPI"
+  },
+  "BPI interferentie": {
+    "en": "BPI interference",
+    "fr": "Interférence BPI"
+  },
+  "PCS · catastroferen": {
+    "en": "PCS · catastrophizing",
+    "fr": "PCS · catastrophisant"
+  },
+  "PSEQ · zelfeffectiviteit": {
+    "en": "PSEQ · self-efficacy",
+    "fr": "PSEQ · auto-efficacité"
+  },
+  "Check-in maand 3": {
+    "en": "Month 3 check-in",
+    "fr": "Point au mois 3"
+  },
+  "Baseline → maand 3": {
+    "en": "Baseline → month 3",
+    "fr": "Bilan initial → mois 3"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  },
+  "Maand 3": {
+    "en": "Month 3",
+    "fr": "Mois 3"
+  }
+}

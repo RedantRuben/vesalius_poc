@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import {
   AgendaCaseDemo,
   DocumentCaseDemo,
@@ -58,25 +60,27 @@ export function GeneralSurgeryTriageDemo() {
 }
 
 export function GeneralSurgeryAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={DIRK}
       visits={VISITS}
       urgentInitials="SF"
-      referrals="1 patiënt naar spoed, 2 doorgestuurd naar een collega"
-      readyDetail="echo toegevoegd"
+      referrals={t("1 patiënt naar spoed, 2 doorgestuurd naar een collega")}
+      readyDetail={t("echo toegevoegd")}
     />
   );
 }
 
 export function GeneralSurgeryPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={DIRK}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Zwelling', 'Aard van de pijn']}
-      highlightField="Gaat terug"
+      highlightField={t("Gaat terug")}
       revealAt={{ 'Reden van consultatie': 2, Zwelling: 4, 'Aard van de pijn': 6 }}
       options={{ after: 3, rows: [['Ja', 'Nee', 'Weet ik niet']] }}
       finalOptions={[]}
@@ -89,14 +93,15 @@ export function GeneralSurgeryVoiceDemo() {
 }
 
 export function GeneralSurgeryScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={DIRK}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Heelkunde"
+      template={t("Heelkunde")}
       options={['Buikwand', 'Galblaas', 'Colorectaal', 'Proctologie', 'Kleine heelkunde']}
-      questionnaire="Liesbreuk"
+      questionnaire={t("Liesbreuk")}
     />
   );
 }
@@ -109,6 +114,7 @@ export function GeneralSurgeryMedicationDemo() {
 }
 
 export function GeneralSurgeryDocumentDemo() {
+  const t = useDemoText();
   return (
     <DocumentCaseDemo
       patient={DIRK}
@@ -121,9 +127,9 @@ export function GeneralSurgeryDocumentDemo() {
         title: 'Aanvraag opname',
         content: (
           <div className="mt-2 space-y-2.5 rounded-lg border border-[#E8EAEC] bg-white px-4 py-3 text-[12px] leading-relaxed">
-            <p>Dagziekenhuis · laparoscopisch herstel met mat (TEP) rechts · ASA II</p>
-            <p className="font-medium text-[#B4531A]">Allergie: pleisters</p>
-            <p className="font-medium text-[#B4531A]">Tamsulosine · verder nemen rond de ingreep, zoals besproken met Dr. Vesalius</p>
+            <p>{t("Dagziekenhuis · laparoscopisch herstel met mat (TEP) rechts · ASA II")}</p>
+            <p className="font-medium text-[#B4531A]">{t("Allergie: pleisters")}</p>
+            <p className="font-medium text-[#B4531A]">{t("Tamsulosine · verder nemen rond de ingreep, zoals besproken met Dr. Vesalius")}</p>
           </div>
         ),
       }}
@@ -138,6 +144,7 @@ const MEASURES = [
 ];
 
 export function GeneralSurgeryFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={DIRK}
@@ -145,10 +152,10 @@ export function GeneralSurgeryFollowUpDemo() {
       initials={['RI', 'DI', 'KP', 'NU']}
       alert={{ name: 'R. Ilioinguinalis', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in maand 3"
+      checkInTitle={t("Check-in maand 3")}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Baseline → maand 3" color={DIRK.color} />
+          <RecoveryScoreBars measures={MEASURES} period={t("Baseline → maand 3")} color={DIRK.color} />
         </div>
       }
       scores={FOLLOW_SCORES}
@@ -156,8 +163,8 @@ export function GeneralSurgeryFollowUpDemo() {
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Laparoscopisch herstel (Dirk)"
-      completedMoment="Maand 3 en 12"
+      treatment={t("Laparoscopisch herstel (Dirk)")}
+      completedMoment={t("Maand 3 en 12")}
     />
   );
 }

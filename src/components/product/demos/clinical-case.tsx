@@ -1,5 +1,8 @@
 'use client';
 
+import { useLocale } from 'next-intl';
+import { useDemoCopy, useDemoText } from './demo-localization';
+
 import { useId, useState, type ReactNode } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import { APP, AppButton, AppCard, AppFrame, AppIcon, DetailRow, Initials, StatusChip, type ScreeningStatus } from '../app-ui';
@@ -50,7 +53,7 @@ export const REFERRAL_STYLE = {
 
 const TRIAGE_GRID = 'grid grid-cols-[2.5rem_1fr_1.6fr] gap-3 md:grid-cols-[3rem_8rem_1fr_4.5rem_5rem]';
 
-export function TriageCaseDemo({ patient, rows, urgentInitials, alert, routingNote, referralStyles = REFERRAL_STYLE }: {
+export function TriageCaseDemo(props: {
   patient: DemoPatient;
   rows: TriageRow[];
   urgentInitials: string;
@@ -58,19 +61,22 @@ export function TriageCaseDemo({ patient, rows, urgentInitials, alert, routingNo
   referralStyles?: Record<string, string>;
   routingNote?: string;
 }) {
+  const t = useDemoText();
+  const { patient, rows, urgentInitials, alert, routingNote, referralStyles: suppliedReferralStyles = REFERRAL_STYLE } = useDemoCopy(props);
+  const referralStyles: Record<string, string> = useDemoCopy(suppliedReferralStyles);
   const step = useSteps(rows.length + 1, 400, 150);
   const flagged = step > rows.length;
   return (
-    <AppFrame active="screening" title="Screenings" actions={
+    <AppFrame active="screening" title={t("Screenings")} actions={
       <span className="hidden items-center gap-1 text-[11px] md:flex">
-        <span className="rounded-full px-2.5 py-1 text-[#949CB1]">Per dag</span>
-        <span className="rounded-full bg-[#EBF6F8] px-2.5 py-1">Als lijst</span>
+        <span className="rounded-full px-2.5 py-1 text-[#949CB1]">{t("Per dag")}</span>
+        <span className="rounded-full bg-[#EBF6F8] px-2.5 py-1">{t("Als lijst")}</span>
       </span>
     }>
-      <div className="overflow-hidden rounded-xl border border-[#E8EAEC] bg-white" role="table" aria-label="Screenings">
+      <div className="overflow-hidden rounded-xl border border-[#E8EAEC] bg-white" role="table" aria-label={t("Screenings")}>
         <div className={`${TRIAGE_GRID} bg-[#F4F5F8] px-4 py-2.5 text-[11px] font-medium`} role="row">
           {['Kanaal', 'Naam', 'Samenvatting', 'Openstaande taken', 'Status'].map((label, index) => (
-            <span key={label} className={index > 2 ? 'hidden md:block' : ''} role="columnheader">{label}</span>
+            <span key={label} className={index > 2 ? 'hidden md:block' : ''} role="columnheader">{t(label)}</span>
           ))}
         </div>
         {rows.slice(0, step).map(({ name, initials, channel, summary, referral, referralTitle, moment, tasks, status, attention }) => {
@@ -84,7 +90,7 @@ export function TriageCaseDemo({ patient, rows, urgentInitials, alert, routingNo
               className={`${TRIAGE_GRID} items-center border-t border-[#E8EAEC] px-4 py-3 text-[12px] ${red ? 'bg-[#FFE7ED]/60' : ''}`}
               role="row"
             >
-              <span className="flex items-center gap-1" aria-label={channel} role="cell">
+              <span className="flex items-center gap-1" aria-label={t(channel)} role="cell">
                 <AppIcon name={channel === 'telefoon' ? 'phone' : 'chat'} size={15} color={APP.primary} />
                 {red && <AppIcon name="exclamation-triangle" size={13} color={APP.accent} />}
               </span>
@@ -101,7 +107,7 @@ export function TriageCaseDemo({ patient, rows, urgentInitials, alert, routingNo
                   transition={{ delay: 0.25, duration: 0.3 }}
                   className={`inline-flex shrink-0 rounded-full px-2 py-0.5 text-[10px] font-semibold ${referralStyles[referral]}`}
                 >
-                  {attention && <span className="mr-1 text-[#F59E0C]" title="Aandachtspunt" aria-label="Aandachtspunt">●</span>}
+                  {attention && <span className="mr-1 text-[#F59E0C]" title={t("Aandachtspunt")} aria-label={t("Aandachtspunt")}>●</span>}
                   {referral}
                 </motion.span>}
                 {moment && <span className="inline-flex shrink-0 rounded-full bg-[#F1F2F5] px-2 py-0.5 text-[10px] font-semibold text-[#50596B]">{moment}</span>}
@@ -120,7 +126,7 @@ export function TriageCaseDemo({ patient, rows, urgentInitials, alert, routingNo
           transition={{ duration: 0.3, ease: EASE }}
           className="mt-3 rounded-xl shadow-[0_24px_40px_-20px_rgba(42,58,81,0.5)] md:ml-auto md:w-[420px]"
         >
-          <Warning patient={patient} name={alert.name} initials={urgentInitials} title="Aandacht" detail={alert.detail} />
+          <Warning patient={patient} name={alert.name} initials={urgentInitials} title={t("Aandacht")} detail={alert.detail} />
         </motion.div>
       )}
     </AppFrame>
@@ -132,7 +138,7 @@ const HOURS = ['09:00', '09:30', '10:00', '10:30', '11:00'];
 const SLOT_PX = 44;
 const ROOM_GRID = 'grid grid-cols-[3.25rem_repeat(3,minmax(0,1fr))]';
 
-export function AgendaCaseDemo({ patient, visits, urgentInitials, priorityInitials, referrals, readyDetail, decision, readyLabel = 'Vragenlijst ingevuld', hours = HOURS, roomLabels, dayLabel = 'maandag 9 november 2026', appointmentStyles, details }: {
+export function AgendaCaseDemo(props: {
   patient: DemoPatient;
   visits: Visit[];
   urgentInitials: string;
@@ -147,6 +153,8 @@ export function AgendaCaseDemo({ patient, visits, urgentInitials, priorityInitia
   details?: ReactNode;
   decision?: string;
 }) {
+  const t = useDemoText();
+  const { patient, visits, urgentInitials, priorityInitials, referrals, readyDetail, decision, readyLabel = t('Vragenlijst ingevuld'), hours = HOURS, roomLabels, dayLabel = 'maandag 9 november 2026', appointmentStyles, details } = useDemoCopy(props);
   const step = useSteps(visits.length + 1, 520, 400);
   const shown = visits.slice(0, step);
   const ready = step > visits.length;
@@ -156,19 +164,18 @@ export function AgendaCaseDemo({ patient, visits, urgentInitials, priorityInitia
       active="visits"
       title={
         <span>
-          {dayLabel} <span className="text-[#E8EAEC]">|</span>{' '}
+          {t(dayLabel)} <span className="text-[#E8EAEC]">|</span>{' '}
           <motion.span key={shown.length} initial={{ opacity: 0, y: -4 }} animate={{ opacity: 1, y: 0 }} className="inline-block text-[#06ACC1]">
             {shown.length}
           </motion.span>{' '}
-          afspraken
-        </span>
+          {t("afspraken")}</span>
       }
       actions={
         <span className="hidden items-center gap-1 text-[11px] md:flex">
           {['Dag', 'Week', 'Maand'].map((view, index) => (
-            <span key={view} className={`rounded-full px-2.5 py-1 ${index === 0 ? 'bg-[#EBF6F8]' : 'text-[#949CB1]'}`}>{view}</span>
+            <span key={view} className={`rounded-full px-2.5 py-1 ${index === 0 ? 'bg-[#EBF6F8]' : 'text-[#949CB1]'}`}>{t(view)}</span>
           ))}
-          <span className="ml-1 rounded-full bg-[#EBF6F8] px-2.5 py-1">Per ruimte</span>
+          <span className="ml-1 rounded-full bg-[#EBF6F8] px-2.5 py-1">{t("Per ruimte")}</span>
         </span>
       }
     >
@@ -180,7 +187,7 @@ export function AgendaCaseDemo({ patient, visits, urgentInitials, priorityInitia
               const room = index + 1;
               return (
                 <span key={room} className="flex items-center justify-between border-l-2 px-3 py-2 text-[11px] font-medium" style={{ borderLeftColor: color }}>
-                  {roomLabels?.[index] ?? `Room ${room}`}
+                  {roomLabels?.[index] ?? `${t("Room")} ${room}`}
                   <span className="flex h-5 w-5 items-center justify-center rounded-full bg-[#06ACC1] text-[10px] tabular-nums text-white">
                     {shown.filter((visit) => visit.room === room).length}
                   </span>
@@ -241,7 +248,7 @@ export function AgendaCaseDemo({ patient, visits, urgentInitials, priorityInitia
                           className="mt-1.5 inline-flex items-center gap-1 rounded-full bg-white px-1.5 py-0.5 text-[10px] font-medium text-[#1F9E6E] ring-1 ring-[#37C18D]/30"
                         >
                           <Check size={10} />
-                          <span className="max-w-0 overflow-hidden whitespace-nowrap transition-[max-width] duration-300 group-hover:max-w-[10rem] group-focus:max-w-[10rem]">{readyLabel}</span>
+                          <span className="max-w-0 overflow-hidden whitespace-nowrap transition-[max-width] duration-300 group-hover:max-w-[10rem] group-focus:max-w-[10rem]">{t(readyLabel)}</span>
                           {readyDetail && <span className="hidden whitespace-nowrap group-hover:inline group-focus:inline">· {readyDetail}</span>}
                         </motion.span>
                       )}
@@ -272,15 +279,16 @@ function Chat({ lines, count, options, attachment }: {
   options?: { after: number; rows: string[][]; selected?: string };
   attachment?: { line: number; content: ReactNode };
 }) {
+  const t = useDemoText();
   return (
     <div className="flex flex-col gap-2.5">
       {lines.slice(0, count).map((message, index) => {
         if (attachment?.line === index) return <PatientBubble key={message}>{attachment.content}</PatientBubble>;
         const assistant = index % 2 === 0;
         return assistant ? (
-          <BotBubble key={message}><span className="sr-only">Assistent: </span>{message}</BotBubble>
+          <BotBubble key={message}><span className="sr-only">{t("Assistent:")}</span>{message}</BotBubble>
         ) : (
-          <PatientBubble key={message}><span className="sr-only">Patiënt: </span>{message}</PatientBubble>
+          <PatientBubble key={message}><span className="sr-only">{t("Patiënt:")}</span>{message}</PatientBubble>
         );
       })}
       {options && (count === options.after || (count === options.after + 1 && options.selected)) && options.rows.map((row) => (
@@ -290,7 +298,7 @@ function Chat({ lines, count, options, attachment }: {
   );
 }
 
-export function PreConsultationCaseDemo({ patient, chat, summaries, openSections, highlightField, revealAt, options, attachment, summaryAttachment, summaryLead, finalContent, highlightSections = [], finalOptions = ['Ja', 'Nee'] }: {
+export function PreConsultationCaseDemo(props: {
   patient: DemoPatient;
   chat: string[];
   summaries: IntakeSummary[];
@@ -305,28 +313,30 @@ export function PreConsultationCaseDemo({ patient, chat, summaries, openSections
   highlightSections?: string[];
   finalOptions?: string[];
 }) {
+  const t = useDemoText();
+  const { patient, chat, summaries, openSections, highlightField, revealAt, options, attachment, summaryAttachment, summaryLead, finalContent, highlightSections = [], finalOptions = ['Ja', 'Nee'] } = useDemoCopy(props);
   const step = useSteps(chat.length, 1000, 400);
   const [summary, setSummary] = useState(0);
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
   const activeSummary = summaries[summary];
   const summaryId = useId();
-  const { intro, progress, placeholder } = MED_UI.nl;
+  const { intro, progress, placeholder } = useDemoCopy(MED_UI.nl);
 
   return (
     <div className="grid grid-cols-1 items-start gap-5 md:grid-cols-[300px_minmax(0,1fr)]">
       <Phone intro={intro} progress={progress} placeholder={placeholder} fill={10 + step * 7} scrollableTranscript={Boolean(attachment || finalContent) || chat.length > 5}>
         <Chat lines={chat} count={step} options={options} attachment={attachment} />
         {step === chat.length && finalContent}
-        {step === chat.length && finalOptions.length > 0 && <Choices options={finalOptions} />}
+        {step === chat.length && finalOptions.length > 0 && <Choices options={finalOptions.map(t)} />}
       </Phone>
 
       <AppCard
         icon="chat"
-        title="Samenvatting"
-        action={<AppButton variant="subtle" icon="copy">Kopieer</AppButton>}
+        title={t("Samenvatting")}
+        action={<AppButton variant="subtle" icon="copy">{t("Kopieer")}</AppButton>}
         bodyClassName="px-4 pb-2"
       >
-        <div className="-mx-4 flex gap-5 overflow-x-auto border-b border-[#E8EAEC] px-4 text-[13px]" role="tablist" aria-label="Voorbeeldvragenlijst">
+        <div className="-mx-4 flex gap-5 overflow-x-auto border-b border-[#E8EAEC] px-4 text-[13px]" role="tablist" aria-label={t("Voorbeeldvragenlijst")}>
           {summaries.map(({ title }, index) => (
             <button
               key={title}
@@ -393,7 +403,9 @@ export function PreConsultationCaseDemo({ patient, chat, summaries, openSections
   );
 }
 
-export function VoiceCaseDemo({ patient, chat, task, taskDetail, chatFooter, callLog }: { patient: DemoPatient; chat: string[]; task: string; taskDetail?: ReactNode; chatFooter?: string; callLog?: ReactNode }) {
+export function VoiceCaseDemo(props: { patient: DemoPatient; chat: string[]; task: string; taskDetail?: ReactNode; chatFooter?: string; callLog?: ReactNode }) {
+  const t = useDemoText();
+  const { patient, chat, task, taskDetail, chatFooter, callLog } = useDemoCopy(props);
   const lines = chat.length;
   const step = useSteps(lines + 2, 1000, 500);
   const complete = step >= lines + 2;
@@ -407,7 +419,7 @@ export function VoiceCaseDemo({ patient, chat, task, taskDetail, chatFooter, cal
           </span>
           <span>
             <span className="block text-sm font-semibold">+32 4•• •• 71 05</span>
-            <span className="block text-[11px] text-white/60">{step >= 1 ? 'Oproep beantwoord' : 'Inkomende oproep…'}</span>
+            <span className="block text-[11px] text-white/60">{step >= 1 ? t("Oproep beantwoord") : t("Inkomende oproep…")}</span>
           </span>
         </div>
         <div className="flex flex-col gap-2.5">
@@ -428,7 +440,7 @@ export function VoiceCaseDemo({ patient, chat, task, taskDetail, chatFooter, cal
 
       <div className="flex flex-col gap-3">
         <div><StatusChip status={complete ? 'COMPLETED' : step >= 1 ? 'IN_PROGRESS' : 'STARTED'} /></div>
-        <AppCard icon="list-checked" title="Taken" bodyClassName="p-3">
+        <AppCard icon="list-checked" title={t("Taken")} bodyClassName="p-3">
           {step > lines ? (
             <motion.div
               initial={{ opacity: 0, y: 6 }}
@@ -442,24 +454,23 @@ export function VoiceCaseDemo({ patient, chat, task, taskDetail, chatFooter, cal
             </motion.div>
           ) : <p className="px-1 py-1 text-[12px] text-[#949CB1]">…</p>}
         </AppCard>
-        <AppCard icon="file-medical-alt" title="Details" bodyClassName="px-4 py-2">
-          <DetailRow label="Patiënt" value={<Patient patient={patient} />} />
-          <DetailRow label="Kanaal" value={
+        <AppCard icon="file-medical-alt" title={t("Details")} bodyClassName="px-4 py-2">
+          <DetailRow label={t("Patiënt")} value={<Patient patient={patient} />} />
+          <DetailRow label={t("Kanaal")} value={
             <span className="inline-flex items-center gap-1.5">
-              <AppIcon name="phone-incoming" size={13} color={APP.primary} /> Inkomend gesprek
-            </span>
+              <AppIcon name="phone-incoming" size={13} color={APP.primary} /> {t("Inkomend gesprek")}</span>
           } />
-          <DetailRow label="Taal" value="Nederlands" />
-          <DetailRow label="Doorverbonden" value={complete ? <span className="font-medium text-[#1F9E6E]">Niet nodig</span> : '–'} />
+          <DetailRow label={t("Taal")} value={t("Nederlands")} />
+          <DetailRow label={t("Doorverbonden")} value={complete ? <span className="font-medium text-[#1F9E6E]">{t("Niet nodig")}</span> : '–'} />
         </AppCard>
-        <AppButton className="w-full py-2.5">Toon transcript</AppButton>
+        <AppButton className="w-full py-2.5">{t("Toon transcript")}</AppButton>
       </div>
       {callLog && <div className="md:col-span-2">{callLog}</div>}
     </div>
   );
 }
 
-export function ScribeCaseDemo({ patient, chat, note, template, options, questionnaire, featuredSource, clinicianRole = 'Arts', speakers, featuredSections, noteLead, noteFooter, templateOptionPrefix, templateSelected = 0, sessionLabel, noteTables }: {
+export function ScribeCaseDemo(props: {
   patient: DemoPatient;
   chat: string[];
   note: string[][];
@@ -477,7 +488,9 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
   sessionLabel?: string;
   noteTables?: Partial<Record<string, { headers: string[]; rows: string[][] }>>;
 }) {
-  const professionalRole = useProfessionCopy(clinicianRole, 'reader');
+  const t = useDemoText();
+  const { patient, chat, note, template, options, questionnaire, featuredSource, clinicianRole = 'Arts', speakers, featuredSections, noteLead, noteFooter, templateOptionPrefix, templateSelected = 0, sessionLabel, noteTables } = useDemoCopy(props);
+  const professionalRole = useProfessionCopy(t(clinicianRole), 'reader');
   const lines = chat.length;
   const step = useSteps(lines + 2, 1300, 500);
   const recording = step <= lines;
@@ -490,25 +503,24 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
       <div className="grid grid-cols-1 gap-4 lg:grid-cols-[1fr_220px]">
         <AppCard
           icon="microphone"
-          title={sessionLabel ? 'Sessie' : 'Consultatie'}
+          title={sessionLabel ? t("Sessie") : t("Consultatie")}
           bodyClassName="flex flex-col gap-3 p-4"
           action={
             <span className="flex items-center gap-1.5">
               <TemplatePicker label={template} options={options} optionPrefix={templateOptionPrefix} selected={templateSelected} />
-              <span className="hidden rounded-lg px-2.5 py-1 text-[11px] ring-1 ring-[#E8EAEC] md:inline">Automatisch</span>
+              <span className="hidden rounded-lg px-2.5 py-1 text-[11px] ring-1 ring-[#E8EAEC] md:inline">{t("Automatisch")}</span>
               <AppButton variant={recording ? 'danger' : 'subtle'} icon="microphone" className="hidden md:inline-flex">
-                {recording ? 'Stop' : 'Opnemen'}
+                {recording ? t("Stop") : t("Opnemen")}
               </AppButton>
             </span>
           }
         >
           {recording && (
             <div className="flex items-center gap-3">
-              <AppButton variant="subtle" icon="eye">Toon transcript</AppButton>
+              <AppButton variant="subtle" icon="eye">{t("Toon transcript")}</AppButton>
               <span className="flex items-center gap-2 text-[11px] text-[#4E5670]">
                 <span className="h-3 w-3 animate-pulse rounded-full bg-[#DE3C4B]" />
-                Microfoon actief
-              </span>
+                {t("Microfoon actief")}</span>
             </div>
           )}
           <AnimatePresence mode="wait">
@@ -516,7 +528,7 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
               <motion.div key="transcript" exit={{ opacity: 0 }} className="flex min-h-[190px] flex-col gap-2.5 rounded-lg border border-[#E8EAEC] bg-[#F9FAFB] p-3">
                 {chat.slice(0, step).map((message, index) => (
                   <motion.p key={message} initial={{ opacity: 0, y: 6 }} animate={{ opacity: 1, y: 0 }} className="text-[12px] leading-snug">
-                    <span className={`font-semibold ${index % 2 ? 'text-[#0B759F]' : 'text-[#06ACC1]'}`}>{speakers?.[index] ?? (index % 2 ? 'Patiënt' : professionalRole)}: </span>
+                    <span className={`font-semibold ${index % 2 ? 'text-[#0B759F]' : 'text-[#06ACC1]'}`}>{speakers?.[index] ?? (index % 2 ? t("Patiënt") : professionalRole)}: </span>
                     {message}
                   </motion.p>
                 ))}
@@ -524,13 +536,12 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
             ) : step === lines + 1 ? (
               <motion.div key="generating" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="flex min-h-[48px] items-center gap-2 rounded-lg bg-[#EBF6F8] px-3 py-2.5 text-[12px]">
                 <AppIcon name="refresh-double" size={14} color={APP.primary} />
-                Nota wordt gegenereerd…
-              </motion.div>
+                {t("Nota wordt gegenereerd…")}</motion.div>
             ) : (
               <motion.div key="summary" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="flex flex-col gap-2">
                 <div className="flex items-center justify-between gap-2 rounded-lg bg-[#F4F5F8] px-3 py-2 text-[11px]">
-                  <span>Gegenereerd met sjabloon <b>{template}</b></span>
-                  <AppButton variant="subtle" icon="copy">Kopieer</AppButton>
+                  <span>{t("Gegenereerd met sjabloon")} <b>{template}</b></span>
+                  <AppButton variant="subtle" icon="copy">{t("Kopieer")}</AppButton>
                 </div>
                 {noteLead}
                 {[...primary, ...secondary].map(([title, detail], index) => (
@@ -541,12 +552,12 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
                         <span className="ml-2 rounded-full bg-[#F4F5F8] px-2 py-0.5 text-[10px] font-medium text-[#4E5670]">{featuredSource}</span>
                       )}
                     </h3>
-                    {noteTables?.[title] && <ExampleTable caption={`${title} · Voorbeelddata`} headers={noteTables[title].headers} rows={noteTables[title].rows} />}
+                    {noteTables?.[title] && <ExampleTable caption={`${title} · ${t("Voorbeelddata")}`} headers={noteTables[title].headers} rows={noteTables[title].rows} />}
                     <p className={`text-[12.5px] leading-relaxed ${index >= primary.length && !full ? 'line-clamp-1 text-[#4E5670]' : ''}`}>{detail}</p>
                   </section>
                 ))}
                 <button type="button" aria-expanded={full} onClick={() => setFull(!full)} className="self-start px-1 text-[12px] font-medium text-[#06ACC1] hover:underline">
-                  {full ? 'Toon minder' : 'Toon volledige nota'}
+                  {full ? t("Toon minder") : t("Toon volledige nota")}
                 </button>
                 {noteFooter}
               </motion.div>
@@ -555,10 +566,10 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
         </AppCard>
 
         <AppCard icon="user" title={<Patient patient={patient} />} bodyClassName="px-4 py-2" className="self-start">
-          <DetailRow label="Geboortedatum" value={patient.dob} />
-          <DetailRow label="Vragenlijst" value={questionnaire} />
-          {sessionLabel && <DetailRow label="Sessie" value={sessionLabel} />}
-          <DetailRow label="Taal" value="Nederlands" />
+          <DetailRow label={t("Geboortedatum")} value={patient.dob} />
+          <DetailRow label={t("Vragenlijst")} value={questionnaire} />
+          {sessionLabel && <DetailRow label={t("Sessie")} value={sessionLabel} />}
+          <DetailRow label={t("Taal")} value={t("Nederlands")} />
         </AppCard>
       </div>
     </AppFrame>
@@ -567,7 +578,7 @@ export function ScribeCaseDemo({ patient, chat, note, template, options, questio
 
 const LETTER_SECTIONS = ['REDEN VOOR CONTACT', 'ANAMNESE', 'KLINISCH ONDERZOEK', 'AANVULLENDE ONDERZOEKEN', 'DIAGNOSE', 'CONCLUSIE', 'BELEID'];
 
-export function DocumentCaseDemo({ patient, documents, letter, letterPreview, consentRisks, generationOrder = [0, 3, 2, 1], featuredDocument, letterToggle = 'Toon volledige brief', letterIndex = 1, letterHighlight, documentBadges }: {
+export function DocumentCaseDemo(props: {
   patient: DemoPatient;
   documents: string[][];
   letter: string[];
@@ -580,6 +591,8 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
   letterHighlight?: string;
   documentBadges?: Partial<Record<number, string>>;
 }) {
+  const t = useDemoText();
+  const { patient, documents, letter, letterPreview, consentRisks, generationOrder = [0, 3, 2, 1], featuredDocument, letterToggle = 'Toon volledige brief', letterIndex = 1, letterHighlight, documentBadges } = useDemoCopy(props);
   const step = useSteps(generationOrder.length, 1000, 900);
   const [fullLetter, setFullLetter] = useState(false);
   const [fullConsent, setFullConsent] = useState(false);
@@ -591,13 +604,13 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
       <div className="rounded-xl border border-[#E8EAEC] bg-white">
         <div className="flex gap-5 overflow-x-auto border-b border-[#E8EAEC] px-4 text-[13px]">
           {tabs.map((tab) => (
-            <span key={tab} className={`py-2.5 ${tab === 'Documenten' ? 'border-b-2 border-[#06ACC1] text-[#2A3A51]' : 'text-[#4E5670]'}`}>{tab}</span>
+            <span key={tab} className={`py-2.5 ${tab === 'Documenten' ? 'border-b-2 border-[#06ACC1] text-[#2A3A51]' : 'text-[#4E5670]'}`}>{t(tab)}</span>
           ))}
         </div>
         <div className="flex flex-col gap-3 p-4">
           <div className="flex flex-col justify-between gap-3 md:flex-row md:items-center">
-            <p className="text-[14px] font-semibold">Documentsjablonen</p>
-            <AppButton variant="bordered" icon="plus">Sjablonen openen</AppButton>
+            <p className="text-[14px] font-semibold">{t("Documentsjablonen")}</p>
+            <AppButton variant="bordered" icon="plus">{t("Sjablonen openen")}</AppButton>
           </div>
           <div className="flex flex-col gap-2">
             {documents.map(([label, description, status], index) => {
@@ -610,7 +623,7 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
                       <span className="text-[12.5px] font-medium">{label}</span>
                       {documentBadges?.[index] && <span className="rounded-full bg-[#F4F5F8] px-2 py-0.5 text-[10px] font-semibold text-[#4E5670]">{documentBadges[index]}</span>}
                       <span className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${complete ? 'bg-[#E9FFF7] text-[#1F9E6E]' : 'bg-[#F4F5F8] text-[#949CB1]'}`}>
-                        {complete ? status : generationOrder.includes(index) ? 'Wordt gegenereerd…' : status}
+                        {complete ? status : generationOrder.includes(index) ? t("Wordt gegenereerd…") : status}
                       </span>
                     </span>
                     <span className="block text-[11px] text-[#949CB1]">{description}</span>
@@ -632,11 +645,11 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
               >
                 <AppIcon name="file-check-alt" size={18} color={APP.primary} className="mt-0.5" />
                 <div className="min-w-0 flex-1">
-                  <p className="text-[12.5px] font-medium">{featuredDocument?.index === index ? featuredDocument.title : documents[index][0]} <span className="font-normal text-[#949CB1]">· Vandaag</span></p>
+                  <p className="text-[12.5px] font-medium">{featuredDocument?.index === index ? featuredDocument.title : documents[index][0]} <span className="font-normal text-[#949CB1]">{t("· Vandaag")}</span></p>
                   {featuredDocument?.index === index ? featuredDocument.content : index === letterIndex && fullLetter ? (
                     <div className="mt-2 space-y-2.5 rounded-lg border border-[#E8EAEC] bg-white px-4 py-3 text-[12px] leading-relaxed">
                       {letter.map((paragraph) => {
-                        const heading = LETTER_SECTIONS.find((section) => paragraph.startsWith(`${section} `));
+                        const heading = LETTER_SECTIONS.map(t).find((section) => paragraph.startsWith(`${section} `));
                         return heading ? (
                           <section key={heading}>
                             <h3 className="text-[13px] font-semibold tracking-[0.06em] text-[#0B759F] [font-variant-caps:all-small-caps]">{heading.toLowerCase()}</h3>
@@ -652,13 +665,13 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
                   ) : <p className="text-[11.5px] leading-snug text-[#4E5670]">{index === letterIndex ? letterPreview : documents[index][1]}</p>}
                   {index === letterIndex && (
                     <button type="button" aria-expanded={fullLetter} onClick={() => setFullLetter(!fullLetter)} className="mt-1.5 text-[12px] font-medium text-[#06ACC1] hover:underline">
-                      {fullLetter ? 'Toon minder' : letterToggle}
+                      {fullLetter ? t("Toon minder") : t(letterToggle)}
                     </button>
                   )}
                   {index === 2 && consentRisks && (
                     <>
                       <button type="button" aria-expanded={fullConsent} onClick={() => setFullConsent(!fullConsent)} className="mt-1.5 text-[12px] font-medium text-[#06ACC1] hover:underline">
-                        {fullConsent ? 'Verberg besproken risico’s' : 'Toon besproken risico’s'}
+                        {fullConsent ? t("Verberg besproken risico’s") : t("Toon besproken risico’s")}
                       </button>
                       {fullConsent && (
                         <ul className="mt-2 space-y-1.5 text-xs">
@@ -679,12 +692,15 @@ export function DocumentCaseDemo({ patient, documents, letter, letterPreview, co
   );
 }
 
-export function RecoveryScoreBars({ measures, period, color, locale = 'nl' }: {
+export function RecoveryScoreBars(props: {
   measures: { label: string; min?: number; max: number; before: number | null; after: number; suffix?: string; showRange?: boolean; higherIsBetter?: boolean }[];
   period: string;
   color: string;
   locale?: string;
 }) {
+  const t = useDemoText();
+  const activeLocale = useLocale();
+  const { measures, period, color, locale = activeLocale } = useDemoCopy(props);
   return (
     <>
       <p className="mb-2 text-[11px] text-[#949CB1]">{period}</p>
@@ -694,7 +710,7 @@ export function RecoveryScoreBars({ measures, period, color, locale = 'nl' }: {
             <p className="mb-1 flex justify-between gap-2 text-[11px]">
               <span className="inline-flex flex-wrap items-center gap-1.5">
                 {label} {showRange && <span className="text-[#949CB1]">· {min}–{max}{suffix}</span>}
-                <span className="rounded-full bg-[#E9FFF7] px-1.5 py-px text-[9.5px] font-semibold text-[#1F9E6E]">{higherIsBetter ? '↑ hoger = beter' : '↓ lager = beter'}</span>
+                <span className="rounded-full bg-[#E9FFF7] px-1.5 py-px text-[9.5px] font-semibold text-[#1F9E6E]">{higherIsBetter ? t("↑ hoger = beter") : t("↓ lager = beter")}</span>
               </span>
               <span className="shrink-0 tabular-nums text-[#4E5670]">
                 {before !== null && <>{before.toLocaleString(locale)}{suffix} → </>}<b className="text-[#2A3A51]">{after.toLocaleString(locale)}{suffix}</b>
@@ -726,11 +742,12 @@ export function RecoveryScoreBars({ measures, period, color, locale = 'nl' }: {
   );
 }
 
-export function ExampleTable({ caption, headers, rows }: {
+export function ExampleTable(props: {
   caption: ReactNode;
   headers: string[];
   rows: string[][];
 }) {
+  const { caption, headers, rows } = useDemoCopy(props);
   return (
     <div className="overflow-x-auto">
     <table className={`w-full table-fixed text-left text-[11px] leading-snug ${headers.length > 4 ? 'min-w-[35rem]' : ''}`}>
@@ -754,7 +771,7 @@ export function ExampleTable({ caption, headers, rows }: {
   );
 }
 
-export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkInTitle, charts, scores, scoreHeaders, questionnaires, planIntro, treatment, completedMoment, checkInNote, greeting = 'Hallo Dr. Vesalius!', planNote = 'Elke vragenlijst gaat opnieuw de rode vlaggen na.', plansTitle = 'Vragenlijsten per behandeling' }: {
+export function FollowUpCaseDemo(props: {
   patient: DemoPatient;
   rows: string[][];
   initials: string[];
@@ -773,6 +790,8 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
   planNote?: string;
   plansTitle?: string;
 }) {
+  const t = useDemoText();
+  const { patient, rows, initials, alert, chat, checkInTitle, charts, scores, scoreHeaders, questionnaires, planIntro, treatment, completedMoment, checkInNote, greeting = 'Hallo Dr. Vesalius!', planNote = 'Elke vragenlijst gaat opnieuw de rode vlaggen na.', plansTitle = 'Vragenlijsten per behandeling' } = useDemoCopy(props);
   const professionalPlanIntro = useProfessionCopy(planIntro, 'reader');
   const professionalScores = useProfessionCopy(scores, 'reader');
   const step = useSteps(rows.length + 2, 720, 450);
@@ -784,16 +803,16 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
   return (
     <AppFrame
       active="dashboard"
-      title={greeting}
+      title={t(greeting)}
       subtitle={
         <span className={`inline-flex items-center gap-1 ${hasAlert ? 'text-[#DE3C4B]' : ''}`}>
           <AppIcon name="exclamation-triangle" size={11} color={hasAlert ? '#DE3C4B' : APP.darkGrey} />
-          {hasAlert ? 'U hebt 1 waarschuwingstaak' : 'Geen waarschuwingstaken'}
+          {hasAlert ? t("U hebt 1 waarschuwingstaak") : t("Geen waarschuwingstaken")}
         </span>
       }
     >
       <div className="grid grid-cols-1 items-start gap-4 md:grid-cols-2">
-        <AppCard tone="widget" icon="clipboard-notes" title="Recente screenings" bodyClassName="flex min-h-[236px] flex-col gap-2 p-3">
+        <AppCard tone="widget" icon="clipboard-notes" title={t("Recente screenings")} bodyClassName="flex min-h-[236px] flex-col gap-2 p-3">
           {rows.map(([name, reason], index) => {
             if (step < rows.length - index) return null;
             const mainPatient = initials[index] === patient.initials;
@@ -832,16 +851,16 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
           })}
         </AppCard>
 
-        <AppCard tone="widget" icon="exclamation-triangle" title="Waarschuwingstaken" bodyClassName="flex min-h-[120px] flex-col justify-center p-3">
+        <AppCard tone="widget" icon="exclamation-triangle" title={t("Waarschuwingstaken")} bodyClassName="flex min-h-[120px] flex-col justify-center p-3">
           {hasAlert ? (
             <motion.div initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }} className="flex flex-col gap-3">
               <div className="flex items-start gap-2.5 rounded-lg bg-[#FFE7ED] px-3 py-2.5 text-[12px]">
                 <AppIcon name="exclamation-triangle" size={15} color={APP.accent} className="mt-0.5" />
                 <p><b>{alert.name}</b> · {alert.detail}</p>
               </div>
-              <AppButton className="w-full py-2">Bekijk alle taken</AppButton>
+              <AppButton className="w-full py-2">{t("Bekijk alle taken")}</AppButton>
             </motion.div>
-          ) : <p className="text-center text-[12px] text-[#949CB1]">Geen waarschuwingstaken</p>}
+          ) : <p className="text-center text-[12px] text-[#949CB1]">{t("Geen waarschuwingstaken")}</p>}
         </AppCard>
       </div>
 
@@ -853,7 +872,7 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
                 <AppCard
                   icon="user"
                   title={<Patient patient={patient} />}
-                  action={<span className="text-[10.5px] font-medium text-[#949CB1]">Voorbeelddata</span>}
+                  action={<span className="text-[10.5px] font-medium text-[#949CB1]">{t("Voorbeelddata")}</span>}
                   bodyClassName="grid grid-cols-1 gap-5 p-4 md:grid-cols-[0.9fr_1.1fr]"
                 >
                   <div>
@@ -874,14 +893,14 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
                   <div className="min-w-0">
                     {charts}
                     <ExampleTable
-                      caption="Herstel · Voorbeelddata"
+                      caption={t("Herstel · Voorbeelddata")}
                       headers={scoreHeaders}
                       rows={professionalScores}
                     />
                   </div>
                 </AppCard>
 
-                <AppCard icon="list-checked" title={plansTitle}>
+                <AppCard icon="list-checked" title={t(plansTitle)}>
                   <p className="mb-3 max-w-xl text-[11.5px] leading-snug text-[#4E5670]">{professionalPlanIntro}</p>
                   <div className="grid grid-cols-1 items-start gap-3 md:grid-cols-3">
                     {[...new Set(questionnaires.map(([name]) => name))].map((name) => (
@@ -895,8 +914,7 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
                                 <span className="font-medium">{label}</span>
                                 {name === treatment && moment === completedMoment && (
                                   <span className="inline-flex items-center gap-0.5 rounded-full bg-[#E9FFF7] px-1.5 py-0.5 text-[9.5px] font-semibold text-[#1F9E6E]">
-                                    <Check size={9} /> Ingevuld
-                                  </span>
+                                    <Check size={9} /> {t("Ingevuld")}</span>
                                 )}
                               </span>
                               <span className="block text-[#4E5670]">{questions}</span>
@@ -908,7 +926,7 @@ export function FollowUpCaseDemo({ patient, rows, initials, alert, chat, checkIn
                   </div>
                   <p className="mt-3 flex items-center gap-1.5 text-[11px] text-[#4E5670]">
                     <AppIcon name="exclamation-triangle" size={11} color={APP.darkGrey} />
-                    {planNote}
+                    {t(planNote)}
                   </p>
                 </AppCard>
               </div>

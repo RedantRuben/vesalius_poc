@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import { useState } from 'react';
 import {
   AgendaCaseDemo,
@@ -42,13 +44,14 @@ export function GastroTriageDemo() {
 }
 
 export function GastroAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={EVA}
       visits={VISITS}
       urgentInitials="LF"
       roomLabels={['Room 1', 'Room 2', 'Room 3 (endoscopie)']}
-      referrals="1 patiënt naar de spoed, 1 doorgestuurd naar een andere dienst"
+      referrals={t("1 patiënt naar de spoed, 1 doorgestuurd naar een andere dienst")}
     />
   );
 }
@@ -70,14 +73,15 @@ function BristolShape({ type }: { type: number }) {
 }
 
 function BristolChoices() {
+  const t = useDemoText();
   const [selected, setSelected] = useState<number[]>([]);
   return (
-    <div role="group" aria-label="Bristol-schaal · kies één of meerdere types" className="grid grid-cols-4 gap-2 pt-1">
+    <div role="group" aria-label={t("Bristol-schaal · kies één of meerdere types")} className="grid grid-cols-4 gap-2 pt-1">
       {BRISTOL_LABELS.map((label, index) => {
         const type = index + 1;
         const active = selected.includes(type);
-        return <button key={type} type="button" aria-label={`Bristol type ${type}: ${label}`} aria-pressed={active} onClick={() => setSelected(current => active ? current.filter(value => value !== type) : [...current, type])} className={`rounded-lg px-1 py-1.5 text-[11px] font-medium text-[#06ACC1] ring-1 ring-[#06ACC1] ${active ? 'bg-[#EBF6F8]' : ''}`}>
-          <BristolShape type={type} />Type {type}
+        return <button key={type} type="button" aria-label={`Bristol type ${type}: ${t(label)}`} aria-pressed={active} onClick={() => setSelected(current => active ? current.filter(value => value !== type) : [...current, type])} className={`rounded-lg px-1 py-1.5 text-[11px] font-medium text-[#06ACC1] ring-1 ring-[#06ACC1] ${active ? 'bg-[#EBF6F8]' : ''}`}>
+          <BristolShape type={type} />{t("Type")} {type}
         </button>;
       })}
     </div>
@@ -85,13 +89,14 @@ function BristolChoices() {
 }
 
 export function GastroPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={EVA}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Aard van de pijn', 'Rode vlaggen']}
-      highlightField="Verband met stoelgang"
+      highlightField={t("Verband met stoelgang")}
       highlightSections={['Rode vlaggen']}
       revealAt={{ 'Reden van consultatie': 2, 'Aard van de pijn': 4 }}
       options={{ after: 3, rows: [['Minder', 'Erger', 'Geen verschil']], selected: 'Minder' }}
@@ -106,14 +111,15 @@ export function GastroVoiceDemo() {
 }
 
 export function GastroScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={EVA}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Gastro-enterologie"
+      template={t("Gastro-enterologie")}
       options={['Darm', 'Maag en slokdarm', 'Lever', 'Endoscopie']}
-      questionnaire="Prikkelbare darm"
+      questionnaire={t("Prikkelbare darm")}
     />
   );
 }
@@ -143,15 +149,16 @@ const MEASURES = [
 ];
 
 function BristolProgress() {
+  const t = useDemoText();
   return (
-    <div className="mt-3 text-[11px] text-[#4E5670]" aria-label="Stoelgang volgens Bristol · voorbeelddata">
-      <p className="mb-2 font-semibold">Stoelgang (Bristol) · Voorbeelddata</p>
+    <div className="mt-3 text-[11px] text-[#4E5670]" aria-label={t("Stoelgang volgens Bristol · voorbeelddata")}>
+      <p className="mb-2 font-semibold">{t("Stoelgang (Bristol) · Voorbeelddata")}</p>
       <div className="grid grid-cols-2 gap-2">
         {[
           { period: 'Baseline · wisselend 1 tot 6', types: [1, 6] },
           { period: 'Week 6 · meestal 4 à 5', types: [4, 5] },
         ].map(({ period, types }) => <div key={period} className="rounded-lg border border-[#E8EAEC] px-2 py-2">
-          <p>{period}</p>
+          <p>{t(period)}</p>
           <div className="mt-1 flex gap-2">{types.map(type => <span key={type} className="min-w-0 flex-1 text-center"><BristolShape type={type} />{type}</span>)}</div>
         </div>)}
       </div>
@@ -160,6 +167,7 @@ function BristolProgress() {
 }
 
 export function GastroFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={EVA}
@@ -167,15 +175,15 @@ export function GastroFollowUpDemo() {
       initials={['PH', 'ES', 'II', 'FF']}
       alert={{ name: 'P. Haustra', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 6"
-      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period="Baseline → week 6" color={EVA.color} /><BristolProgress /></div>}
+      checkInTitle={t("Check-in week 6")}
+      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period={t("Baseline → week 6")} color={EVA.color} /><BristolProgress /></div>}
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Baseline', 'Week 6']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Dieet + medicatie (Eva)"
-      completedMoment="Week 6"
+      treatment={t("Dieet + medicatie (Eva)")}
+      completedMoment={t("Week 6")}
     />
   );
 }

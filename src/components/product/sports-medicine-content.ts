@@ -132,6 +132,6 @@ export const SPORTS_MEDICINE_STEPS: Record<SiteLocale, Record<ModuleKey, [string
 
 export const SPORTS_MEDICINE_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Koen Soleus, 42, achillespeespijn · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Koen Soleus, 42, Achilles pain · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Koen Soleus, 42 ans, douleur achilléenne · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Koen Soleus, 42, Achilles pain · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Koen Soleus, 42 ans, douleur achilléenne · étape ${step} sur ${total}`,
 };

@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import { APP, AppCard, AppIcon } from '../app-ui';
 import {
   AgendaCaseDemo, DocumentCaseDemo, ExampleTable, FollowUpCaseDemo,
@@ -43,14 +45,15 @@ export function PainClinicTriageDemo() {
 }
 
 function AgendaDetails() {
+  const t = useDemoText();
   return (
     <div className="mt-2">
       <div className="mb-2 flex flex-wrap gap-2">
-        {Object.keys(APPOINTMENTS).map(label => <span key={label} className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${REFERRALS[label as keyof typeof APPOINTMENTS]}`}>{label}</span>)}
+        {Object.keys(APPOINTMENTS).map(label => <span key={label} className={`rounded-full px-2 py-0.5 text-[10px] font-semibold ${REFERRALS[label as keyof typeof APPOINTMENTS]}`}>{t(label)}</span>)}
       </div>
       <p className="mb-3 text-[11px] text-[#949CB1]">{DURATION_NOTE}</p>
-      <AppCard icon="calendar-alt" title="Procedureslots · Room 3" bodyClassName="p-3">
-        <ExampleTable caption="Herhaalinspuitingen · Voorbeelddata" headers={['Uur', 'Patiënt', 'Reden']} rows={VISITS.filter(visit => visit.room === 3).map(visit => [visit.time, visit.name, visit.reason])} />
+      <AppCard icon="calendar-alt" title={t("Procedureslots · Room 3")} bodyClassName="p-3">
+        <ExampleTable caption={t("Herhaalinspuitingen · Voorbeelddata")} headers={['Uur', 'Patiënt', 'Reden']} rows={VISITS.filter(visit => visit.room === 3).map(visit => [visit.time, visit.name, visit.reason])} />
       </AppCard>
     </div>
   );
@@ -62,6 +65,7 @@ const HOURS = Array.from({ length: 11 }, (_, index) => {
 });
 
 export function PainClinicAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={INGRID}
@@ -71,21 +75,22 @@ export function PainClinicAgendaDemo() {
       hours={HOURS}
       roomLabels={['Room 1 · consultatie', 'Room 2', 'Room 3 · ingrepen']}
       appointmentStyles={APPOINTMENTS}
-      readyLabel="Uitgebreide intake ingevuld"
-      referrals="1 patiënt doorgestuurd naar fysische geneeskunde"
+      readyLabel={t("Uitgebreide intake ingevuld")}
+      referrals={t("1 patiënt doorgestuurd naar fysische geneeskunde")}
       details={<AgendaDetails />}
     />
   );
 }
 
 function PainHistory() {
+  const t = useDemoText();
   const years = INTAKE_SUMMARIES[0].sections.find(([section]) => section === 'Pijnhistoriek')?.[1] ?? [];
   return (
-    <div className="mt-2 overflow-x-auto" role="region" aria-label="Pijnhistoriek 2023 tot 2026" tabIndex={0}>
+    <div className="mt-2 overflow-x-auto" role="region" aria-label={t("Pijnhistoriek 2023 tot 2026")} tabIndex={0}>
       <ol className="grid min-w-[42rem] grid-cols-4 gap-2 border-t border-[#E8EAEC] pt-2">
         {years.map(([year, detail]) => <li key={year} className="min-w-0">
           <p className="mb-2 text-[12px] font-semibold text-[#06ACC1]">{year}{year !== '2026' && <span className="ml-2 text-[#949CB1]" aria-hidden="true">→</span>}</p>
-          <ul className="flex flex-col gap-1.5">{detail.split(' · ').map(treatment => <li key={treatment} className="rounded-lg bg-[#F4F5F8] px-2 py-1.5 text-[11px] leading-snug text-[#4E5670]">{treatment}</li>)}</ul>
+          <ul className="flex flex-col gap-1.5">{t(detail).split(' · ').map(treatment => <li key={treatment} className="rounded-lg bg-[#F4F5F8] px-2 py-1.5 text-[11px] leading-snug text-[#4E5670]">{treatment}</li>)}</ul>
         </li>)}
       </ol>
     </div>
@@ -93,13 +98,14 @@ function PainHistory() {
 }
 
 export function PainClinicPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={INGRID}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Pijnhistoriek', 'Impact']}
-      highlightField="Verwachting"
+      highlightField={t("Verwachting")}
       revealAt={{ 'Reden van consultatie': 2, Pijnhistoriek: 4, Impact: 6 }}
       finalOptions={[]}
       summaryAttachment={{ section: 'Pijnhistoriek', content: <PainHistory />, replaceFields: true }}
@@ -108,22 +114,23 @@ export function PainClinicPreConsultationDemo() {
 }
 
 function CallLog() {
+  const t = useDemoText();
   return (
-    <AppCard icon="phone" title="Gesprekken vandaag" bodyClassName="p-3">
-      <p className="mb-3 text-[12px] text-[#4E5670]">Elke oproep eindigt in een ingeboekte afspraak of een doorschakeling naar een persoon.</p>
+    <AppCard icon="phone" title={t("Gesprekken vandaag")} bodyClassName="p-3">
+      <p className="mb-3 text-[12px] text-[#4E5670]">{t("Elke oproep eindigt in een ingeboekte afspraak of een doorschakeling naar een persoon.")}</p>
       <div className="overflow-x-auto">
-        <table className="w-full min-w-[35rem] table-fixed text-left text-[11px] leading-snug" aria-label="Gesprekken vandaag">
+        <table className="w-full min-w-[35rem] table-fixed text-left text-[11px] leading-snug" aria-label={t("Gesprekken vandaag")}>
           <colgroup><col className="w-[18%]" /><col className="w-[25%]" /><col className="w-[37%]" /><col className="w-[20%]" /></colgroup>
-          <thead className="bg-[#F4F5F8]"><tr>{['Naam', 'Triage', 'Afloop', 'Status'].map(label => <th key={label} scope="col" className="px-2 py-2">{label}</th>)}</tr></thead>
+          <thead className="bg-[#F4F5F8]"><tr>{['Naam', 'Triage', 'Afloop', 'Status'].map(label => <th key={label} scope="col" className="px-2 py-2">{t(label)}</th>)}</tr></thead>
           <tbody className="divide-y divide-[#E8EAEC]">
             {CALLS.map(([sourceName, triage, outcome, status], index) => {
               const booked = status === 'Ingeboekt';
               const duration = outcome.match(/(60|30|5) min/)?.[1];
               return <tr key={sourceName} className={index === 0 ? 'bg-[#FFE7ED]/60' : ''}>
-                <th scope="row" className="px-2 py-3 align-top font-medium">{sourceName.replace(' (rood)', '')}{index === 0 && <><AppIcon name="exclamation-triangle" size={11} color={APP.accent} className="ml-1 inline" /><span className="sr-only">Rode vlag</span></>}</th>
-                <td className="px-2 py-3 align-top">{triage}</td>
-                <td className="px-2 py-3 align-top">{outcome}</td>
-                <td className="px-2 py-3 align-top"><span className={`inline-flex rounded-full px-2 py-0.5 text-[10px] font-semibold ${booked ? REFERRAL_STYLE.MKA : REFERRAL_STYLE.Kinesitherapie}`}>{status}{booked && duration && <> · {duration} min</>}</span></td>
+                <th scope="row" className="px-2 py-3 align-top font-medium">{sourceName.replace(' (rood)', '')}{index === 0 && <><AppIcon name="exclamation-triangle" size={11} color={APP.accent} className="ml-1 inline" /><span className="sr-only">{t("Rode vlag")}</span></>}</th>
+                <td className="px-2 py-3 align-top">{t(triage)}</td>
+                <td className="px-2 py-3 align-top">{t(outcome)}</td>
+                <td className="px-2 py-3 align-top"><span className={`inline-flex rounded-full px-2 py-0.5 text-[10px] font-semibold ${booked ? REFERRAL_STYLE.MKA : REFERRAL_STYLE.Kinesitherapie}`}>{t(status)}{booked && duration && <> · {duration} {t("min")}</>}</span></td>
               </tr>;
             })}
           </tbody>
@@ -138,14 +145,15 @@ export function PainClinicVoiceDemo() {
 }
 
 export function PainClinicScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={INGRID}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Pijnkliniek"
+      template={t("Pijnkliniek")}
       options={['Eerste consultatie chronisch', 'Consultatie niet chronisch', 'Procedure', 'Neuromodulatie']}
-      questionnaire="Chronische pijn · uitgebreide intake"
+      questionnaire={t("Chronische pijn · uitgebreide intake")}
     />
   );
 }
@@ -177,6 +185,7 @@ const MEASURES = [
 ];
 
 export function PainClinicFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={INGRID}
@@ -184,15 +193,15 @@ export function PainClinicFollowUpDemo() {
       initials={['GG', 'IS', 'SS', 'MM']}
       alert={{ name: 'G. Ganglion', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in maand 3"
-      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period="Baseline → maand 3" color={INGRID.color} /></div>}
+      checkInTitle={t("Check-in maand 3")}
+      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period={t("Baseline → maand 3")} color={INGRID.color} /></div>}
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Baseline', 'Maand 3']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Multidisciplinair programma (Ingrid)"
-      completedMoment="Maand 3, 6 en 12"
+      treatment={t("Multidisciplinair programma (Ingrid)")}
+      completedMoment={t("Maand 3, 6 en 12")}
     />
   );
 }

@@ -1,0 +1,1142 @@
+{
+  "S. Sinus": {
+    "en": "S. Sinus",
+    "fr": "S. Sinus"
+  },
+  "SS": {
+    "en": "SS",
+    "fr": "SS"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Gisteren flauwgevallen tijdens het fietsen, voordien hartkloppingen": {
+    "en": "Fainted while cycling yesterday, palpitations beforehand",
+    "fr": "Syncope pendant une sortie à vélo hier, palpitations auparavant"
+  },
+  "Zelfde dag": {
+    "en": "Same day",
+    "fr": "Le jour même"
+  },
+  "M. Atrium": {
+    "en": "M. Atrium",
+    "fr": "M. Atrium"
+  },
+  "MA": {
+    "en": "MA",
+    "fr": "MA"
+  },
+  "Onregelmatige hartkloppingen sinds twee maanden, VKF op ECG huisarts en smartwatch, niet flauwgevallen": {
+    "en": "Irregular palpitations for two months, AF on GP ECG and smartwatch, no fainting",
+    "fr": "Palpitations irrégulières depuis deux mois, FA enregistrée sur l’ECG du médecin traitant et la montre connectée, pas de syncope"
+  },
+  "Ritme": {
+    "en": "Rhythm",
+    "fr": "Rythme"
+  },
+  "E. Systole": {
+    "en": "E. Systole",
+    "fr": "E. Systole"
+  },
+  "ES": {
+    "en": "ES",
+    "fr": "ES"
+  },
+  "Losse overslagen in rust, verder geen klachten, niet flauwgevallen": {
+    "en": "Isolated skipped beats at rest, no other symptoms, no fainting",
+    "fr": "Extrasystoles isolées au repos, aucun autre symptôme, pas de syncope"
+  },
+  "Algemene cardiologie": {
+    "en": "General cardiology",
+    "fr": "Cardiologie générale"
+  },
+  "Geen rode vlag": {
+    "en": "No red flag",
+    "fr": "Aucun signe d’alerte"
+  },
+  "M. Mitralis": {
+    "en": "M. Mitralis",
+    "fr": "M. Mitralis"
+  },
+  "MM": {
+    "en": "MM",
+    "fr": "MM"
+  },
+  "Toenemend kortademig, dikke enkels, gekend klepprobleem": {
+    "en": "Increasing breathlessness, swollen ankles, known valve problem",
+    "fr": "Dyspnée croissante, chevilles gonflées, problème valvulaire connu"
+  },
+  "Hartfalen en kleppen": {
+    "en": "Heart failure and valves",
+    "fr": "Insuffisance cardiaque et valves"
+  },
+  "O. Cardia": {
+    "en": "O. Cardia",
+    "fr": "O. Cardia"
+  },
+  "OC": {
+    "en": "OC",
+    "fr": "OC"
+  },
+  "Branderig gevoel achter het borstbeen na de maaltijd, inspanning gaat goed": {
+    "en": "Burning behind the breastbone after meals, exercise is well tolerated",
+    "fr": "Brûlure rétrosternale après les repas, effort bien toléré"
+  },
+  "Gastro-enterologie": {
+    "en": "Gastroenterology",
+    "fr": "Gastro-entérologie"
+  },
+  "F. Purkinje": {
+    "en": "F. Purkinje",
+    "fr": "F. Purkinje"
+  },
+  "FP": {
+    "en": "FP",
+    "fr": "FP"
+  },
+  "Vraag over afspraak": {
+    "en": "Question about an appointment",
+    "fr": "Question concernant un rendez-vous"
+  },
+  "Normaal verloop": {
+    "en": "Routine pathway",
+    "fr": "Parcours habituel"
+  },
+  "Gisteren flauwgevallen tijdens het fietsen, voordien hartkloppingen. Secretariaat plant vandaag een consult met ECG.": {
+    "en": "Fainted while cycling yesterday, palpitations beforehand. Reception will arrange a consultation with an ECG today.",
+    "fr": "Syncope pendant une sortie à vélo hier, palpitations auparavant. Le secrétariat organise une consultation avec ECG aujourd’hui."
+  },
+  "Controle na cardioversie": {
+    "en": "Review after cardioversion",
+    "fr": "Contrôle après cardioversion"
+  },
+  "Dringend · flauwgevallen tijdens inspanning": {
+    "en": "Urgent · fainted during exercise",
+    "fr": "Urgent · syncope à l’effort"
+  },
+  "Overslagen · Holter aangevraagd": {
+    "en": "Skipped beats · Holter requested",
+    "fr": "Extrasystoles · Holter demandé"
+  },
+  "Nieuwe patiënt · voorkamerfibrillatie · ECG en echo": {
+    "en": "New patient · atrial fibrillation · ECG and echo",
+    "fr": "Nouveau patient · fibrillation atriale · ECG et échographie"
+  },
+  "B. Bundel": {
+    "en": "B. Bundel",
+    "fr": "B. Bundel"
+  },
+  "BB": {
+    "en": "BB",
+    "fr": "BB"
+  },
+  "Pacemakercontrole": {
+    "en": "Pacemaker check",
+    "fr": "Contrôle du stimulateur cardiaque"
+  },
+  "V. Pulmonalis": {
+    "en": "V. Pulmonalis",
+    "fr": "V. Pulmonalis"
+  },
+  "VP": {
+    "en": "VP",
+    "fr": "VP"
+  },
+  "Controle na ablatie": {
+    "en": "Review after ablation",
+    "fr": "Contrôle après ablation"
+  },
+  "Kunt u mij vertellen wat de aanleiding is van uw klachten en sinds wanneer u daar last van heeft?": {
+    "en": "Could you tell me what brought on your symptoms and how long you have had them?",
+    "fr": "Pouvez-vous me dire ce qui a déclenché vos symptômes et depuis quand vous les ressentez ?"
+  },
+  "Sinds twee maanden heb ik aanvallen van hartkloppingen, twee à drie keer per week. Mijn horloge gaf een melding.": {
+    "en": "I’ve had episodes of palpitations for two months, two or three times a week. My watch gave me an alert.",
+    "fr": "J’ai des crises de palpitations depuis deux mois, deux à trois fois par semaine. Ma montre a affiché une alerte."
+  },
+  "Hoe lang duurt zo'n aanval meestal? En merkt u iets dat ze uitlokt?": {
+    "en": "How long does an episode usually last? And have you noticed anything that triggers them?",
+    "fr": "Combien de temps dure habituellement une crise ? Avez-vous remarqué quelque chose qui les déclenche ?"
+  },
+  "Een paar uur, één keer twee dagen. Vaak na een feest of een zware maaltijd.": {
+    "en": "A few hours, once for two days. Often after a party or a heavy meal.",
+    "fr": "Quelques heures, une fois deux jours. Souvent après une fête ou un repas copieux."
+  },
+  "U mag gerust een screenshot sturen van de melding op uw horloge. Bent u ooit flauwgevallen tijdens een aanval?": {
+    "en": "You are welcome to send a screenshot of the alert on your watch. Have you ever fainted during an episode?",
+    "fr": "Vous pouvez envoyer une capture de l’alerte de votre montre. Avez-vous déjà perdu connaissance pendant une crise ?"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting complaint",
+    "fr": "Motif"
+  },
+  "Aanvallen van onregelmatige, snelle hartkloppingen. VKF vastgelegd op ECG door de huisarts.": {
+    "en": "Episodes of fast, irregular palpitations. AF documented on the GP’s ECG.",
+    "fr": "Crises de palpitations rapides et irrégulières. FA documentée sur l’ECG du médecin traitant."
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Twee maanden": {
+    "en": "Two months",
+    "fr": "Deux mois"
+  },
+  "Aanvallen": {
+    "en": "Episodes",
+    "fr": "Crises"
+  },
+  "Frequentie en duur": {
+    "en": "Frequency and duration",
+    "fr": "Fréquence et durée"
+  },
+  "2 à 3 per week, meestal enkele uren, één keer twee dagen. Laatste aanval vier dagen geleden.": {
+    "en": "2 to 3 a week, usually a few hours, once for two days. Last episode four days ago.",
+    "fr": "2 à 3 par semaine, le plus souvent quelques heures, une fois deux jours. Dernière crise il y a quatre jours."
+  },
+  "Onregelmatig en snel": {
+    "en": "Irregular and fast",
+    "fr": "Irrégulier et rapide"
+  },
+  "Uitlokkend": {
+    "en": "Triggers",
+    "fr": "Facteurs déclenchants"
+  },
+  "Alcohol, zware maaltijd, 's avonds in de zetel": {
+    "en": "Alcohol, heavy meal, sitting on the sofa in the evening",
+    "fr": "Alcool, repas copieux, le soir dans le canapé"
+  },
+  "Vastgelegd": {
+    "en": "Recorded",
+    "fr": "Enregistré"
+  },
+  "Smartwatch: \"mogelijk voorkamerfibrillatie\" (screenshot). ECG huisarts: VKF, 118/min.": {
+    "en": "Smartwatch: “possible atrial fibrillation” (screenshot). GP ECG: AF, 118/min.",
+    "fr": "Montre connectée : « fibrillation atriale possible » (capture d’écran). ECG du médecin traitant : FA, 118/min."
+  },
+  "Klachten": {
+    "en": "Symptoms",
+    "fr": "Symptômes"
+  },
+  "Bijkomend": {
+    "en": "Associated",
+    "fr": "Associés"
+  },
+  "Kortademig op een helling, sneller moe, minder vermogen op de fiets": {
+    "en": "Breathless on an incline, tires more quickly, less power on the bike",
+    "fr": "Essoufflement en côte, fatigue plus rapide, baisse de puissance à vélo"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Flauwvallen": {
+    "en": "Fainting",
+    "fr": "Syncope"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Pijn op de borst": {
+    "en": "Chest pain",
+    "fr": "Douleur thoracique"
+  },
+  "Kortademig in rust of plat liggen": {
+    "en": "Breathlessness at rest or when lying flat",
+    "fr": "Dyspnée au repos ou en position allongée"
+  },
+  "Medische achtergrond": {
+    "en": "Medical history",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Bisoprolol 2,5 mg sinds 3 weken: aanvallen minder snel, niet minder vaak": {
+    "en": "Bisoprolol 2.5 mg for 3 weeks: episodes less fast, no less frequent",
+    "fr": "Bisoprolol 2,5 mg depuis 3 semaines : crises moins rapides, pas moins fréquentes"
+  },
+  "Voorgeschiedenis": {
+    "en": "Past history",
+    "fr": "Antécédents"
+  },
+  "Hypertensie sinds 8 jaar, hoge cholesterol. Liesbreukoperatie rechts, 2019.": {
+    "en": "Hypertension for 8 years, high cholesterol. Right inguinal hernia repair, 2019.",
+    "fr": "Hypertension depuis 8 ans, cholestérol élevé. Cure de hernie inguinale droite en 2019."
+  },
+  "Bloedingen": {
+    "en": "Bleeding",
+    "fr": "Saignements"
+  },
+  "Nooit een ernstige bloeding, geen maagzweer": {
+    "en": "Never had a serious bleed, no stomach ulcer",
+    "fr": "Jamais d’hémorragie grave, pas d’ulcère gastrique"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Anticoagulants et antiagrégants"
+  },
+  "Volgens patiënt nee (zie Medicatiebeheer: Asaflow)": {
+    "en": "None according to the patient (see Medication Management: Asaflow)",
+    "fr": "Aucun selon le patient (voir Gestion des médicaments : Asaflow)"
+  },
+  "Familie": {
+    "en": "Family",
+    "fr": "Famille"
+  },
+  "Vader beroerte op 74. Zus hartritmestoornis.": {
+    "en": "Father had a stroke at 74. Sister has an arrhythmia.",
+    "fr": "Père ayant fait un AVC à 74 ans. Sœur atteinte d’un trouble du rythme."
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Roken / alcohol": {
+    "en": "Smoking / alcohol",
+    "fr": "Tabac / alcool"
+  },
+  "Ex-roker, 15 jaar gestopt / ±16 glazen per week": {
+    "en": "Ex-smoker, stopped 15 years ago / ±16 glasses a week",
+    "fr": "Ancien fumeur, arrêt depuis 15 ans / ±16 verres par semaine"
+  },
+  "Koffie": {
+    "en": "Coffee",
+    "fr": "Café"
+  },
+  "3 tassen per dag": {
+    "en": "3 cups a day",
+    "fr": "3 tasses par jour"
+  },
+  "Slaap": {
+    "en": "Sleep",
+    "fr": "Sommeil"
+  },
+  "Snurken": {
+    "en": "Snoring",
+    "fr": "Ronflements"
+  },
+  "Luid, echtgenote ziet ademstops. Overdag moe.": {
+    "en": "Loud, wife notices pauses in breathing. Tired during the day.",
+    "fr": "Importants, pauses respiratoires observées par son épouse. Fatigue diurne."
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Zelfstandig boekhouder, halftijds": {
+    "en": "Self-employed accountant, part-time",
+    "fr": "Comptable indépendant, à mi-temps"
+  },
+  "Sport en hobby": {
+    "en": "Sport and hobbies",
+    "fr": "Sport et loisirs"
+  },
+  "Wielertoerist, 2× per week 60 km. Tuinieren. Past op de kleinkinderen.": {
+    "en": "Recreational cyclist, 60 km 2× a week. Gardening. Looks after his grandchildren.",
+    "fr": "Cyclotouriste, 60 km 2× par semaine. Jardinage. S’occupe de ses petits-enfants."
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,82 m / 88 kg": {
+    "en": "1.82 m / 88 kg",
+    "fr": "1,82 m / 88 kg"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "66 jaar": {
+    "en": "66 years",
+    "fr": "66 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. Peeters, huisarts": {
+    "en": "Via dr. Peeters, GP",
+    "fr": "Via le dr. Peeters, médecin traitant"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "AFEQT": {
+    "en": "AFEQT",
+    "fr": "AFEQT"
+  },
+  "54 (0 tot 100, hoger = beter)": {
+    "en": "54 (0 to 100, higher = better)",
+    "fr": "54 (0 à 100, plus élevé = mieux)"
+  },
+  "Hartfalen": {
+    "en": "Heart failure",
+    "fr": "Insuffisance cardiaque"
+  },
+  "Toenemend kortademig bij het stappen sinds 6 weken, dikke enkels": {
+    "en": "Increasing breathlessness when walking for 6 weeks, swollen ankles",
+    "fr": "Dyspnée croissante à la marche depuis 6 semaines, chevilles gonflées"
+  },
+  "Plat liggen": {
+    "en": "Lying flat",
+    "fr": "Position allongée"
+  },
+  "Slaapt met twee kussens": {
+    "en": "Sleeps with two pillows",
+    "fr": "Dort avec deux oreillers"
+  },
+  "Gewicht": {
+    "en": "Weight",
+    "fr": "Poids"
+  },
+  "3 kg aangekomen in een maand": {
+    "en": "Gained 3 kg in a month",
+    "fr": "Prise de 3 kg en un mois"
+  },
+  "Gekende lekkende mitralisklep": {
+    "en": "Known mitral regurgitation",
+    "fr": "Insuffisance mitrale connue"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Gepensioneerd leraar / 74 jaar": {
+    "en": "Retired teacher / 74 years",
+    "fr": "Enseignant à la retraite / 74 ans"
+  },
+  "Borstpijn": {
+    "en": "Chest pain",
+    "fr": "Douleur thoracique"
+  },
+  "Branderig gevoel achter het borstbeen, sinds 3 maanden": {
+    "en": "Burning behind the breastbone for 3 months",
+    "fr": "Brûlure rétrosternale depuis 3 mois"
+  },
+  "Wanneer heb je pijn": {
+    "en": "When do you have pain?",
+    "fr": "Quand avez-vous mal ?"
+  },
+  "Erger bij": {
+    "en": "Worse with",
+    "fr": "Aggravation"
+  },
+  "Na de maaltijd, bij plat liggen, bij voorover buigen": {
+    "en": "After meals, lying flat, bending forwards",
+    "fr": "Après les repas, en position allongée, en se penchant en avant"
+  },
+  "Bij inspanning": {
+    "en": "During exercise",
+    "fr": "À l’effort"
+  },
+  "Nee, fietsen en trappen gaan goed": {
+    "en": "No, cycling and stairs are fine",
+    "fr": "Non, le vélo et les escaliers se passent bien"
+  },
+  "Zuur oprispen": {
+    "en": "Acid regurgitation",
+    "fr": "Régurgitations acides"
+  },
+  "Vrachtwagenchauffeur / 52 jaar": {
+    "en": "Lorry driver / 52 years",
+    "fr": "Chauffeur routier / 52 ans"
+  },
+  "Hallo, mijn huisarts zag voorkamerfibrillatie op mijn ECG. Kan ik een afspraak krijgen bij de cardioloog?": {
+    "en": "Hello, my GP found atrial fibrillation on my ECG. Could I get an appointment with the cardiologist?",
+    "fr": "Bonjour, mon médecin traitant a vu une fibrillation atriale sur mon ECG. Puis-je avoir un rendez-vous chez le cardiologue ?"
+  },
+  "Vervelend om te horen. Bent u tijdens zo'n aanval ooit flauwgevallen, of heeft u pijn op de borst gehad?": {
+    "en": "Sorry to hear that. Have you ever fainted during an episode, or had chest pain?",
+    "fr": "Je suis désolé de l’apprendre. Avez-vous déjà perdu connaissance pendant une crise ou eu des douleurs thoraciques ?"
+  },
+  "Nee, ik voel vooral mijn hart onregelmatig kloppen en ik ben sneller buiten adem.": {
+    "en": "No, I mainly feel my heart beating irregularly and get out of breath more quickly.",
+    "fr": "Non, je sens surtout mon cœur battre irrégulièrement et je suis plus vite essoufflé."
+  },
+  "Bent u nu op dit moment kortademig in rust, of heeft u een scheve mond of moeite met spreken gehad?": {
+    "en": "Are you short of breath at rest right now, or have you had a drooping face or difficulty speaking?",
+    "fr": "Êtes-vous essoufflé au repos actuellement, ou avez-vous eu une asymétrie du visage ou des difficultés à parler ?"
+  },
+  "Nee, nu voel ik me goed.": {
+    "en": "No, I feel fine now.",
+    "fr": "Non, maintenant je me sens bien."
+  },
+  "Dank u. Ik plan u in op de ritmeraadpleging en stuur u een korte vragenlijst om uw bezoek voor te bereiden.": {
+    "en": "Thank you. I’ll book you into the arrhythmia clinic and send you a short questionnaire to prepare for your visit.",
+    "fr": "Merci. Je vous inscris en consultation de rythmologie et vous envoie un court questionnaire pour préparer votre visite."
+  },
+  "Afspraak ingepland op de ritmeraadpleging: gekende VKF, geen rode vlaggen": {
+    "en": "Appointment booked at the arrhythmia clinic: known AF, no red flags",
+    "fr": "Rendez-vous pris en rythmologie : FA connue, aucun signe d’alerte"
+  },
+  "Uw ECG toont vandaag een normaal ritme. Op de echo is het hart goed, alleen de linker voorkamer is wat vergroot.": {
+    "en": "Your ECG shows a normal rhythm today. The echo shows your heart is working well; only the left atrium is slightly enlarged.",
+    "fr": "Votre ECG montre un rythme normal aujourd’hui. À l’échographie, le cœur va bien ; seule l’oreillette gauche est un peu dilatée."
+  },
+  "En die aanvallen, zijn die gevaarlijk?": {
+    "en": "And those episodes, are they dangerous?",
+    "fr": "Et ces crises, sont-elles dangereuses ?"
+  },
+  "Het risico is vooral een beroerte. Bij u is dat hoog genoeg om een bloedverdunner te starten. De Asaflow mag dan stoppen.": {
+    "en": "The main risk is a stroke. Yours is high enough to start a blood thinner. You can then stop the Asaflow.",
+    "fr": "Le risque principal est un AVC. Chez vous, il est suffisamment élevé pour commencer un anticoagulant. Vous pourrez alors arrêter l’Asaflow."
+  },
+  "Dat aspirientje? Dat wist ik niet.": {
+    "en": "That little aspirin? I didn’t know.",
+    "fr": "Cette petite aspirine ? Je ne savais pas."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Aanvallen van onregelmatige, snelle hartkloppingen sinds twee maanden, 2 à 3 per week, meestal enkele uren, eenmaal twee dagen. Uitgelokt door alcohol en zware maaltijden. Kortademig bij inspanning, sneller moe. Geen pijn op de borst, geen syncope. VKF 118/min op ECG huisarts, smartwatch-melding. Sinds 3 weken bisoprolol 2,5 mg: minder snel, niet minder vaak. Hypertensie, hypercholesterolemie. Alcohol ±16 eenheden per week. Luid snurken met ademstops. Neemt Asaflow 80 mg. Vader CVA op 74.": {
+    "en": "Episodes of fast, irregular palpitations for two months, 2 to 3 a week, usually a few hours, once for two days. Triggered by alcohol and heavy meals. Breathless on exertion, tires more quickly. No chest pain or syncope. AF 118/min on GP ECG, smartwatch alert. Bisoprolol 2.5 mg for 3 weeks: less fast, no less frequent. Hypertension, hypercholesterolaemia. Alcohol ±16 units a week. Loud snoring with pauses in breathing. Takes Asaflow 80 mg. Father had a stroke at 74.",
+    "fr": "Crises de palpitations rapides et irrégulières depuis deux mois, 2 à 3 par semaine, le plus souvent quelques heures, une fois deux jours. Déclenchées par l’alcool et les repas copieux. Dyspnée à l’effort, fatigue plus rapide. Pas de douleur thoracique ni de syncope. FA à 118/min sur l’ECG du médecin traitant, alerte de la montre connectée. Bisoprolol 2,5 mg depuis 3 semaines : crises moins rapides, pas moins fréquentes. Hypertension, hypercholestérolémie. Alcool ±16 unités par semaine. Ronflements importants avec pauses respiratoires. Prend de l’Asaflow 80 mg. Père ayant fait un AVC à 74 ans."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Pols regelmatig, 64/min. Bloeddruk 148/88 mmHg. Harttonen regelmatig, geen souffle. Longen: vesiculair ademgeruis, geen crepitaties. Geen halsvenestuwing, geen enkeloedeem.": {
+    "en": "Regular pulse, 64/min. Blood pressure 148/88 mmHg. Regular heart sounds, no murmur. Lungs: vesicular breath sounds, no crackles. No raised jugular venous pressure, no ankle oedema.",
+    "fr": "Pouls régulier à 64/min. Tension artérielle 148/88 mmHg. Bruits du cœur réguliers, sans souffle. Poumons : murmure vésiculaire, pas de crépitants. Pas de turgescence jugulaire ni d’œdème des chevilles."
+  },
+  "Technische onderzoeken": {
+    "en": "Investigations",
+    "fr": "Examens techniques"
+  },
+  "ECG: sinusritme 64/min, PR 180 ms, smal QRS, QTc 420 ms, geen ischemie. TTE: LVEF 58%, geen wandbewegingsstoornissen, LA licht gedilateerd (LAVI 38 ml/m²), geen relevant klepvitium. Labo: TSH 1,2 mU/l, eGFR 78 ml/min, Hb 14,6 g/dl.": {
+    "en": "ECG: sinus rhythm 64/min, PR 180 ms, narrow QRS, QTc 420 ms, no ischaemia. TTE: LVEF 58%, no regional wall motion abnormalities, mildly dilated LA (LAVI 38 ml/m²), no significant valve disease. Blood tests: TSH 1.2 mU/l, eGFR 78 ml/min, Hb 14.6 g/dl.",
+    "fr": "ECG : rythme sinusal à 64/min, PR 180 ms, QRS fins, QTc 420 ms, pas d’ischémie. ETT : FEVG 58 %, pas de trouble de cinétique segmentaire, OG légèrement dilatée (LAVI 38 ml/m²), pas de valvulopathie significative. Biologie : TSH 1,2 mU/l, eGFR 78 ml/min, Hb 14,6 g/dl."
+  },
+  "Risicoscores": {
+    "en": "Risk scores",
+    "fr": "Scores de risque"
+  },
+  "CHA2DS2-VA 2 (leeftijd, hypertensie). HAS-BLED 2. EHRA IIb.": {
+    "en": "CHA2DS2-VA 2 (age, hypertension). HAS-BLED 2. EHRA IIb.",
+    "fr": "CHA2DS2-VA 2 (âge, hypertension). HAS-BLED 2. EHRA IIb."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "Symptomatische paroxismale voorkamerfibrillatie. Arteriële hypertensie, onvoldoende gecontroleerd. Vermoeden van obstructief slaapapneu.": {
+    "en": "Symptomatic paroxysmal atrial fibrillation. Arterial hypertension, inadequately controlled. Suspected obstructive sleep apnoea.",
+    "fr": "Fibrillation atriale paroxystique symptomatique. Hypertension artérielle insuffisamment contrôlée. Suspicion d’apnées obstructives du sommeil."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Start apixaban 5 mg 2× per dag, stop Asaflow. Bisoprolol verder. Alcohol afbouwen, bloeddruk naar < 130/80 mmHg (overleg huisarts), gewicht. Aanvraag slaaponderzoek en Holter 7 dagen. Herevaluatie na 3 maanden, opvolging met AFEQT. Bij aanhoudende klachten: ritmecontrole bespreken, ablatie als optie. Vangnet: 112 bij pijn op de borst, syncope, plotse kortademigheid of tekenen van een beroerte. Dringend contact bij bloedingen.": {
+    "en": "Start apixaban 5 mg 2× daily, stop Asaflow. Continue bisoprolol. Reduce alcohol, aim for blood pressure < 130/80 mmHg (discuss with GP), address weight. Request sleep study and 7-day Holter. Reassess after 3 months, follow up with AFEQT. If symptoms persist: discuss rhythm control, with ablation as an option. Safety-net advice: call 112 for chest pain, syncope, sudden breathlessness or signs of stroke. Urgent contact for bleeding.",
+    "fr": "Commencer l’apixaban 5 mg 2× par jour, arrêter l’Asaflow. Poursuivre le bisoprolol. Réduire l’alcool, viser une tension < 130/80 mmHg (concertation avec le médecin traitant), agir sur le poids. Demander une étude du sommeil et un Holter de 7 jours. Réévaluation après 3 mois, suivi par AFEQT. Si les symptômes persistent : discuter du contrôle du rythme, avec ablation comme option. Consignes de sécurité : appeler le 112 en cas de douleur thoracique, syncope, dyspnée soudaine ou signes d’AVC. Contact urgent en cas de saignement."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Cardiologie, voor het patiëntendossier": {
+    "en": "Cardiology template, for the patient record",
+    "fr": "Modèle de cardiologie, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de huisarts": {
+    "en": "Letter to the GP",
+    "fr": "Lettre au médecin traitant"
+  },
+  "Bevindingen, diagnose en beleid voor de verwijzer": {
+    "en": "Findings, diagnosis and plan for the referrer",
+    "fr": "Constatations, diagnostic et conduite à tenir pour le médecin adresseur"
+  },
+  "Voorschrift apixaban": {
+    "en": "Apixaban prescription",
+    "fr": "Prescription d’apixaban"
+  },
+  "Eliquis 5 mg, 2× per dag": {
+    "en": "Eliquis 5 mg, 2× daily",
+    "fr": "Eliquis 5 mg, 2× par jour"
+  },
+  "Aanvraag Holter 7 dagen": {
+    "en": "7-day Holter request",
+    "fr": "Demande de Holter de 7 jours"
+  },
+  "Aantal en duur van de aanvallen in kaart brengen": {
+    "en": "Establishing the number and duration of episodes",
+    "fr": "Évaluer le nombre et la durée des crises"
+  },
+  "Aanvraag slaaponderzoek": {
+    "en": "Sleep study request",
+    "fr": "Demande d’étude du sommeil"
+  },
+  "Vermoeden van obstructief slaapapneu": {
+    "en": "Suspected obstructive sleep apnoea",
+    "fr": "Suspicion d’apnées obstructives du sommeil"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Uitleg voor de patiënt": {
+    "en": "Patient information",
+    "fr": "Information pour le patient"
+  },
+  "Antistolling, wat te doen bij een aanval, wanneer 112 bellen": {
+    "en": "Anticoagulation, what to do during an episode, when to call 112",
+    "fr": "Anticoagulation, conduite à tenir lors d’une crise, quand appeler le 112"
+  },
+  "Geachte collega, ik zag uw patiënt de heer Atrium voor aanvallen van voorkamerfibrillatie sinds twee maanden. Met een CHA2DS2-VA van 2 starten we apixaban en stoppen we Asaflow. We pakken de risicofactoren aan en herevalueren over drie maanden.": {
+    "en": "Dear colleague, I saw your patient Mr Atrium for episodes of atrial fibrillation over the past two months. With a CHA2DS2-VA of 2, we are starting apixaban and stopping Asaflow. We are addressing his risk factors and will reassess in three months.",
+    "fr": "Cher confrère, chère consœur, j’ai reçu votre patient M. Atrium pour des crises de fibrillation atriale depuis deux mois. Avec un CHA2DS2-VA de 2, nous commençons l’apixaban et arrêtons l’Asaflow. Nous prenons en charge ses facteurs de risque et réévaluerons dans trois mois."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënt Marc Atrium, geboren op 14 maart 1960, die ik recent op de ritmeraadpleging zag.": {
+    "en": "I am writing about your patient Marc Atrium, born on 14 March 1960, whom I recently saw in the arrhythmia clinic.",
+    "fr": "Je vous écris au sujet de votre patient Marc Atrium, né le 14 mars 1960, que j’ai récemment vu en consultation de rythmologie."
+  },
+  "REDEN VOOR CONTACT Verwezen wegens voorkamerfibrillatie, vastgelegd op uw ECG. Aanvallen van onregelmatige hartkloppingen sinds twee maanden.": {
+    "en": "REASON FOR CONTACT Referred with atrial fibrillation documented on your ECG. Episodes of irregular palpitations for two months.",
+    "fr": "MOTIF DE CONTACT Adressé pour fibrillation atriale documentée sur votre ECG. Crises de palpitations irrégulières depuis deux mois."
+  },
+  "ANAMNESE Twee à drie aanvallen per week, meestal enkele uren, één keer twee dagen. Uitgelokt door alcohol en zware maaltijden. Kortademig bij inspanning op een helling, sneller moe. Geen pijn op de borst, nooit flauwgevallen. Sinds drie weken bisoprolol 2,5 mg: aanvallen minder snel, niet minder vaak. Gekend met hypertensie en hypercholesterolemie. Drinkt ongeveer 16 glazen alcohol per week. Snurkt luid met ademstops volgens zijn echtgenote. Neemt daarnaast Asaflow 80 mg. Vader had een beroerte op 74 jaar. Geen allergieën.": {
+    "en": "HISTORY Two to three episodes a week, usually a few hours, once for two days. Triggered by alcohol and heavy meals. Breathless on exertion on an incline, tires more quickly. No chest pain, never fainted. Bisoprolol 2.5 mg for three weeks: episodes less fast, no less frequent. Known hypertension and hypercholesterolaemia. Drinks around 16 glasses of alcohol weekly. Snores loudly with pauses in breathing according to his wife. Also takes Asaflow 80 mg. Father had a stroke at 74. No allergies.",
+    "fr": "ANAMNÈSE Deux à trois crises par semaine, le plus souvent quelques heures, une fois deux jours. Déclenchées par l’alcool et les repas copieux. Dyspnée à l’effort en côte, fatigue plus rapide. Pas de douleur thoracique, jamais de syncope. Bisoprolol 2,5 mg depuis trois semaines : crises moins rapides, pas moins fréquentes. Hypertension et hypercholestérolémie connues. Consomme environ 16 verres d’alcool par semaine. Ronflements importants avec pauses respiratoires selon son épouse. Prend aussi de l’Asaflow 80 mg. Père ayant fait un AVC à 74 ans. Aucune allergie."
+  },
+  "KLINISCH ONDERZOEK Pols regelmatig, 64 per minuut. Bloeddruk 148/88 mmHg. Harttonen regelmatig, geen souffle. Geen tekenen van hartfalen.": {
+    "en": "CLINICAL EXAMINATION Regular pulse, 64 per minute. Blood pressure 148/88 mmHg. Regular heart sounds, no murmur. No signs of heart failure.",
+    "fr": "EXAMEN CLINIQUE Pouls régulier à 64 par minute. Tension artérielle 148/88 mmHg. Bruits du cœur réguliers, sans souffle. Aucun signe d’insuffisance cardiaque."
+  },
+  "AANVULLENDE ONDERZOEKEN ECG: sinusritme 64 per minuut, normale geleidingstijden, geen ischemie. Echocardiografie: LVEF 58%, linker voorkamer licht gedilateerd, geen relevant klepvitium. Labo: TSH, nierfunctie en hemoglobine normaal.": {
+    "en": "FURTHER INVESTIGATIONS ECG: sinus rhythm 64 per minute, normal conduction intervals, no ischaemia. Echocardiography: LVEF 58%, mildly dilated left atrium, no significant valve disease. Blood tests: TSH, renal function and haemoglobin normal.",
+    "fr": "EXAMENS COMPLÉMENTAIRES ECG : rythme sinusal à 64 par minute, temps de conduction normaux, pas d’ischémie. Échocardiographie : FEVG 58 %, oreillette gauche légèrement dilatée, pas de valvulopathie significative. Biologie : TSH, fonction rénale et hémoglobine normales."
+  },
+  "DIAGNOSE Symptomatische paroxismale voorkamerfibrillatie, EHRA IIb, CHA2DS2-VA 2. Arteriële hypertensie, onvoldoende gecontroleerd. Vermoeden van obstructief slaapapneu.": {
+    "en": "DIAGNOSIS Symptomatic paroxysmal atrial fibrillation, EHRA IIb, CHA2DS2-VA 2. Arterial hypertension, inadequately controlled. Suspected obstructive sleep apnoea.",
+    "fr": "DIAGNOSTIC Fibrillation atriale paroxystique symptomatique, EHRA IIb, CHA2DS2-VA 2. Hypertension artérielle insuffisamment contrôlée. Suspicion d’apnées obstructives du sommeil."
+  },
+  "BELEID We starten apixaban 5 mg tweemaal daags en stoppen Asaflow. Bisoprolol loopt verder. Graag uw hulp om de bloeddruk onder 130/80 mmHg te brengen. Marc wil zijn alcoholgebruik afbouwen. We vragen een slaaponderzoek en een Holter van zeven dagen aan. Herevaluatie over drie maanden. Bij aanhoudende klachten bespreken we ritmecontrole, met ablatie als optie. Hij weet dat hij 112 belt bij pijn op de borst, flauwvallen, plotse kortademigheid of tekenen van een beroerte, en dringend contact opneemt bij bloedingen.": {
+    "en": "PLAN We are starting apixaban 5 mg twice daily and stopping Asaflow. Continue bisoprolol. Please help bring his blood pressure below 130/80 mmHg. Marc wants to reduce his alcohol intake. We are requesting a sleep study and a seven-day Holter. Reassess in three months. If symptoms persist, we will discuss rhythm control, with ablation as an option. He knows to call 112 for chest pain, fainting, sudden breathlessness or signs of stroke, and to make urgent contact for bleeding.",
+    "fr": "CONDUITE À TENIR Nous commençons l’apixaban 5 mg deux fois par jour et arrêtons l’Asaflow. Le bisoprolol est poursuivi. Merci de votre aide pour ramener la tension sous 130/80 mmHg. Marc souhaite réduire sa consommation d’alcool. Nous demandons une étude du sommeil et un Holter de sept jours. Réévaluation dans trois mois. Si les symptômes persistent, nous discuterons du contrôle du rythme, avec ablation comme option. Il sait qu’il doit appeler le 112 en cas de douleur thoracique, syncope, dyspnée soudaine ou signes d’AVC, et prendre contact en urgence en cas de saignement."
+  },
+  "Met vriendelijke groeten, Dr. Andreas Vesalius, cardioloog": {
+    "en": "Kind regards, Dr. Andreas Vesalius, cardiologist",
+    "fr": "Bien confraternellement, Dr. Andreas Vesalius, cardiologue"
+  },
+  "Ablatie · week 3": {
+    "en": "Ablation · week 3",
+    "fr": "Ablation · semaine 3"
+  },
+  "Antistolling + frequentiecontrole · maand 3 · AFEQT ingevuld": {
+    "en": "Anticoagulation + rate control · month 3 · AFEQT completed",
+    "fr": "Anticoagulation + contrôle de la fréquence · mois 3 · AFEQT rempli"
+  },
+  "Cardioversie · week 4": {
+    "en": "Cardioversion · week 4",
+    "fr": "Cardioversion · semaine 4"
+  },
+  "Overslagen · na Holter": {
+    "en": "Skipped beats · after Holter",
+    "fr": "Extrasystoles · après Holter"
+  },
+  "Meldt koorts (38,6 °C) en pijn bij het slikken, drie weken na de ablatie. Neem vandaag contact op.": {
+    "en": "Reports fever (38.6 °C) and pain on swallowing, three weeks after ablation. Contact the patient today.",
+    "fr": "Signale de la fièvre (38,6 °C) et une douleur à la déglutition, trois semaines après l’ablation. Prenez contact aujourd’hui."
+  },
+  "Hoe gaat het met de hartkloppingen sinds uw vorige consult?": {
+    "en": "How have the palpitations been since your last consultation?",
+    "fr": "Comment évoluent les palpitations depuis votre dernière consultation ?"
+  },
+  "Veel rustiger. Alleen na het communiefeest van mijn kleindochter had ik er nog een, na een uur was het over.": {
+    "en": "Much calmer. I only had one after my granddaughter’s first communion party, and it was over after an hour.",
+    "fr": "Beaucoup plus calme. J’ai seulement eu une crise après la fête de communion de ma petite-fille, et elle s’est terminée en une heure."
+  },
+  "Fijn om te horen. Neemt u de Eliquis elke ochtend en avond? En heeft u bloedingen of blauwe plekken gemerkt?": {
+    "en": "Glad to hear it. Do you take Eliquis every morning and evening? And have you noticed any bleeding or bruising?",
+    "fr": "C’est une bonne nouvelle. Prenez-vous l’Eliquis chaque matin et chaque soir ? Avez-vous remarqué des saignements ou des bleus ?"
+  },
+  "Eén keer vergeten in het weekend. Geen bloedingen.": {
+    "en": "I forgot once at the weekend. No bleeding.",
+    "fr": "J’ai oublié une fois le week-end. Aucun saignement."
+  },
+  "Is er iets dat nog niet lukt zoals vroeger?": {
+    "en": "Is there anything you still cannot manage as before?",
+    "fr": "Y a-t-il quelque chose que vous n’arrivez pas encore à faire comme avant ?"
+  },
+  "De Kemmelberg op de fiets. Maar ik rijd weer mijn 60 km.": {
+    "en": "The Kemmelberg on my bike. But I’m riding my 60 km again.",
+    "fr": "Le Kemmelberg à vélo. Mais je refais mes 60 km."
+  },
+  "Bent u flauwgevallen, of heeft u pijn op de borst of plots kortademig geweest?": {
+    "en": "Have you fainted, had chest pain or suddenly become short of breath?",
+    "fr": "Avez-vous perdu connaissance, eu des douleurs thoraciques ou été soudainement essoufflé ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tout cela."
+  },
+  "AFEQT (0 tot 100, hoger = beter)": {
+    "en": "AFEQT (0 to 100, higher = better)",
+    "fr": "AFEQT (0 à 100, plus élevé = mieux)"
+  },
+  "2 à 3 per week": {
+    "en": "2 to 3 a week",
+    "fr": "2 à 3 par semaine"
+  },
+  "1 in de laatste 3 weken (smartwatch)": {
+    "en": "1 in the last 3 weeks (smartwatch)",
+    "fr": "1 au cours des 3 dernières semaines (montre connectée)"
+  },
+  "Alcohol": {
+    "en": "Alcohol",
+    "fr": "Alcool"
+  },
+  "±16 glazen per week": {
+    "en": "±16 glasses a week",
+    "fr": "±16 verres par semaine"
+  },
+  "±4 glazen per week": {
+    "en": "±4 glasses a week",
+    "fr": "±4 verres par semaine"
+  },
+  "88 kg": {
+    "en": "88 kg",
+    "fr": "88 kg"
+  },
+  "85 kg": {
+    "en": "85 kg",
+    "fr": "85 kg"
+  },
+  "Snurken, overdag moe": {
+    "en": "Snoring, tired during the day",
+    "fr": "Ronflements, fatigue diurne"
+  },
+  "CPAP sinds 6 weken, uitgeruster": {
+    "en": "CPAP for 6 weeks, better rested",
+    "fr": "CPAP depuis 6 semaines, plus reposé"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "Halftijds, moe": {
+    "en": "Part-time, tired",
+    "fr": "À mi-temps, fatigué"
+  },
+  "Halftijds, zonder klachten": {
+    "en": "Part-time, no symptoms",
+    "fr": "À mi-temps, sans symptômes"
+  },
+  "Hobby": {
+    "en": "Hobby",
+    "fr": "Loisir"
+  },
+  "Helling lukt niet, kortere ritten": {
+    "en": "Cannot manage hills, shorter rides",
+    "fr": "Côtes impossibles, sorties plus courtes"
+  },
+  "Weer 60 km, rustiger tempo": {
+    "en": "Back to 60 km, at an easier pace",
+    "fr": "De nouveau 60 km, à un rythme plus tranquille"
+  },
+  "Antistolling + frequentiecontrole (Marc)": {
+    "en": "Anticoagulation + rate control (Marc)",
+    "fr": "Anticoagulation + contrôle de la fréquence (Marc)"
+  },
+  "Week 2": {
+    "en": "Week 2",
+    "fr": "Semaine 2"
+  },
+  "Start antistolling": {
+    "en": "Starting anticoagulation",
+    "fr": "Début de l’anticoagulation"
+  },
+  "Inname 2× per dag, vergeten dosissen, bloedingen, blauwe plekken, bijwerkingen": {
+    "en": "Taking it 2× daily, missed doses, bleeding, bruising, adverse effects",
+    "fr": "Prise 2× par jour, oublis, saignements, ecchymoses, effets indésirables"
+  },
+  "Maand 3": {
+    "en": "Month 3",
+    "fr": "Mois 3"
+  },
+  "Opvolging VKF": {
+    "en": "AF follow-up",
+    "fr": "Suivi de la FA"
+  },
+  "AFEQT, aantal en duur van de aanvallen, smartwatch, therapietrouw, alcohol, gewicht, slaap, werk, hobby's, open vragen": {
+    "en": "AFEQT, episode frequency and duration, smartwatch, adherence, alcohol, weight, sleep, work, hobbies, open questions",
+    "fr": "AFEQT, nombre et durée des crises, montre connectée, observance, alcool, poids, sommeil, travail, loisirs, questions ouvertes"
+  },
+  "Maand 12": {
+    "en": "Month 12",
+    "fr": "Mois 12"
+  },
+  "Opvolging VKF + welzijn": {
+    "en": "AF follow-up + well-being",
+    "fr": "Suivi de la FA + bien-être"
+  },
+  "Idem, aangevuld met EQ-5D-5L": {
+    "en": "Same, with EQ-5D-5L added",
+    "fr": "Idem, avec EQ-5D-5L en complément"
+  },
+  "Elektrische cardioversie": {
+    "en": "Electrical cardioversion",
+    "fr": "Cardioversion électrique"
+  },
+  "Dag 2": {
+    "en": "Day 2",
+    "fr": "Jour 2"
+  },
+  "Ritme, huidirritatie, duizeligheid": {
+    "en": "Rhythm, skin irritation, dizziness",
+    "fr": "Rythme, irritation cutanée, vertiges"
+  },
+  "Week 4": {
+    "en": "Week 4",
+    "fr": "Semaine 4"
+  },
+  "Ritme en antistolling": {
+    "en": "Rhythm and anticoagulation",
+    "fr": "Rythme et anticoagulation"
+  },
+  "Nieuwe aanvallen, antistolling zonder onderbreking genomen": {
+    "en": "New episodes, anticoagulation taken without interruption",
+    "fr": "Nouvelles crises, anticoagulation prise sans interruption"
+  },
+  "Ablatie": {
+    "en": "Ablation",
+    "fr": "Ablation"
+  },
+  "Lies, pijn op de borst, kortademigheid, koorts": {
+    "en": "Groin, chest pain, breathlessness, fever",
+    "fr": "Aine, douleur thoracique, dyspnée, fièvre"
+  },
+  "Week 2 tot 4": {
+    "en": "Weeks 2 to 4",
+    "fr": "Semaines 2 à 4"
+  },
+  "Herstel na ablatie": {
+    "en": "Recovery after ablation",
+    "fr": "Récupération après ablation"
+  },
+  "Koorts, pijn bij slikken, neurologische klachten, nieuwe aanvallen": {
+    "en": "Fever, pain on swallowing, neurological symptoms, new episodes",
+    "fr": "Fièvre, douleur à la déglutition, symptômes neurologiques, nouvelles crises"
+  },
+  "Maand 3 en 12": {
+    "en": "Months 3 and 12",
+    "fr": "Mois 3 et 12"
+  },
+  "Uitkomst na ablatie": {
+    "en": "Outcome after ablation",
+    "fr": "Résultat après ablation"
+  },
+  "AFEQT, EQ-5D-5L, nieuwe aanvallen, tevredenheid, PREM": {
+    "en": "AFEQT, EQ-5D-5L, new episodes, satisfaction, PREM",
+    "fr": "AFEQT, EQ-5D-5L, nouvelles crises, satisfaction, PREM"
+  },
+  "De opvolging volgt de behandeling die de arts kiest. Kiest hij later voor een cardioversie of een ablatie, dan schakelt de opvolging mee.": {
+    "en": "Follow-up follows the treatment chosen by the cardiologist. If he later chooses cardioversion or ablation, follow-up changes accordingly.",
+    "fr": "Le suivi s’adapte au traitement choisi par le cardiologue. S’il opte ensuite pour une cardioversion ou une ablation, le suivi s’adapte également."
+  },
+  "Elke vragenlijst gaat opnieuw de rode vlaggen na.": {
+    "en": "Every questionnaire checks for red flags again.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte."
+  },
+  "Neemt u geneesmiddelen? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Do you take any medicines? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ? Vous pouvez simplement envoyer une photo de votre schéma de médication, d’une ordonnance ou des boîtes."
+  },
+  "Dank u, ik heb 4 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 4 medicines:",
+    "fr": "Merci, j’ai trouvé 4 médicaments :"
+  },
+  "Ja, klopt. De Asaflow was ik vergeten, dat is maar een aspirientje.": {
+    "en": "Yes, that’s right. I forgot about the Asaflow, it’s just a little aspirin.",
+    "fr": "Oui, c’est exact. J’avais oublié l’Asaflow, ce n’est qu’une petite aspirine."
+  },
+  "Genoteerd. Asaflow is een plaatjesremmer, ik zet dat apart voor de arts. Neemt u nog andere bloedverdunners, zoals Marevan, Xarelto of Eliquis?": {
+    "en": "Noted. Asaflow is an antiplatelet medicine, I’ll flag it separately for the cardiologist. Do you take any other blood thinners, such as Marevan, Xarelto or Eliquis?",
+    "fr": "C’est noté. L’Asaflow est un antiagrégant plaquettaire, je le signale séparément au cardiologue. Prenez-vous d’autres anticoagulants, comme Marevan, Xarelto ou Eliquis ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Apotheek De Brug · Medicatieschema · M. Atrium, ° 14-03-1960": {
+    "en": "Apotheek De Brug · Medication schedule · M. Atrium, ° 14-03-1960",
+    "fr": "Apotheek De Brug · Schéma de médication · M. Atrium, ° 14-03-1960"
+  },
+  "Co-Diovane 160 mg/12,5 mg filmomhulde tabletten": {
+    "en": "Co-Diovane 160 mg/12.5 mg film-coated tablets",
+    "fr": "Co-Diovane 160 mg/12,5 mg comprimés pelliculés"
+  },
+  "1 tablet 's ochtends": {
+    "en": "1 tablet in the morning",
+    "fr": "1 comprimé le matin"
+  },
+  "Atorvastatine Sandoz 20 mg filmomhulde tabletten": {
+    "en": "Atorvastatine Sandoz 20 mg film-coated tablets",
+    "fr": "Atorvastatine Sandoz 20 mg comprimés pelliculés"
+  },
+  "1 tablet 's avonds": {
+    "en": "1 tablet in the evening",
+    "fr": "1 comprimé le soir"
+  },
+  "Bisoprolol EG 2,5 mg tabletten": {
+    "en": "Bisoprolol EG 2.5 mg tablets",
+    "fr": "Bisoprolol EG 2,5 mg comprimés"
+  },
+  "Asaflow 80 mg maagsapresistente tabletten": {
+    "en": "Asaflow 80 mg gastro-resistant tablets",
+    "fr": "Asaflow 80 mg comprimés gastro-résistants"
+  },
+  "1 tablet 's middags": {
+    "en": "1 tablet at lunchtime",
+    "fr": "1 comprimé le midi"
+  },
+  "Co-Diovane": {
+    "en": "Co-Diovane",
+    "fr": "Co-Diovane"
+  },
+  "Valsartan + hydrochloorthiazide": {
+    "en": "Valsartan + hydrochlorothiazide",
+    "fr": "Valsartan + hydrochlorothiazide"
+  },
+  "160 mg / 12,5 mg": {
+    "en": "160 mg / 12.5 mg",
+    "fr": "160 mg / 12,5 mg"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "1× per dag, 's ochtends": {
+    "en": "1× daily, in the morning",
+    "fr": "1× par jour, le matin"
+  },
+  "Hoge bloeddruk": {
+    "en": "High blood pressure",
+    "fr": "Hypertension artérielle"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Co-Diovane 160/12,5 mg · 1× per dag 's ochtends": {
+    "en": "Co-Diovane 160/12.5 mg · 1× daily in the morning",
+    "fr": "Co-Diovane 160/12,5 mg · 1× par jour le matin"
+  },
+  "Atorvastatine Sandoz": {
+    "en": "Atorvastatine Sandoz",
+    "fr": "Atorvastatine Sandoz"
+  },
+  "Atorvastatine": {
+    "en": "Atorvastatin",
+    "fr": "Atorvastatine"
+  },
+  "20 mg": {
+    "en": "20 mg",
+    "fr": "20 mg"
+  },
+  "1× per dag, 's avonds": {
+    "en": "1× daily, in the evening",
+    "fr": "1× par jour, le soir"
+  },
+  "Cholesterol": {
+    "en": "Cholesterol",
+    "fr": "Cholestérol"
+  },
+  "Atorvastatine 20 mg · 1× per dag 's avonds": {
+    "en": "Atorvastatine 20 mg · 1× daily in the evening",
+    "fr": "Atorvastatine 20 mg · 1× par jour le soir"
+  },
+  "Bisoprolol EG": {
+    "en": "Bisoprolol EG",
+    "fr": "Bisoprolol EG"
+  },
+  "Bisoprolol": {
+    "en": "Bisoprolol",
+    "fr": "Bisoprolol"
+  },
+  "2,5 mg": {
+    "en": "2.5 mg",
+    "fr": "2,5 mg"
+  },
+  "Hartritme (frequentiecontrole)": {
+    "en": "Heart rhythm (rate control)",
+    "fr": "Rythme cardiaque (contrôle de la fréquence)"
+  },
+  "Bisoprolol 2,5 mg · 1× per dag 's ochtends": {
+    "en": "Bisoprolol 2.5 mg · 1× daily in the morning",
+    "fr": "Bisoprolol 2,5 mg · 1× par jour le matin"
+  },
+  "Asaflow": {
+    "en": "Asaflow",
+    "fr": "Asaflow"
+  },
+  "Acetylsalicylzuur": {
+    "en": "Acetylsalicylic acid",
+    "fr": "Acide acétylsalicylique"
+  },
+  "80 mg": {
+    "en": "80 mg",
+    "fr": "80 mg"
+  },
+  "Maagsapresistente tablet": {
+    "en": "Gastro-resistant tablet",
+    "fr": "Comprimé gastro-résistant"
+  },
+  "1× per dag, 's middags": {
+    "en": "1× daily, at lunchtime",
+    "fr": "1× par jour, le midi"
+  },
+  "Plaatjesremmer": {
+    "en": "Antiplatelet",
+    "fr": "Antiagrégant plaquettaire"
+  },
+  "Asaflow 80 mg · 1× per dag 's middags": {
+    "en": "Asaflow 80 mg · 1× daily at lunchtime",
+    "fr": "Asaflow 80 mg · 1× par jour le midi"
+  },
+  "Anticoagulantia": {
+    "en": "Anticoagulants",
+    "fr": "Anticoagulants"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in the chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Plaatjesremmers": {
+    "en": "Antiplatelets",
+    "fr": "Antiagrégants plaquettaires"
+  },
+  "Asaflow 80 mg (gemarkeerd)": {
+    "en": "Asaflow 80 mg (flagged)",
+    "fr": "Asaflow 80 mg (signalé)"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucune"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par le patient"
+  },
+  "use client": {
+    "en": "use client",
+    "fr": "use client"
+  },
+  "Marc Atrium": {
+    "en": "Marc Atrium",
+    "fr": "Marc Atrium"
+  },
+  "ECG huisarts toegevoegd": {
+    "en": "GP ECG attached",
+    "fr": "ECG du médecin traitant joint"
+  },
+  "2 patiënten doorgestuurd naar een collega of andere dienst": {
+    "en": "2 patients referred to a colleague or another service",
+    "fr": "2 patients orientés vers un confrère ou un autre service"
+  },
+  "Smartwatch-melding · Voorbeelddata": {
+    "en": "Smartwatch alert · Example data",
+    "fr": "Alerte de montre connectée · Données d’exemple"
+  },
+  "Smartwatch · Voorbeelddata": {
+    "en": "Smartwatch · Example data",
+    "fr": "Montre connectée · Données d’exemple"
+  },
+  "Illustratie van een onregelmatig hartritme": {
+    "en": "Illustration of an irregular heart rhythm",
+    "fr": "Illustration d’un rythme cardiaque irrégulier"
+  },
+  "round": {
+    "en": "round",
+    "fr": "round"
+  },
+  "Mogelijk voorkamerfibrillatie": {
+    "en": "Possible atrial fibrillation",
+    "fr": "Fibrillation atriale possible"
+  },
+  "Marc Atrium · Melding op smartwatch": {
+    "en": "Marc Atrium · Smartwatch alert",
+    "fr": "Marc Atrium · Alerte de la montre connectée"
+  },
+  "Cardiologie": {
+    "en": "Cardiology",
+    "fr": "Cardiologie"
+  },
+  "Kleppen": {
+    "en": "Valves",
+    "fr": "Valves"
+  },
+  "Hartkloppingen en ritme": {
+    "en": "Palpitations and rhythm",
+    "fr": "Palpitations et rythme"
+  },
+  "CHA2DS2-VA 2": {
+    "en": "CHA2DS2-VA 2",
+    "fr": "CHA2DS2-VA 2"
+  },
+  "HAS-BLED 2": {
+    "en": "HAS-BLED 2",
+    "fr": "HAS-BLED 2"
+  },
+  "EHRA IIb": {
+    "en": "EHRA IIb",
+    "fr": "EHRA IIb"
+  },
+  "Aanvallen · smartwatch · Voorbeelddata": {
+    "en": "Episodes · smartwatch · Example data",
+    "fr": "Crises · montre connectée · Données d’exemple"
+  },
+  "Baseline · 2 à 3 per week": {
+    "en": "Baseline · 2 to 3 a week",
+    "fr": "Bilan initial · 2 à 3 par semaine"
+  },
+  "true": {
+    "en": "true",
+    "fr": "true"
+  },
+  "Maand 3 · 1 in de laatste 3 weken": {
+    "en": "Month 3 · 1 in the last 3 weeks",
+    "fr": "Mois 3 · 1 au cours des 3 dernières semaines"
+  },
+  "Check-in maand 3": {
+    "en": "Month 3 check-in",
+    "fr": "Point au mois 3"
+  },
+  "Baseline → maand 3": {
+    "en": "Baseline → month 3",
+    "fr": "Bilan initial → mois 3"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  }
+}

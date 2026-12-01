@@ -132,6 +132,6 @@ export const MKA_STEPS: Record<SiteLocale, Record<ModuleKey, [string, string, st
 
 export const MKA_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Lotte Mandibula, 24, ontstoken verstandskies · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Lotte Mandibula, 24, inflamed wisdom tooth · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Lotte Mandibula, 24 ans, dent de sagesse enflammée · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Lotte Mandibula, 24, inflamed wisdom tooth · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Lotte Mandibula, 24 ans, dent de sagesse enflammée · étape ${step} sur ${total}`,
 };

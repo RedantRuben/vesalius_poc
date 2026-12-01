@@ -1,0 +1,426 @@
+{
+  "Medicatie": {
+    "en": "Medication",
+    "fr": "Médicaments"
+  },
+  "Onze digitale assistent begeleidt u door een reeks algemene vragen ter voorbereiding van uw bezoek.": {
+    "en": "Our digital assistant guides you through a series of general questions to prepare for your visit.",
+    "fr": "Notre assistant numérique vous guide à travers une série de questions générales pour préparer votre visite."
+  },
+  "Voortgang": {
+    "en": "Progress",
+    "fr": "Progression"
+  },
+  "Schrijf hier je bericht": {
+    "en": "Write your message here",
+    "fr": "Écrivez votre message ici"
+  },
+  "Welke geneesmiddelen neemt u? U mag gewoon een foto sturen van de doosjes.": {
+    "en": "Which medicines do you take? You can simply send a photo of the boxes.",
+    "fr": "Quels médicaments prenez-vous ? Vous pouvez simplement envoyer une photo des boîtes."
+  },
+  "Klopt dit?": {
+    "en": "Is this correct?",
+    "fr": "Est-ce correct ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Iets aanpassen": {
+    "en": "Change something",
+    "fr": "Modifier quelque chose"
+  },
+  "Voorbeelddata": {
+    "en": "Example data",
+    "fr": "Données d’exemple"
+  },
+  "Medicatie lijst": {
+    "en": "Medication list",
+    "fr": "Liste de médicaments"
+  },
+  "Kopieer naar het klembord": {
+    "en": "Copy to clipboard",
+    "fr": "Copier dans le presse-papiers"
+  },
+  "Werkzame stof": {
+    "en": "Active substance",
+    "fr": "Substance active"
+  },
+  "Frequentie": {
+    "en": "Frequency",
+    "fr": "Fréquence"
+  },
+  "Indicatie": {
+    "en": "Indication",
+    "fr": "Indication"
+  },
+  "Foto wordt gelezen…": {
+    "en": "Reading the photo…",
+    "fr": "Lecture de la photo…"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by patient",
+    "fr": "Confirmé par le patient"
+  },
+  "Screenings": {
+    "en": "Screenings",
+    "fr": "Dépistages"
+  },
+  "Per dag": {
+    "en": "By day",
+    "fr": "Par jour"
+  },
+  "Als lijst": {
+    "en": "List view",
+    "fr": "En liste"
+  },
+  "Kanaal": {
+    "en": "Channel",
+    "fr": "Canal"
+  },
+  "Naam": {
+    "en": "Name",
+    "fr": "Nom"
+  },
+  "Samenvatting": {
+    "en": "Summary",
+    "fr": "Résumé"
+  },
+  "Openstaande taken": {
+    "en": "Outstanding tasks",
+    "fr": "Tâches en attente"
+  },
+  "Status": {
+    "en": "Status",
+    "fr": "Statut"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Aandachtspunt": {
+    "en": "Attention required",
+    "fr": "Point d’attention"
+  },
+  "Aandacht": {
+    "en": "Attention",
+    "fr": "Attention"
+  },
+  "Vragenlijst ingevuld": {
+    "en": "Questionnaire completed",
+    "fr": "Questionnaire rempli"
+  },
+  "maandag 9 november 2026": {
+    "en": "Monday 9 November 2026",
+    "fr": "lundi 9 novembre 2026"
+  },
+  "afspraken": {
+    "en": "appointments",
+    "fr": "rendez-vous"
+  },
+  "Dag": {
+    "en": "Day",
+    "fr": "Jour"
+  },
+  "Week": {
+    "en": "Week",
+    "fr": "Semaine"
+  },
+  "Maand": {
+    "en": "Month",
+    "fr": "Mois"
+  },
+  "Per ruimte": {
+    "en": "By room",
+    "fr": "Par salle"
+  },
+  "Room": {
+    "en": "Room",
+    "fr": "Salle"
+  },
+  "Assistent:": {
+    "en": "Assistant:",
+    "fr": "Assistant :"
+  },
+  "Patiënt:": {
+    "en": "Patient:",
+    "fr": "Patient :"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Kopieer": {
+    "en": "Copy",
+    "fr": "Copier"
+  },
+  "Voorbeeldvragenlijst": {
+    "en": "Example questionnaire",
+    "fr": "Questionnaire d’exemple"
+  },
+  "Oproep beantwoord": {
+    "en": "Call answered",
+    "fr": "Appel pris en charge"
+  },
+  "Inkomende oproep…": {
+    "en": "Incoming call…",
+    "fr": "Appel entrant…"
+  },
+  "Taken": {
+    "en": "Tasks",
+    "fr": "Tâches"
+  },
+  "Details": {
+    "en": "Details",
+    "fr": "Détails"
+  },
+  "Patiënt": {
+    "en": "Patient",
+    "fr": "Patient"
+  },
+  "Inkomend gesprek": {
+    "en": "Incoming call",
+    "fr": "Appel entrant"
+  },
+  "Taal": {
+    "en": "Language",
+    "fr": "Langue"
+  },
+  "Nederlands": {
+    "en": "English",
+    "fr": "Français"
+  },
+  "Doorverbonden": {
+    "en": "Transferred",
+    "fr": "Transféré"
+  },
+  "Niet nodig": {
+    "en": "Not needed",
+    "fr": "Pas nécessaire"
+  },
+  "Toon transcript": {
+    "en": "Show transcript",
+    "fr": "Afficher la transcription"
+  },
+  "Sessie": {
+    "en": "Session",
+    "fr": "Séance"
+  },
+  "Consultatie": {
+    "en": "Consultation",
+    "fr": "Consultation"
+  },
+  "Automatisch": {
+    "en": "Automatic",
+    "fr": "Automatique"
+  },
+  "Stop": {
+    "en": "Stop",
+    "fr": "Arrêter"
+  },
+  "Opnemen": {
+    "en": "Record",
+    "fr": "Enregistrer"
+  },
+  "Microfoon actief": {
+    "en": "Microphone active",
+    "fr": "Microphone actif"
+  },
+  "Nota wordt gegenereerd…": {
+    "en": "Generating note…",
+    "fr": "Génération de la note…"
+  },
+  "Gegenereerd met sjabloon": {
+    "en": "Generated using template",
+    "fr": "Généré avec le modèle"
+  },
+  "Toon minder": {
+    "en": "Show less",
+    "fr": "Afficher moins"
+  },
+  "Toon volledige nota": {
+    "en": "Show full note",
+    "fr": "Afficher la note complète"
+  },
+  "Geboortedatum": {
+    "en": "Date of birth",
+    "fr": "Date de naissance"
+  },
+  "Vragenlijst": {
+    "en": "Questionnaire",
+    "fr": "Questionnaire"
+  },
+  "REDEN VOOR CONTACT": {
+    "en": "REASON FOR CONTACT",
+    "fr": "MOTIF DE CONTACT"
+  },
+  "ANAMNESE": {
+    "en": "HISTORY",
+    "fr": "ANAMNÈSE"
+  },
+  "KLINISCH ONDERZOEK": {
+    "en": "CLINICAL EXAMINATION",
+    "fr": "EXAMEN CLINIQUE"
+  },
+  "AANVULLENDE ONDERZOEKEN": {
+    "en": "FURTHER INVESTIGATIONS",
+    "fr": "EXAMENS COMPLÉMENTAIRES"
+  },
+  "DIAGNOSE": {
+    "en": "DIAGNOSIS",
+    "fr": "DIAGNOSTIC"
+  },
+  "CONCLUSIE": {
+    "en": "CONCLUSION",
+    "fr": "CONCLUSION"
+  },
+  "BELEID": {
+    "en": "PLAN",
+    "fr": "CONDUITE À TENIR"
+  },
+  "Toon volledige brief": {
+    "en": "Show full letter",
+    "fr": "Afficher la lettre complète"
+  },
+  "Verslag": {
+    "en": "Report",
+    "fr": "Rapport"
+  },
+  "Documenten": {
+    "en": "Documents",
+    "fr": "Documents"
+  },
+  "Documentsjablonen": {
+    "en": "Document templates",
+    "fr": "Modèles de documents"
+  },
+  "Sjablonen openen": {
+    "en": "Open templates",
+    "fr": "Ouvrir les modèles"
+  },
+  "Wordt gegenereerd…": {
+    "en": "Generating…",
+    "fr": "Génération…"
+  },
+  "· Vandaag": {
+    "en": "· Today",
+    "fr": "· Aujourd’hui"
+  },
+  "Verberg besproken risico’s": {
+    "en": "Hide discussed risks",
+    "fr": "Masquer les risques discutés"
+  },
+  "Toon besproken risico’s": {
+    "en": "Show discussed risks",
+    "fr": "Afficher les risques discutés"
+  },
+  "↑ hoger = beter": {
+    "en": "↑ higher = better",
+    "fr": "↑ plus haut = mieux"
+  },
+  "↓ lager = beter": {
+    "en": "↓ lower = better",
+    "fr": "↓ plus bas = mieux"
+  },
+  "Hallo Dr. Vesalius!": {
+    "en": "Hello Dr Vesalius!",
+    "fr": "Bonjour Dr Vesalius !"
+  },
+  "Elke vragenlijst gaat opnieuw de rode vlaggen na.": {
+    "en": "Every questionnaire checks for red flags again.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte."
+  },
+  "Vragenlijsten per behandeling": {
+    "en": "Questionnaires by treatment",
+    "fr": "Questionnaires par traitement"
+  },
+  "U hebt 1 waarschuwingstaak": {
+    "en": "You have 1 alert task",
+    "fr": "Vous avez 1 tâche d’alerte"
+  },
+  "Geen waarschuwingstaken": {
+    "en": "No alert tasks",
+    "fr": "Aucune tâche d’alerte"
+  },
+  "Recente screenings": {
+    "en": "Recent screenings",
+    "fr": "Dépistages récents"
+  },
+  "Waarschuwingstaken": {
+    "en": "Alert tasks",
+    "fr": "Tâches d’alerte"
+  },
+  "Bekijk alle taken": {
+    "en": "View all tasks",
+    "fr": "Voir toutes les tâches"
+  },
+  "Herstel · Voorbeelddata": {
+    "en": "Recovery · Example data",
+    "fr": "Récupération · Données d’exemple"
+  },
+  "Ingevuld": {
+    "en": "Completed",
+    "fr": "Rempli"
+  },
+  "Arts": {
+    "en": "Doctor",
+    "fr": "Médecin"
+  },
+  "Assistent": {
+    "en": "Assistant",
+    "fr": "Assistant"
+  },
+  "Vergroot foto": {
+    "en": "Enlarge photo",
+    "fr": "Agrandir la photo"
+  },
+  "Voorbeeldfoto": {
+    "en": "Example photo",
+    "fr": "Photo d’exemple"
+  },
+  "Bron:": {
+    "en": "Source:",
+    "fr": "Source :"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Bron: chat": {
+    "en": "Source: chat",
+    "fr": "Source : chat"
+  },
+  "Niet gemeten": {
+    "en": "Not measured",
+    "fr": "Non mesuré"
+  },
+  "niet gemeten": {
+    "en": "not measured",
+    "fr": "non mesuré"
+  },
+  "geen": {
+    "en": "none",
+    "fr": "aucun"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Room 1": {
+    "en": "Room 1",
+    "fr": "Salle 1"
+  },
+  "Room 2": {
+    "en": "Room 2",
+    "fr": "Salle 2"
+  },
+  "Room 3": {
+    "en": "Room 3",
+    "fr": "Salle 3"
+  },
+  "Gesprek": {
+    "en": "Conversation",
+    "fr": "Conversation"
+  }
+}

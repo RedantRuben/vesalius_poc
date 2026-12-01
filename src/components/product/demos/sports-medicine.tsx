@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import {
   AgendaCaseDemo, DocumentCaseDemo, FollowUpCaseDemo, PreConsultationCaseDemo,
   REFERRAL_STYLE, RecoveryScoreBars, ScribeCaseDemo, TriageCaseDemo, VoiceCaseDemo,
@@ -33,25 +35,27 @@ export function SportsMedicineTriageDemo() {
 }
 
 export function SportsMedicineAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={KOEN}
       visits={VISITS}
       urgentInitials="VS"
-      readyLabel="Sportintake en VISA-A ingevuld"
-      referrals="2 patiënten doorgestuurd naar een andere dienst"
+      readyLabel={t("Sportintake en VISA-A ingevuld")}
+      referrals={t("2 patiënten doorgestuurd naar een andere dienst")}
     />
   );
 }
 
 export function SportsMedicinePreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={KOEN}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Sportanamnese', 'Rode vlaggen']}
-      highlightField="Trainingsvolume"
+      highlightField={t("Trainingsvolume")}
       revealAt={{ 'Reden van consultatie': 2, Sportanamnese: 4, 'Rode vlaggen': 7 }}
     />
   );
@@ -77,14 +81,15 @@ const NOTE_TABLES = {
 };
 
 export function SportsMedicineScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={KOEN}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Sportgeneeskunde"
+      template={t("Sportgeneeskunde")}
       options={['Overbelasting pees en spier', 'Acuut letsel', 'Gewricht', 'Sportkeuring']}
-      questionnaire="Overbelasting pees"
+      questionnaire={t("Overbelasting pees")}
       featuredSections={['Functionele testen', 'Diagnose', 'Beleid']}
       noteTables={NOTE_TABLES}
     />
@@ -116,6 +121,7 @@ const MEASURES = [
 ];
 
 export function SportsMedicineFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={KOEN}
@@ -123,16 +129,16 @@ export function SportsMedicineFollowUpDemo() {
       initials={['DP', 'KS', 'SG', 'BF']}
       alert={{ name: 'D. Peroneus', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 6"
+      checkInTitle={t("Check-in week 6")}
       checkInNote={FOLLOW_QUOTE}
-      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period="Baseline → week 6" color={KOEN.color} /></div>}
+      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period={t("Baseline → week 6")} color={KOEN.color} /></div>}
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Baseline', 'Week 6']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Oefentherapie + belastingsmanagement (Koen)"
-      completedMoment="Week 6"
+      treatment={t("Oefentherapie + belastingsmanagement (Koen)")}
+      completedMoment={t("Week 6")}
     />
   );
 }

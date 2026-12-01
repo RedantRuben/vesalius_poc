@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import { AgendaCaseDemo, DocumentCaseDemo, FollowUpCaseDemo, PreConsultationCaseDemo, ScribeCaseDemo, TriageCaseDemo, VoiceCaseDemo } from './clinical-case';
 import { MedicationChatDemo, MED_UI, type MedicationCopy } from './medication';
 import {
@@ -29,19 +31,21 @@ export function MkaTriageDemo() {
 }
 
 export function MkaAgendaDemo() {
+  const t = useDemoText();
   return (
-    <AgendaCaseDemo patient={LOTTE} visits={VISITS} urgentInitials="HH" priorityInitials="LL" referrals="3 patiënten doorgestuurd naar een collega of andere dienst" />
+    <AgendaCaseDemo patient={LOTTE} visits={VISITS} urgentInitials="HH" priorityInitials="LL" referrals={t("3 patiënten doorgestuurd naar een collega of andere dienst")} />
   );
 }
 
 export function MkaPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={LOTTE}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Aard van de pijn', 'Mond en kaak']}
-      highlightField="Gevoel lip, kin en tong"
+      highlightField={t("Gevoel lip, kin en tong")}
       revealAt={{ 'Reden van consultatie': 2, 'Aard van de pijn': 4 }}
     />
   );
@@ -52,14 +56,15 @@ export function MkaVoiceDemo() {
 }
 
 export function MkaScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={LOTTE}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="MKA-chirurgie"
+      template={t("MKA-chirurgie")}
       options={['Verstandskiezen', 'Kaakgewricht', 'Implantologie', 'Traumatologie']}
-      questionnaire="Verstandskiezen"
+      questionnaire={t("Verstandskiezen")}
     />
   );
 }
@@ -161,24 +166,26 @@ export function MkaDocumentDemo() {
 }
 
 function RecoveryTrend({ label, values, max }: { label: string; values: [number, number, number]; max: number }) {
+  const t = useDemoText();
   const x = [16, 90, 164];
   const points = values.map((value, index) => [x[index], 55 - value / max * 43]);
   return (
     <figure className="min-w-0 rounded-lg bg-[#F4F6F8] px-2 py-2">
-      <figcaption className="text-center text-[11px] font-semibold">{label}</figcaption>
+      <figcaption className="text-center text-[11px] font-semibold">{t(label)}</figcaption>
       <svg viewBox="0 0 180 64" className="mx-auto w-full max-w-48" aria-hidden="true">
         <line x1="16" x2="164" y1={points[0][1]} y2={points[0][1]} stroke="#A1A9B5" strokeDasharray="3 4" />
         <polyline points={points.map((point) => point.join(',')).join(' ')} fill="none" stroke={LOTTE.color} strokeWidth="2.5" />
         {points.map(([cx, cy], index) => <circle key={cx} cx={cx} cy={cy} r="3.5" fill={index === 0 ? '#737E8F' : LOTTE.color} />)}
       </svg>
       <div className="grid grid-cols-3 gap-0.5 text-center text-[9px] leading-tight text-[#4E5670]" aria-hidden="true">
-        <span>Vooraf</span><span>Dag 3</span><span>Dag 7</span>
+        <span>{t("Vooraf")}</span><span>{t("Dag 3")}</span><span>{t("Dag 7")}</span>
       </div>
     </figure>
   );
 }
 
 export function MkaFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={LOTTE}
@@ -186,19 +193,19 @@ export function MkaFollowUpDemo() {
       initials={['AA', 'LM', 'BB', 'MM', 'PM']}
       alert={{ name: 'A. Alveolaris', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in dag 7"
+      checkInTitle={t("Check-in dag 7")}
       charts={
         <div className="mb-3 grid grid-cols-2 gap-2">
-          <RecoveryTrend label="Pijn (NRS)" values={[2, 5, 1]} max={10} />
-          <RecoveryTrend label="Mondopening (vingers)" values={[3, 1.5, 3]} max={4} />
+          <RecoveryTrend label={t("Pijn (NRS)")} values={[2, 5, 1]} max={10} />
+          <RecoveryTrend label={t("Mondopening (vingers)")} values={[3, 1.5, 3]} max={4} />
         </div>
       }
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Vóór de ingreep', 'Dag 3', 'Dag 7']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro="De opvolging volgt de behandeling die de arts kiest. Kiest de arts voor een andere aanpak, dan schakelt de opvolging mee."
-      treatment="Extractie verstandskiezen (Lotte)"
-      completedMoment="Dag 7"
+      treatment={t("Extractie verstandskiezen (Lotte)")}
+      completedMoment={t("Dag 7")}
     />
   );
 }

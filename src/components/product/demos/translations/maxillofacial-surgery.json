@@ -1,0 +1,1230 @@
+{
+  "H. Hyoid": {
+    "en": "H. Hyoid",
+    "fr": "H. Hyoid"
+  },
+  "HH": {
+    "en": "HH",
+    "fr": "HH"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Snel toenemende zwelling onder de kaak links, moeilijk slikken, koorts": {
+    "en": "Rapidly increasing swelling below the left jaw, difficulty swallowing, fever",
+    "fr": "Gonflement rapidement croissant sous la mâchoire à gauche, difficulté à avaler, fièvre"
+  },
+  "Spoed": {
+    "en": "Emergency care",
+    "fr": "Urgences"
+  },
+  "L. Mandibula": {
+    "en": "L. Mandibula",
+    "fr": "L. Mandibula"
+  },
+  "LM": {
+    "en": "LM",
+    "fr": "LM"
+  },
+  "Derde ontsteking rond half doorgebroken verstandskies linksonder, panoramische foto bij de tandarts": {
+    "en": "Third episode of inflammation around a partially erupted lower left wisdom tooth, panoramic X-ray taken by the dentist",
+    "fr": "Troisième inflammation autour d’une dent de sagesse inférieure gauche partiellement sortie, radiographie panoramique chez le dentiste"
+  },
+  "MKA": {
+    "en": "MKA",
+    "fr": "MKA"
+  },
+  "C. Condylus": {
+    "en": "C. Condylus",
+    "fr": "C. Condylus"
+  },
+  "CC": {
+    "en": "CC",
+    "fr": "CC"
+  },
+  "Klikken en pijn vóór het oor bij kauwen, sinds 4 weken, nog niet behandeld": {
+    "en": "Clicking and pain in front of the ear when chewing, for 4 weeks, not yet treated",
+    "fr": "Claquements et douleur devant l’oreille à la mastication, depuis 4 semaines, pas encore traités"
+  },
+  "Kinesitherapie": {
+    "en": "Physiotherapy",
+    "fr": "Kinésithérapie"
+  },
+  "S. Maxillaris": {
+    "en": "S. Maxillaris",
+    "fr": "S. Maxillaris"
+  },
+  "SM": {
+    "en": "SM",
+    "fr": "SM"
+  },
+  "Drukkende pijn in de wang, verstopte neus, koorts, geen tandprobleem": {
+    "en": "Pressure-like pain in the cheek, blocked nose, fever, no dental problem",
+    "fr": "Douleur de pression dans la joue, nez bouché, fièvre, pas de problème dentaire"
+  },
+  "NKO": {
+    "en": "ENT",
+    "fr": "ORL"
+  },
+  "P. Gnathion": {
+    "en": "P. Gnathion",
+    "fr": "P. Gnathion"
+  },
+  "PG": {
+    "en": "PG",
+    "fr": "PG"
+  },
+  "Onderbeet, orthodontist vraagt advies kaakoperatie": {
+    "en": "Underbite, orthodontist requests advice on jaw surgery",
+    "fr": "Prognathisme mandibulaire, l’orthodontiste demande un avis sur une chirurgie des mâchoires"
+  },
+  "Orthognatisch": {
+    "en": "Orthognathic surgery",
+    "fr": "Chirurgie orthognathique"
+  },
+  "L. Lingualis": {
+    "en": "L. Lingualis",
+    "fr": "L. Lingualis"
+  },
+  "LL": {
+    "en": "LL",
+    "fr": "LL"
+  },
+  "Zweer aan de tongrand die na 5 weken niet geneest": {
+    "en": "Ulcer on the edge of the tongue that has not healed after 5 weeks",
+    "fr": "Ulcération du bord de la langue qui ne guérit pas après 5 semaines"
+  },
+  "Voorrang": {
+    "en": "Priority",
+    "fr": "Prioritaire"
+  },
+  "B. Buccinator": {
+    "en": "B. Buccinator",
+    "fr": "B. Buccinator"
+  },
+  "BB": {
+    "en": "BB",
+    "fr": "BB"
+  },
+  "Dag 2 na extractie, wang gezwollen, geen koorts, slikken gaat. Nazorgadvies gegeven.": {
+    "en": "Day 2 after extraction, swollen cheek, no fever, able to swallow. Aftercare advice given.",
+    "fr": "Jour 2 après extraction, joue gonflée, pas de fièvre, déglutition possible. Conseils postopératoires donnés."
+  },
+  "Normaal verloop": {
+    "en": "Normal recovery",
+    "fr": "Évolution normale"
+  },
+  "Snel toenemende zwelling onder de kaak, moeilijk slikken en koorts. Doorverwezen naar spoedgevallen, secretariaat verwittigd.": {
+    "en": "Rapidly increasing swelling below the jaw, difficulty swallowing and fever. Referred to emergency care, reception notified.",
+    "fr": "Gonflement rapidement croissant sous la mâchoire, difficulté à avaler et fièvre. Orientation vers les urgences, secrétariat prévenu."
+  },
+  "R. Ramus": {
+    "en": "R. Ramus",
+    "fr": "R. Ramus"
+  },
+  "RR": {
+    "en": "RR",
+    "fr": "RR"
+  },
+  "Controle 6 weken na kaakfractuur": {
+    "en": "Review 6 weeks after jaw fracture",
+    "fr": "Contrôle 6 semaines après une fracture de la mâchoire"
+  },
+  "Voorrang · zweer tongrand, biopsie": {
+    "en": "Priority · ulcer on tongue edge, biopsy",
+    "fr": "Prioritaire · ulcération du bord de la langue, biopsie"
+  },
+  "P. Molaris": {
+    "en": "P. Molaris",
+    "fr": "P. Molaris"
+  },
+  "PM": {
+    "en": "PM",
+    "fr": "PM"
+  },
+  "Implantaat 36, controle na 3 maanden": {
+    "en": "Implant 36, review after 3 months",
+    "fr": "Implant 36, contrôle après 3 mois"
+  },
+  "Nieuwe patiënt · verstandskiezen, CBCT": {
+    "en": "New patient · wisdom teeth, CBCT",
+    "fr": "Nouvelle patiente · dents de sagesse, CBCT"
+  },
+  "A. Alveolaris": {
+    "en": "A. Alveolaris",
+    "fr": "A. Alveolaris"
+  },
+  "AA": {
+    "en": "AA",
+    "fr": "AA"
+  },
+  "Controle droge alveole na extractie 38": {
+    "en": "Review of dry socket after extraction of 38",
+    "fr": "Contrôle d’une alvéolite sèche après extraction de 38"
+  },
+  "M. Masseter": {
+    "en": "M. Masseter",
+    "fr": "M. Masseter"
+  },
+  "MM": {
+    "en": "MM",
+    "fr": "MM"
+  },
+  "Kaakgewricht, controle opbeetplaat": {
+    "en": "Temporomandibular joint, review of occlusal splint",
+    "fr": "Articulation temporo-mandibulaire, contrôle de la gouttière occlusale"
+  },
+  "Wondcontrole na drainage op spoed": {
+    "en": "Wound review after drainage in emergency care",
+    "fr": "Contrôle de la plaie après drainage aux urgences"
+  },
+  "Kunt u mij vertellen wat de aanleiding is van uw klachten en sinds wanneer u daar last van heeft?": {
+    "en": "Could you tell me what brought on your symptoms and how long you have had them?",
+    "fr": "Pouvez-vous me dire ce qui a motivé vos plaintes et depuis quand vous en souffrez ?"
+  },
+  "Sinds februari ontsteekt mijn tandvlees rond mijn verstandskies linksonder steeds opnieuw. Al drie keer, de laatste keer drie weken geleden.": {
+    "en": "Since February, the gum around my lower left wisdom tooth keeps getting inflamed. Three times already, most recently three weeks ago.",
+    "fr": "Depuis février, la gencive autour de ma dent de sagesse en bas à gauche s’enflamme régulièrement. Déjà trois fois, la dernière il y a trois semaines."
+  },
+  "Hoe erg is de pijn tijdens zo'n ontsteking, op 10? En nu?": {
+    "en": "How bad is the pain during an episode, out of 10? And now?",
+    "fr": "Quelle est l’intensité de la douleur pendant une inflammation, sur 10 ? Et maintenant ?"
+  },
+  "Tijdens een ontsteking 8, nu 2.": {
+    "en": "During an episode, 8; now, 2.",
+    "fr": "Pendant une inflammation, 8 ; maintenant, 2."
+  },
+  "Voelt uw onderlip, kin of tong ergens doof of tintelend aan?": {
+    "en": "Do you have any numbness or tingling in your lower lip, chin or tongue?",
+    "fr": "Ressentez-vous un engourdissement ou des fourmillements dans la lèvre inférieure, le menton ou la langue ?"
+  },
+  "Verstandskiezen": {
+    "en": "Wisdom teeth",
+    "fr": "Dents de sagesse"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting concern",
+    "fr": "Motif"
+  },
+  "Terugkerende ontsteking van het tandvlees rond de verstandskies linksonder. Verwezen door tandarts De Smet.": {
+    "en": "Recurrent inflammation of the gum around the lower left wisdom tooth. Referred by dentist De Smet.",
+    "fr": "Inflammations récidivantes de la gencive autour de la dent de sagesse inférieure gauche. Adressée par le dentiste De Smet."
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Sinds februari, drie opstoten, laatste drie weken geleden": {
+    "en": "Since February, three flare-ups, the latest three weeks ago",
+    "fr": "Depuis février, trois poussées, la dernière il y a trois semaines"
+  },
+  "Aard van de pijn": {
+    "en": "Nature of the pain",
+    "fr": "Caractéristiques de la douleur"
+  },
+  "Tijdens een opstoot": {
+    "en": "During a flare-up",
+    "fr": "Pendant une poussée"
+  },
+  "8/10, kloppend, uitstraling naar het linkeroor": {
+    "en": "8/10, throbbing, radiating to the left ear",
+    "fr": "8/10, pulsatile, irradiant vers l’oreille gauche"
+  },
+  "Nu": {
+    "en": "Now",
+    "fr": "Actuellement"
+  },
+  "Wanneer heb je pijn": {
+    "en": "When does it hurt?",
+    "fr": "Quand avez-vous mal ?"
+  },
+  "Erger bij": {
+    "en": "Worse with",
+    "fr": "Aggravée par"
+  },
+  "Eten dat blijft steken, hard kauwen, vermoeid of gestresseerd": {
+    "en": "Food getting trapped, chewing hard, tiredness or stress",
+    "fr": "Aliments coincés, mastication d’aliments durs, fatigue ou stress"
+  },
+  "Beter bij": {
+    "en": "Better with",
+    "fr": "Soulagée par"
+  },
+  "Spoelen met zout water, ibuprofen, antibiotica": {
+    "en": "Salt-water rinses, ibuprofen, antibiotics",
+    "fr": "Bains de bouche à l’eau salée, ibuprofène, antibiotiques"
+  },
+  "Mond en kaak": {
+    "en": "Mouth and jaw",
+    "fr": "Bouche et mâchoire"
+  },
+  "Mondopening": {
+    "en": "Mouth opening",
+    "fr": "Ouverture buccale"
+  },
+  "Normaal, tijdens een opstoot maar 2 vingers": {
+    "en": "Normal; only 2 finger-widths during a flare-up",
+    "fr": "Normale ; seulement 2 travers de doigt pendant une poussée"
+  },
+  "Kaakgewricht": {
+    "en": "Temporomandibular joint",
+    "fr": "Articulation temporo-mandibulaire"
+  },
+  "Geen klikken, geen pijn vóór het oor": {
+    "en": "No clicking, no pain in front of the ear",
+    "fr": "Pas de claquement ni de douleur devant l’oreille"
+  },
+  "Rechtsonder": {
+    "en": "Lower right",
+    "fr": "En bas à droite"
+  },
+  "Eten blijft soms steken, nooit ontstoken": {
+    "en": "Food sometimes gets trapped, never inflamed",
+    "fr": "Des aliments se coincent parfois, jamais d’inflammation"
+  },
+  "Gevoel lip, kin en tong": {
+    "en": "Sensation in lip, chin and tongue",
+    "fr": "Sensibilité de la lèvre, du menton et de la langue"
+  },
+  "Normaal": {
+    "en": "Normal",
+    "fr": "Normale"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Zwelling onder de kaak, slikken, ademen": {
+    "en": "Swelling below the jaw, swallowing, breathing",
+    "fr": "Gonflement sous la mâchoire, déglutition, respiration"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Koorts nu": {
+    "en": "Fever now",
+    "fr": "Fièvre actuelle"
+  },
+  "Medische achtergrond": {
+    "en": "Medical background",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Tandarts: 2× amoxicilline, chloorhexidinespoeling": {
+    "en": "Dentist: 2 courses of amoxicillin, chlorhexidine mouth rinse",
+    "fr": "Dentiste : 2 cures d’amoxicilline, bains de bouche à la chlorhexidine"
+  },
+  "Beeldvorming elders": {
+    "en": "Imaging elsewhere",
+    "fr": "Imagerie réalisée ailleurs"
+  },
+  "Panoramische foto bij tandarts De Smet, 16 oktober 2026": {
+    "en": "Panoramic X-ray at dentist De Smet’s practice, 16 October 2026",
+    "fr": "Radiographie panoramique chez le dentiste De Smet, 16 octobre 2026"
+  },
+  "Voorgeschiedenis": {
+    "en": "Past medical history",
+    "fr": "Antécédents"
+  },
+  "Inspanningsastma, hooikoorts. Beugel van 12 tot 14 jaar, vaste retentiedraad onder": {
+    "en": "Exercise-induced asthma, hay fever. Braces from age 12 to 14, fixed lower retainer",
+    "fr": "Asthme à l’effort, rhume des foins. Appareil orthodontique de 12 à 14 ans, fil de contention fixe inférieur"
+  },
+  "Operaties en narcose": {
+    "en": "Operations and general anaesthesia",
+    "fr": "Opérations et anesthésie générale"
+  },
+  "Geen, nooit narcose gehad": {
+    "en": "None, never had general anaesthesia",
+    "fr": "Aucune, jamais d’anesthésie générale"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Geen geneesmiddelallergie (graspollen)": {
+    "en": "No drug allergy (grass pollen)",
+    "fr": "Pas d’allergie médicamenteuse (pollens de graminées)"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Antithrombotiques"
+  },
+  "Bloedingsneiging": {
+    "en": "Bleeding tendency",
+    "fr": "Tendance hémorragique"
+  },
+  "Nee, ook niet in de familie": {
+    "en": "No, no family history either",
+    "fr": "Non, pas non plus dans la famille"
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Roken / alcohol": {
+    "en": "Smoking / alcohol",
+    "fr": "Tabac / alcool"
+  },
+  "Nee / 3 à 4 glazen per week": {
+    "en": "No / 3 to 4 glasses a week",
+    "fr": "Non / 3 à 4 verres par semaine"
+  },
+  "Voorkeur verdoving": {
+    "en": "Anaesthetic preference",
+    "fr": "Préférence d’anesthésie"
+  },
+  "Liefst onder narcose": {
+    "en": "Would prefer general anaesthesia",
+    "fr": "De préférence sous anesthésie générale"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Leerkracht derde leerjaar": {
+    "en": "Primary school teacher, third year",
+    "fr": "Enseignante en troisième primaire"
+  },
+  "Sport en hobby": {
+    "en": "Sport and hobbies",
+    "fr": "Sport et loisirs"
+  },
+  "Hockey, 2× per week en wedstrijd op zondag. Zingt in een koor.": {
+    "en": "Hockey, 2× a week and a match on Sundays. Sings in a choir.",
+    "fr": "Hockey, 2× par semaine et match le dimanche. Chante dans une chorale."
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,68 m / 61 kg": {
+    "en": "1,68 m / 61 kg",
+    "fr": "1,68 m / 61 kg"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "24 jaar": {
+    "en": "24 years",
+    "fr": "24 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. De Smet, tandarts": {
+    "en": "Referred by Dr De Smet, dentist",
+    "fr": "Adressée par le Dr De Smet, dentiste"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "OHIP-14": {
+    "en": "OHIP-14",
+    "fr": "OHIP-14"
+  },
+  "18 (0–56, lager = beter)": {
+    "en": "18 (0–56, lower = better)",
+    "fr": "18 (0–56, plus bas = mieux)"
+  },
+  "Pijn in de kaakspieren beiderzijds, vooral 's ochtends, klikken rechts, sinds 7 maanden": {
+    "en": "Pain in the jaw muscles on both sides, particularly in the morning, clicking on the right, for 7 months",
+    "fr": "Douleur des muscles masticateurs des deux côtés, surtout le matin, claquements à droite, depuis 7 mois"
+  },
+  "Pijn": {
+    "en": "Pain",
+    "fr": "Douleur"
+  },
+  "6/10, erger bij kauwen en bij stress": {
+    "en": "6/10, worse with chewing and stress",
+    "fr": "6/10, aggravée par la mastication et le stress"
+  },
+  "3 vingers, beter in de loop van de dag": {
+    "en": "3 finger-widths, improves as the day goes on",
+    "fr": "3 travers de doigt, s’améliore au cours de la journée"
+  },
+  "Tandenknarsen": {
+    "en": "Teeth grinding",
+    "fr": "Grincement des dents"
+  },
+  "Ja, volgens de partner": {
+    "en": "Yes, according to the partner",
+    "fr": "Oui, selon le ou la partenaire"
+  },
+  "Kinesitherapie, 6 sessies, opbeetplaat van de tandarts": {
+    "en": "Physiotherapy, 6 sessions, occlusal splint from the dentist",
+    "fr": "Kinésithérapie, 6 séances, gouttière occlusale du dentiste"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Boekhouder / 39 jaar": {
+    "en": "Accountant / 39 years",
+    "fr": "Comptable / 39 ans"
+  },
+  "Implantologie": {
+    "en": "Implantology",
+    "fr": "Implantologie"
+  },
+  "Ontbrekende kies linksonder (36), 4 maanden geleden getrokken, wil een implantaat": {
+    "en": "Missing lower left molar (36), extracted 4 months ago, would like an implant",
+    "fr": "Molaire inférieure gauche manquante (36), extraite il y a 4 mois, souhaite un implant"
+  },
+  "Medicatie": {
+    "en": "Medication",
+    "fr": "Médicaments"
+  },
+  "Alendronaat 70 mg wekelijks sinds 3 jaar (osteoporose)": {
+    "en": "Alendronate 70 mg weekly for 3 years (osteoporosis)",
+    "fr": "Alendronate 70 mg une fois par semaine depuis 3 ans (ostéoporose)"
+  },
+  "Roken": {
+    "en": "Smoking",
+    "fr": "Tabac"
+  },
+  "10 sigaretten per dag": {
+    "en": "10 cigarettes a day",
+    "fr": "10 cigarettes par jour"
+  },
+  "Gepensioneerd postbode / 67 jaar": {
+    "en": "Retired postal worker / 67 years",
+    "fr": "Facteur à la retraite / 67 ans"
+  },
+  "Hallo, mijn tandarts zegt dat mijn verstandskiezen eruit moeten. Kan ik een afspraak krijgen bij de kaakchirurg?": {
+    "en": "Hello, my dentist says my wisdom teeth need to come out. Could I get an appointment with the oral and maxillofacial surgeon?",
+    "fr": "Bonjour, mon dentiste dit qu’il faut enlever mes dents de sagesse. Puis-je avoir un rendez-vous avec le chirurgien maxillo-facial ?"
+  },
+  "Zeker. Is het tandvlees rond die kies ontstoken geweest, en heeft uw tandarts al een foto gemaakt?": {
+    "en": "Of course. Has the gum around that tooth been inflamed, and has your dentist already taken an X-ray?",
+    "fr": "Bien sûr. La gencive autour de cette dent a-t-elle déjà été enflammée, et votre dentiste a-t-il déjà fait une radiographie ?"
+  },
+  "Ja, al drie keer ontstoken. En er is vorige maand een foto gemaakt.": {
+    "en": "Yes, it has been inflamed three times. And an X-ray was taken last month.",
+    "fr": "Oui, déjà trois inflammations. Et une radiographie a été faite le mois dernier."
+  },
+  "Heeft u nu een zwelling onder uw kaak, koorts, of moeite met slikken of uw mond openen?": {
+    "en": "Do you currently have swelling below your jaw, fever, or difficulty swallowing or opening your mouth?",
+    "fr": "Avez-vous actuellement un gonflement sous la mâchoire, de la fièvre, ou des difficultés à avaler ou à ouvrir la bouche ?"
+  },
+  "Nee, nu is het rustig.": {
+    "en": "No, it is settled at the moment.",
+    "fr": "Non, pour le moment c’est calme."
+  },
+  "Dank u. Ik plan u in bij de MKA-chirurg en stuur u een korte vragenlijst om uw bezoek voor te bereiden.": {
+    "en": "Thank you. I’ll book you in with the oral and maxillofacial surgeon and send you a short questionnaire to prepare for your visit.",
+    "fr": "Merci. Je vous inscris chez le chirurgien maxillo-facial et vous envoie un court questionnaire pour préparer votre visite."
+  },
+  "Afspraak ingepland bij de MKA-chirurg: terugkerende ontsteking rond verstandskies, foto bij de tandarts, geen rode vlaggen": {
+    "en": "Appointment booked with the oral and maxillofacial surgeon: recurrent inflammation around a wisdom tooth, X-ray at the dentist, no red flags",
+    "fr": "Rendez-vous planifié chez le chirurgien maxillo-facial : inflammations récidivantes autour d’une dent de sagesse, radiographie chez le dentiste, aucun signe d’alerte"
+  },
+  "Doe uw mond eens zo ver mogelijk open. Mooi, 46 millimeter.": {
+    "en": "Open your mouth as wide as you can. Good, 46 millimetres.",
+    "fr": "Ouvrez la bouche aussi grand que possible. Bien, 46 millimètres."
+  },
+  "Tijdens die ontsteking ging dat maar half.": {
+    "en": "During the inflammation I could only open it halfway.",
+    "fr": "Pendant l’inflammation, je ne pouvais l’ouvrir qu’à moitié."
+  },
+  "Ik raak nu uw onderlip en kin aan. Voelt dat links hetzelfde als rechts?": {
+    "en": "I’m touching your lower lip and chin now. Does it feel the same on the left as on the right?",
+    "fr": "Je touche maintenant votre lèvre inférieure et votre menton. La sensation est-elle la même à gauche et à droite ?"
+  },
+  "Ja, helemaal hetzelfde.": {
+    "en": "Yes, exactly the same.",
+    "fr": "Oui, tout à fait la même."
+  },
+  "Op de 3D-foto ziet u dat de zenuw vlak naast de wortels van uw linkse kies loopt. Daarom bespreken we dat risico samen.": {
+    "en": "On the 3D scan you can see that the nerve runs right alongside the roots of your left tooth. That is why we are discussing that risk together.",
+    "fr": "Sur l’image 3D, vous voyez que le nerf passe tout près des racines de votre dent à gauche. C’est pourquoi nous discutons ensemble de ce risque."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Drie opstoten van pericoronitis rond 38 sinds februari, laatste drie weken geleden, behandeld met amoxicilline. Pijn tijdens opstoot 8/10 met uitstraling naar het linkeroor en beperkte mondopening, nu 2/10. Voedselretentie rechtsonder zonder ontsteking. Geen kaakgewrichtsklachten. Geen gevoelsstoornissen lip, kin of tong. Inspanningsastma, hooikoorts. Geen bloedverdunners, geen bloedingsneiging. Voorkeur voor narcose.": {
+    "en": "Three flare-ups of pericoronitis around 38 since February, most recently three weeks ago, treated with amoxicillin. Pain during a flare-up 8/10, radiating to the left ear with restricted mouth opening; now 2/10. Food trapping on the lower right without inflammation. No temporomandibular joint symptoms. No altered sensation in lip, chin or tongue. Exercise-induced asthma, hay fever. No blood thinners, no bleeding tendency. Prefers general anaesthesia.",
+    "fr": "Trois poussées de péricoronarite autour de 38 depuis février, la dernière il y a trois semaines, traitées par amoxicilline. Douleur pendant une poussée 8/10 avec irradiation vers l’oreille gauche et ouverture buccale limitée, actuellement 2/10. Rétention alimentaire en bas à droite sans inflammation. Aucune plainte temporo-mandibulaire. Aucun trouble sensitif de la lèvre, du menton ou de la langue. Asthme à l’effort, rhume des foins. Aucun antithrombotique, aucune tendance hémorragique. Préférence pour une anesthésie générale."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Extraoraal geen zwelling, geen palpabele lymfeklieren. Mondopening 46 mm. Kaakgewrichten zonder klikken of drukpijn. Sensibiliteit onderlip, kin en tong beiderzijds normaal. 38 partieel doorgebroken, operculum licht rood, geen pus. 48 partieel doorgebroken, voedselretentie distaal 47. 18 en 28 doorgebroken, in occlusie. Retentiedraad 33–43 intact.": {
+    "en": "No extraoral swelling or palpable lymph nodes. Mouth opening 46 mm. Temporomandibular joints without clicking or tenderness. Normal sensation in the lower lip, chin and tongue bilaterally. 38 partially erupted, operculum mildly red, no pus. 48 partially erupted, food trapping distal to 47. 18 and 28 erupted and in occlusion. Fixed retainer 33–43 intact.",
+    "fr": "Pas de gonflement extraoral ni d’adénopathie palpable. Ouverture buccale 46 mm. Articulations temporo-mandibulaires sans claquement ni douleur à la palpation. Sensibilité normale de la lèvre inférieure, du menton et de la langue des deux côtés. 38 partiellement sortie, operculum légèrement rouge, pas de pus. 48 partiellement sortie, rétention alimentaire en distal de 47. 18 et 28 sorties et en occlusion. Fil de contention 33–43 intact."
+  },
+  "Medische beeldvorming": {
+    "en": "Medical imaging",
+    "fr": "Imagerie médicale"
+  },
+  "Panoramische foto (tandarts, 16-10-2026): 38 en 48 mesioangulair, partieel geïmpacteerd. Wortels 38 over de canalis mandibularis met onderbreking van de corticale begrenzing. CBCT: canalis linguaal van de wortels van 38, contact zonder insnoering. 48 op 2 mm van het kanaal. Geen cariës distaal 37 en 47.": {
+    "en": "Panoramic X-ray (dentist, 16-10-2026): 38 and 48 mesioangular, partially impacted. Roots of 38 overlap the mandibular canal with interruption of its cortical outline. CBCT: canal lingual to the roots of 38, in contact without narrowing. 48 is 2 mm from the canal. No caries distal to 37 and 47.",
+    "fr": "Radiographie panoramique (dentiste, 16-10-2026) : 38 et 48 mésio-angulaires, partiellement incluses. Racines de 38 se projetant sur le canal mandibulaire, avec interruption de sa limite corticale. CBCT : canal en lingual des racines de 38, en contact sans rétrécissement. 48 à 2 mm du canal. Pas de carie en distal de 37 et 47."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "Recidiverende pericoronitis bij partieel geïmpacteerde 38. Partieel geïmpacteerde 48 met voedselretentie. Nauwe relatie 38 met de canalis mandibularis.": {
+    "en": "Recurrent pericoronitis associated with partially impacted 38. Partially impacted 48 with food trapping. Close relationship between 38 and the mandibular canal.",
+    "fr": "Péricoronarite récidivante sur 38 partiellement incluse. 48 partiellement incluse avec rétention alimentaire. Rapport étroit entre 38 et le canal mandibulaire."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Verwijdering 38 en 48 in het dagziekenhuis onder algemene anesthesie. Risico's besproken, in het bijzonder gevoelsstoornis onderlip, kin en tong. Coronectomie 38 als peroperatieve optie. 18 en 28 behouden. Astma melden aan anesthesie. Postoperatief paracetamol en ibuprofen, chloorhexidine vanaf dag 2, attest. Opvolging dag 1, 3, 7 en maand 3. Vangnet: dringend contact bij nabloeding, toenemende zwelling met koorts, slik- of ademhalingsproblemen, toenemende pijn naar het oor.": {
+    "en": "Removal of 38 and 48 in the day hospital under general anaesthesia. Risks discussed, particularly altered sensation in the lower lip, chin and tongue. Coronectomy of 38 as an intraoperative option. Retain 18 and 28. Inform anaesthesia team about asthma. Postoperative paracetamol and ibuprofen, chlorhexidine from day 2, certificate. Follow-up on days 1, 3 and 7 and at month 3. Safety-net advice: urgent contact for postoperative bleeding, increasing swelling with fever, swallowing or breathing difficulties, or increasing pain radiating to the ear.",
+    "fr": "Extraction de 38 et 48 en hôpital de jour sous anesthésie générale. Risques discutés, en particulier les troubles sensitifs de la lèvre inférieure, du menton et de la langue. Coronectomie de 38 comme option peropératoire. Conservation de 18 et 28. Signaler l’asthme à l’équipe d’anesthésie. Paracétamol et ibuprofène après l’intervention, chlorhexidine à partir du jour 2, certificat. Suivi aux jours 1, 3, 7 et au mois 3. Consignes d’alerte : contact urgent en cas de saignement postopératoire, de gonflement croissant avec fièvre, de difficultés à avaler ou à respirer, ou de douleur croissante irradiant vers l’oreille."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon MKA-chirurgie, voor het patiëntendossier": {
+    "en": "Oral and maxillofacial surgery template, for the patient record",
+    "fr": "Modèle de chirurgie maxillo-faciale, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de tandarts": {
+    "en": "Letter to the dentist",
+    "fr": "Lettre au dentiste"
+  },
+  "Bevindingen, diagnose en beleid voor de verwijzer, kopie huisarts": {
+    "en": "Findings, diagnosis and plan for the referrer, copy to the GP",
+    "fr": "Constatations, diagnostic et conduite à tenir pour le correspondant, copie au médecin traitant"
+  },
+  "Toestemmingsformulier": {
+    "en": "Consent form",
+    "fr": "Formulaire de consentement"
+  },
+  "Verwijdering verstandskiezen, met de besproken risico's": {
+    "en": "Wisdom tooth removal, including the risks discussed",
+    "fr": "Extraction des dents de sagesse, avec les risques discutés"
+  },
+  "Opname dagziekenhuis": {
+    "en": "Day hospital admission",
+    "fr": "Admission en hôpital de jour"
+  },
+  "Ingreep onder algemene anesthesie, met anesthesievragenlijst": {
+    "en": "Procedure under general anaesthesia, with anaesthetic questionnaire",
+    "fr": "Intervention sous anesthésie générale, avec questionnaire d’anesthésie"
+  },
+  "Voorschrift": {
+    "en": "Prescription",
+    "fr": "Ordonnance"
+  },
+  "Pijnstilling en chloorhexidinespoeling na de ingreep": {
+    "en": "Pain relief and chlorhexidine mouth rinse after the procedure",
+    "fr": "Antalgiques et bains de bouche à la chlorhexidine après l’intervention"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Nazorg na extractie": {
+    "en": "Aftercare following extraction",
+    "fr": "Soins après extraction"
+  },
+  "Uitleg voor de patiënt: koelen, eten, spoelen, wanneer dringend bellen": {
+    "en": "Patient information: cooling, eating, rinsing, when to call urgently",
+    "fr": "Informations au patient : application de froid, alimentation, bains de bouche, quand appeler en urgence"
+  },
+  "Attest arbeidsongeschiktheid": {
+    "en": "Certificate of incapacity for work",
+    "fr": "Certificat d’incapacité de travail"
+  },
+  "Voor de school, na de ingreep": {
+    "en": "For the school, after the procedure",
+    "fr": "Pour l’école, après l’intervention"
+  },
+  "Geachte collega, ik zag uw patiënte mevrouw Mandibula voor een terugkerende ontsteking rond de verstandskies linksonder. De CBCT toont de wortels van 38 in contact met de canalis mandibularis, zonder insnoering. We verwijderen 38 en 48 in het dagziekenhuis onder algemene anesthesie.": {
+    "en": "Dear colleague, I saw your patient Ms Mandibula for recurrent inflammation around the lower left wisdom tooth. CBCT shows the roots of 38 in contact with the mandibular canal, without narrowing. We will remove 38 and 48 in the day hospital under general anaesthesia.",
+    "fr": "Cher confrère, chère consœur, j’ai reçu votre patiente Mme Mandibula pour des inflammations récidivantes autour de la dent de sagesse inférieure gauche. Le CBCT montre les racines de 38 au contact du canal mandibulaire, sans rétrécissement. Nous procédons à l’extraction de 38 et 48 en hôpital de jour sous anesthésie générale."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënte Lotte Mandibula, geboren op 8 mei 2002, die ik recent op consultatie zag.": {
+    "en": "I am writing about your patient Lotte Mandibula, born on 8 May 2002, whom I recently saw in consultation.",
+    "fr": "Je vous écris au sujet de votre patiente Lotte Mandibula, née le 8 mai 2002, que j’ai récemment reçue en consultation."
+  },
+  "REDEN VOOR CONTACT Verwezen wegens terugkerende ontsteking rond de verstandskies linksonder (38). Drie opstoten in negen maanden.": {
+    "en": "REASON FOR CONTACT Referred for recurrent inflammation around the lower left wisdom tooth (38). Three flare-ups in nine months.",
+    "fr": "MOTIF DE CONTACT Adressée pour des inflammations récidivantes autour de la dent de sagesse inférieure gauche (38). Trois poussées en neuf mois."
+  },
+  "ANAMNESE Drie episodes van pericoronitis rond 38 sinds februari, telkens met pijn tot 8 op 10, uitstraling naar het linkeroor en beperkte mondopening. Twee keer behandeld met amoxicilline en chloorhexidine, laatste kuur afgerond in oktober. Rechtsonder blijft soms voedsel steken, zonder ontsteking. Geen klachten van het kaakgewricht. Geen gevoelsstoornissen van lip, kin of tong. Voorgeschiedenis: inspanningsastma, hooikoorts, orthodontische behandeling met vaste retentiedraad onder. Medicatie: orale anticonceptie, salbutamol bij inspanning, cetirizine in het pollenseizoen, ibuprofen bij pijn (goed verdragen). Geen bloedverdunners, geen bloedingsneiging, geen geneesmiddelallergie. Rookt niet.": {
+    "en": "HISTORY Three episodes of pericoronitis around 38 since February, each with pain up to 8 out of 10, radiating to the left ear and restricted mouth opening. Treated twice with amoxicillin and chlorhexidine, last course completed in October. Food sometimes gets trapped on the lower right, without inflammation. No temporomandibular joint symptoms. No altered sensation in lip, chin or tongue. Past history: exercise-induced asthma, hay fever, orthodontic treatment with a fixed lower retainer. Medication: oral contraception, salbutamol with exercise, cetirizine during the pollen season, ibuprofen for pain (well tolerated). No blood thinners, no bleeding tendency, no drug allergy. Does not smoke.",
+    "fr": "ANAMNÈSE Trois épisodes de péricoronarite autour de 38 depuis février, à chaque fois avec douleur jusqu’à 8 sur 10, irradiation vers l’oreille gauche et ouverture buccale limitée. Deux traitements par amoxicilline et chlorhexidine, dernière cure terminée en octobre. Des aliments se coincent parfois en bas à droite, sans inflammation. Aucune plainte temporo-mandibulaire. Aucun trouble sensitif de la lèvre, du menton ou de la langue. Antécédents : asthme à l’effort, rhume des foins, traitement orthodontique avec fil de contention fixe inférieur. Médicaments : contraception orale, salbutamol à l’effort, cétirizine pendant la saison pollinique, ibuprofène contre la douleur (bien toléré). Aucun antithrombotique, aucune tendance hémorragique, aucune allergie médicamenteuse. Ne fume pas."
+  },
+  "KLINISCH ONDERZOEK Extraoraal geen zwelling, geen palpabele lymfeklieren. Mondopening 46 mm. Kaakgewrichten zonder klikken of drukpijn. Sensibiliteit van onderlip, kin en tong beiderzijds normaal. Intraoraal: 38 partieel doorgebroken met licht geïrriteerd operculum, geen pus. 48 partieel doorgebroken met voedselretentie distaal van 47. 18 en 28 volledig doorgebroken en in occlusie. Retentiedraad intact.": {
+    "en": "CLINICAL EXAMINATION No extraoral swelling or palpable lymph nodes. Mouth opening 46 mm. Temporomandibular joints without clicking or tenderness. Normal sensation in the lower lip, chin and tongue bilaterally. Intraorally: 38 partially erupted with a mildly irritated operculum, no pus. 48 partially erupted with food trapping distal to 47. 18 and 28 fully erupted and in occlusion. Retainer intact.",
+    "fr": "EXAMEN CLINIQUE Pas de gonflement extraoral ni d’adénopathie palpable. Ouverture buccale 46 mm. Articulations temporo-mandibulaires sans claquement ni douleur à la palpation. Sensibilité normale de la lèvre inférieure, du menton et de la langue des deux côtés. En bouche : 38 partiellement sortie avec operculum légèrement irrité, pas de pus. 48 partiellement sortie avec rétention alimentaire en distal de 47. 18 et 28 totalement sorties et en occlusion. Fil de contention intact."
+  },
+  "AANVULLENDE ONDERZOEKEN Panoramische foto (16 oktober 2026, uw praktijk): 38 en 48 mesioangulair en partieel geïmpacteerd. Wortels van 38 projecteren over de canalis mandibularis, met onderbreking van de corticale begrenzing. CBCT: canalis mandibularis linguaal van de wortels van 38, in contact zonder insnoering. 48 op 2 mm van het kanaal. Geen cariës distaal van 37 en 47, geen cysteuze afwijking.": {
+    "en": "FURTHER INVESTIGATIONS Panoramic X-ray (16 October 2026, your practice): 38 and 48 mesioangular and partially impacted. Roots of 38 project over the mandibular canal, with interruption of its cortical outline. CBCT: mandibular canal lingual to the roots of 38, in contact without narrowing. 48 is 2 mm from the canal. No caries distal to 37 and 47, no cystic lesion.",
+    "fr": "EXAMENS COMPLÉMENTAIRES Radiographie panoramique (16 octobre 2026, votre cabinet) : 38 et 48 mésio-angulaires et partiellement incluses. Les racines de 38 se projettent sur le canal mandibulaire, avec interruption de sa limite corticale. CBCT : canal mandibulaire en lingual des racines de 38, au contact sans rétrécissement. 48 à 2 mm du canal. Pas de carie en distal de 37 et 47, pas de lésion kystique."
+  },
+  "DIAGNOSE Recidiverende pericoronitis bij partieel geïmpacteerde 38. Partieel geïmpacteerde 48 met voedselretentie. Nauwe relatie van 38 met de canalis mandibularis.": {
+    "en": "DIAGNOSIS Recurrent pericoronitis associated with partially impacted 38. Partially impacted 48 with food trapping. Close relationship between 38 and the mandibular canal.",
+    "fr": "DIAGNOSTIC Péricoronarite récidivante sur 38 partiellement incluse. 48 partiellement incluse avec rétention alimentaire. Rapport étroit entre 38 et le canal mandibulaire."
+  },
+  "BELEID Chirurgische verwijdering van 38 en 48 in het dagziekenhuis onder algemene anesthesie, op voorkeur van de patiënte. De risico's werden besproken, in het bijzonder een tijdelijke en zelden blijvende gevoelsstoornis van onderlip, kin of tong. Coronectomie van 38 blijft een peroperatieve optie. 18 en 28 blijven behouden; graag uw opvolging van eventuele elongatie. De anesthesist wordt op de hoogte gebracht van haar astma. Na de ingreep krijgt ze paracetamol en ibuprofen gedurende enkele dagen, chloorhexidinespoeling vanaf dag 2 en een attest arbeidsongeschiktheid. Opvolging via vragenlijsten op dag 1, 3 en 7 en na drie maanden. Ze weet dat ze dringend contact opneemt bij een nabloeding die niet stopt, toenemende zwelling met koorts, moeite met slikken of ademen, of toenemende pijn naar het oor na enkele dagen.": {
+    "en": "PLAN Surgical removal of 38 and 48 in the day hospital under general anaesthesia, in accordance with the patient’s preference. The risks were discussed, particularly temporary and, rarely, permanent altered sensation in the lower lip, chin or tongue. Coronectomy of 38 remains an intraoperative option. 18 and 28 will be retained; please monitor for any overeruption. The anaesthetist will be informed about her asthma. After the procedure she will receive paracetamol and ibuprofen for a few days, chlorhexidine mouth rinse from day 2 and a certificate of incapacity for work. Follow-up questionnaires on days 1, 3 and 7 and after three months. She knows to seek urgent advice for persistent postoperative bleeding, increasing swelling with fever, difficulty swallowing or breathing, or increasing pain radiating to the ear after a few days.",
+    "fr": "CONDUITE À TENIR Extraction chirurgicale de 38 et 48 en hôpital de jour sous anesthésie générale, selon la préférence de la patiente. Les risques ont été discutés, en particulier un trouble sensitif temporaire et rarement permanent de la lèvre inférieure, du menton ou de la langue. La coronectomie de 38 reste une option peropératoire. 18 et 28 sont conservées ; merci de surveiller une éventuelle égression. L’anesthésiste est informé de son asthme. Après l’intervention, elle recevra du paracétamol et de l’ibuprofène pendant quelques jours, des bains de bouche à la chlorhexidine à partir du jour 2 et un certificat d’incapacité de travail. Suivi par questionnaires aux jours 1, 3 et 7, puis après trois mois. Elle sait qu’elle doit prendre contact en urgence en cas de saignement postopératoire persistant, de gonflement croissant avec fièvre, de difficulté à avaler ou à respirer, ou de douleur croissante irradiant vers l’oreille après quelques jours."
+  },
+  "Met vriendelijke groeten, Dr. Andreas Vesalius, MKA-chirurg": {
+    "en": "Kind regards, Dr Andreas Vesalius, oral and maxillofacial surgeon",
+    "fr": "Bien confraternellement, Dr Andreas Vesalius, chirurgien maxillo-facial"
+  },
+  "Kopie: dr. Claes, huisarts": {
+    "en": "Copy: Dr Claes, GP",
+    "fr": "Copie : Dr Claes, médecin traitant"
+  },
+  "Extractie 38 · dag 4": {
+    "en": "Extraction of 38 · day 4",
+    "fr": "Extraction de 38 · jour 4"
+  },
+  "Extractie verstandskiezen · dag 7 · PoSSe ingevuld": {
+    "en": "Wisdom tooth extraction · day 7 · PoSSe completed",
+    "fr": "Extraction des dents de sagesse · jour 7 · PoSSe rempli"
+  },
+  "Extractie 48 · dag 2 · normaal verloop": {
+    "en": "Extraction of 48 · day 2 · normal recovery",
+    "fr": "Extraction de 48 · jour 2 · évolution normale"
+  },
+  "Kaakgewricht conservatief · week 6": {
+    "en": "Conservative temporomandibular joint treatment · week 6",
+    "fr": "Traitement conservateur de l’articulation temporo-mandibulaire · semaine 6"
+  },
+  "Implantaat 36 · maand 3": {
+    "en": "Implant 36 · month 3",
+    "fr": "Implant 36 · mois 3"
+  },
+  "Meldt toenemende, kloppende pijn uitstralend naar het oor en een slechte smaak, vier dagen na de extractie van 38. Neem contact op.": {
+    "en": "Reports increasing, throbbing pain radiating to the ear and a bad taste, four days after extraction of 38. Contact the patient.",
+    "fr": "Signale une douleur pulsatile croissante irradiant vers l’oreille et un mauvais goût, quatre jours après l’extraction de 38. Prenez contact."
+  },
+  "Hoe gaat het met de pijn sinds de ingreep?": {
+    "en": "How has the pain been since the procedure?",
+    "fr": "Comment évolue la douleur depuis l’intervention ?"
+  },
+  "Veel beter. De derde dag zag ik eruit als een hamster, maar sinds gisteren eet ik weer pasta.": {
+    "en": "Much better. On the third day I looked like a hamster, but since yesterday I’ve been eating pasta again.",
+    "fr": "Beaucoup mieux. Le troisième jour, je ressemblais à un hamster, mais depuis hier je mange à nouveau des pâtes."
+  },
+  "Fijn om te horen. Wordt de pijn de laatste dagen weer erger, of straalt ze uit naar uw oor?": {
+    "en": "Good to hear. Has the pain been getting worse again over the last few days, or does it radiate to your ear?",
+    "fr": "C’est une bonne nouvelle. La douleur s’est-elle aggravée à nouveau ces derniers jours, ou irradie-t-elle vers votre oreille ?"
+  },
+  "Nee, het wordt elke dag beter.": {
+    "en": "No, it gets better every day.",
+    "fr": "Non, cela va mieux chaque jour."
+  },
+  "Voelt uw onderlip, kin of tong nog anders aan dan vroeger?": {
+    "en": "Does your lower lip, chin or tongue still feel different from before?",
+    "fr": "Les sensations de votre lèvre inférieure, de votre menton ou de votre langue sont-elles encore différentes d’avant ?"
+  },
+  "Nee, die tinteling van dag 3 is weg. Mag ik zondag al hockeyen met mijn mondbeschermer?": {
+    "en": "No, the tingling from day 3 has gone. Can I play hockey on Sunday with my mouthguard?",
+    "fr": "Non, les fourmillements du jour 3 ont disparu. Est-ce que je peux déjà jouer au hockey dimanche avec mon protège-dents ?"
+  },
+  "NRS pijn (0 tot 10, lager = beter)": {
+    "en": "Pain NRS (0 to 10, lower = better)",
+    "fr": "Douleur NRS (0 à 10, plus bas = mieux)"
+  },
+  "Zwelling": {
+    "en": "Swelling",
+    "fr": "Gonflement"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Duidelijk, beide wangen": {
+    "en": "Marked, both cheeks",
+    "fr": "Important, les deux joues"
+  },
+  "Bijna weg": {
+    "en": "Almost gone",
+    "fr": "Presque disparu"
+  },
+  "Mondopening (vingerbreedtes, hoger = beter)": {
+    "en": "Mouth opening (finger-widths, higher = better)",
+    "fr": "Ouverture buccale (travers de doigt, plus haut = mieux)"
+  },
+  "Gevoel onderlip en kin": {
+    "en": "Sensation in lower lip and chin",
+    "fr": "Sensibilité de la lèvre inférieure et du menton"
+  },
+  "Lichte tinteling links": {
+    "en": "Mild tingling on the left",
+    "fr": "Légers fourmillements à gauche"
+  },
+  "PoSSe (0 tot 100, lager = beter)": {
+    "en": "PoSSe (0 to 100, lower = better)",
+    "fr": "PoSSe (0 à 100, plus bas = mieux)"
+  },
+  "Eten": {
+    "en": "Eating",
+    "fr": "Alimentation"
+  },
+  "Soep en pap": {
+    "en": "Soup and porridge",
+    "fr": "Soupe et bouillie"
+  },
+  "Zacht, pasta": {
+    "en": "Soft food, pasta",
+    "fr": "Aliments mous, pâtes"
+  },
+  "Slaap": {
+    "en": "Sleep",
+    "fr": "Sommeil"
+  },
+  "Goed": {
+    "en": "Good",
+    "fr": "Bon"
+  },
+  "Onrustig": {
+    "en": "Restless",
+    "fr": "Agité"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "Lesgeven": {
+    "en": "Teaching",
+    "fr": "Enseignement"
+  },
+  "Thuis, met attest": {
+    "en": "At home, with a certificate",
+    "fr": "À domicile, avec certificat"
+  },
+  "Terug aan het werk": {
+    "en": "Back at work",
+    "fr": "Retour au travail"
+  },
+  "Hockey": {
+    "en": "Hockey",
+    "fr": "Hockey"
+  },
+  "2× per week": {
+    "en": "2× a week",
+    "fr": "2× par semaine"
+  },
+  "Gestopt": {
+    "en": "Stopped",
+    "fr": "Arrêté"
+  },
+  "Vanaf week 2": {
+    "en": "From week 2",
+    "fr": "À partir de la semaine 2"
+  },
+  "Extractie verstandskiezen (Lotte)": {
+    "en": "Wisdom tooth extraction (Lotte)",
+    "fr": "Extraction des dents de sagesse (Lotte)"
+  },
+  "Dag 1": {
+    "en": "Day 1",
+    "fr": "Jour 1"
+  },
+  "Avond na de ingreep": {
+    "en": "Evening after the procedure",
+    "fr": "Soir de l’intervention"
+  },
+  "Nabloeding, pijn, misselijkheid na narcose, pijnstilling genomen": {
+    "en": "Postoperative bleeding, pain, nausea after general anaesthesia, pain relief taken",
+    "fr": "Saignement postopératoire, douleur, nausées après anesthésie générale, antalgiques pris"
+  },
+  "Dag 3": {
+    "en": "Day 3",
+    "fr": "Jour 3"
+  },
+  "Herstel na extractie": {
+    "en": "Recovery after extraction",
+    "fr": "Récupération après extraction"
+  },
+  "NRS pijn, zwelling, mondopening, koorts, gevoel lip, kin en tong, eten": {
+    "en": "Pain NRS, swelling, mouth opening, fever, sensation in lip, chin and tongue, eating",
+    "fr": "Douleur NRS, gonflement, ouverture buccale, fièvre, sensibilité de la lèvre, du menton et de la langue, alimentation"
+  },
+  "Dag 7": {
+    "en": "Day 7",
+    "fr": "Jour 7"
+  },
+  "Herstel + PoSSe": {
+    "en": "Recovery + PoSSe",
+    "fr": "Récupération + PoSSe"
+  },
+  "PoSSe, pijn die toeneemt naar het oor, werk, sport, open vragen": {
+    "en": "PoSSe, worsening pain towards the ear, work, sport, open questions",
+    "fr": "PoSSe, douleur croissante vers l’oreille, travail, sport, questions ouvertes"
+  },
+  "Maand 3": {
+    "en": "Month 3",
+    "fr": "Mois 3"
+  },
+  "Uitkomst": {
+    "en": "Outcome",
+    "fr": "Résultat"
+  },
+  "OHIP-14, gevoel lip en tong, tevredenheid, PREM": {
+    "en": "OHIP-14, sensation in lip and tongue, satisfaction, PREM",
+    "fr": "OHIP-14, sensibilité de la lèvre et de la langue, satisfaction, PREM"
+  },
+  "Kaakgewricht conservatief": {
+    "en": "Conservative temporomandibular joint treatment",
+    "fr": "Traitement conservateur de l’articulation temporo-mandibulaire"
+  },
+  "Week 6": {
+    "en": "Week 6",
+    "fr": "Semaine 6"
+  },
+  "Opvolging kaakgewricht": {
+    "en": "Temporomandibular joint follow-up",
+    "fr": "Suivi de l’articulation temporo-mandibulaire"
+  },
+  "JFLS-8, NRS pijn, mondopening, klikken, opbeetplaat gedragen, stress, slaap": {
+    "en": "JFLS-8, pain NRS, mouth opening, clicking, splint use, stress, sleep",
+    "fr": "JFLS-8, douleur NRS, ouverture buccale, claquements, port de la gouttière, stress, sommeil"
+  },
+  "Opvolging kaakgewricht + welzijn": {
+    "en": "Temporomandibular joint follow-up + wellbeing",
+    "fr": "Suivi de l’articulation temporo-mandibulaire + bien-être"
+  },
+  "Idem, aangevuld met OHIP-14": {
+    "en": "As above, with OHIP-14 added",
+    "fr": "Idem, avec OHIP-14"
+  },
+  "Implantaat": {
+    "en": "Implant",
+    "fr": "Implant"
+  },
+  "Week 1": {
+    "en": "Week 1",
+    "fr": "Semaine 1"
+  },
+  "Na plaatsing": {
+    "en": "After placement",
+    "fr": "Après la pose"
+  },
+  "Pijn, zwelling, bloeding, wonde, roken": {
+    "en": "Pain, swelling, bleeding, wound, smoking",
+    "fr": "Douleur, gonflement, saignement, plaie, tabac"
+  },
+  "Vóór de kroon": {
+    "en": "Before the crown",
+    "fr": "Avant la couronne"
+  },
+  "Comfort, ontsteking rond het implantaat, OHIP-14": {
+    "en": "Comfort, inflammation around the implant, OHIP-14",
+    "fr": "Confort, inflammation autour de l’implant, OHIP-14"
+  },
+  "Jaar 1": {
+    "en": "Year 1",
+    "fr": "Année 1"
+  },
+  "OHIP-14, kauwen, tevredenheid, PREM": {
+    "en": "OHIP-14, chewing, satisfaction, PREM",
+    "fr": "OHIP-14, mastication, satisfaction, PREM"
+  },
+  "use client": {
+    "en": "use client",
+    "fr": "use client"
+  },
+  "Lotte Mandibula": {
+    "en": "Lotte Mandibula",
+    "fr": "Lotte Mandibula"
+  },
+  "3 patiënten doorgestuurd naar een collega of andere dienst": {
+    "en": "3 patients referred to a colleague or another service",
+    "fr": "3 patients orientés vers un collègue ou un autre service"
+  },
+  "MKA-chirurgie": {
+    "en": "Oral and maxillofacial surgery",
+    "fr": "Chirurgie maxillo-faciale"
+  },
+  "Traumatologie": {
+    "en": "Trauma surgery",
+    "fr": "Traumatologie"
+  },
+  "Neemt u geneesmiddelen? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Do you take any medicines? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ? Vous pouvez simplement envoyer une photo de votre schéma de médication, d’une ordonnance ou des boîtes."
+  },
+  "Dank u, ik heb 4 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 4 medicines:",
+    "fr": "Merci, j’ai trouvé 4 médicaments :"
+  },
+  "Ja. De pil was ik vergeten, en de antibiotica zijn op. Als het pijn doet neem ik ook Nurofen.": {
+    "en": "Yes. I forgot about the pill, and I’ve finished the antibiotics. When it hurts I also take Nurofen.",
+    "fr": "Oui. J’avais oublié la pilule, et les antibiotiques sont terminés. Quand j’ai mal, je prends aussi du Nurofen."
+  },
+  "Genoteerd. Neemt u bloedverdunners, zoals Asaflow, Marevan, Xarelto of Eliquis?": {
+    "en": "Noted. Do you take blood thinners, such as Asaflow, Marevan, Xarelto or Eliquis?",
+    "fr": "C’est noté. Prenez-vous des antithrombotiques, comme Asaflow, Marevan, Xarelto ou Eliquis ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Nee.": {
+    "en": "No.",
+    "fr": "Non."
+  },
+  "Apotheek De Meersen · Medicatieschema · L. Mandibula, ° 08-05-2002": {
+    "en": "Apotheek De Meersen · Medication schedule · L. Mandibula, ° 08-05-2002",
+    "fr": "Apotheek De Meersen · Schéma de médication · L. Mandibula, ° 08-05-2002"
+  },
+  "Microgynon 30 omhulde tabletten": {
+    "en": "Microgynon 30 coated tablets",
+    "fr": "Microgynon 30 comprimés enrobés"
+  },
+  "1 tablet per dag, 21 dagen, dan 7 dagen stop": {
+    "en": "1 tablet a day for 21 days, then a 7-day break",
+    "fr": "1 comprimé par jour pendant 21 jours, puis arrêt de 7 jours"
+  },
+  "Ventolin 100 µg/dosis aërosol": {
+    "en": "Ventolin 100 µg/dose inhaler",
+    "fr": "Ventolin 100 µg/dose aérosol"
+  },
+  "1 à 2 pufjes bij benauwdheid, vóór het sporten": {
+    "en": "1 to 2 puffs for breathlessness, before sport",
+    "fr": "1 à 2 bouffées en cas de gêne respiratoire, avant le sport"
+  },
+  "Cetirizine EG 10 mg filmomhulde tabletten": {
+    "en": "Cetirizine EG 10 mg film-coated tablets",
+    "fr": "Cetirizine EG 10 mg comprimés pelliculés"
+  },
+  "1 tablet per dag in het pollenseizoen": {
+    "en": "1 tablet a day during the pollen season",
+    "fr": "1 comprimé par jour pendant la saison pollinique"
+  },
+  "Amoxicilline Sandoz 500 mg capsules": {
+    "en": "Amoxicilline Sandoz 500 mg capsules",
+    "fr": "Amoxicilline Sandoz 500 mg gélules"
+  },
+  "1 capsule 3× per dag gedurende 7 dagen (afgeleverd 14-10-2026)": {
+    "en": "1 capsule 3× a day for 7 days (dispensed 14-10-2026)",
+    "fr": "1 gélule 3× par jour pendant 7 jours (délivrée le 14-10-2026)"
+  },
+  "Microgynon 30": {
+    "en": "Microgynon 30",
+    "fr": "Microgynon 30"
+  },
+  "0,15 mg / 0,03 mg": {
+    "en": "0,15 mg / 0,03 mg",
+    "fr": "0,15 mg / 0,03 mg"
+  },
+  "Levonorgestrel + ethinylestradiol": {
+    "en": "Levonorgestrel + ethinylestradiol",
+    "fr": "Lévonorgestrel + éthinylestradiol"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "1× per dag, 21 dagen, 7 dagen stop": {
+    "en": "1× a day for 21 days, then a 7-day break",
+    "fr": "1× par jour pendant 21 jours, arrêt de 7 jours"
+  },
+  "Anticonceptie": {
+    "en": "Contraception",
+    "fr": "Contraception"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Microgynon 30 · 1× per dag": {
+    "en": "Microgynon 30 · 1× a day",
+    "fr": "Microgynon 30 · 1× par jour"
+  },
+  "Ventolin": {
+    "en": "Ventolin",
+    "fr": "Ventolin"
+  },
+  "100 µg per dosis": {
+    "en": "100 µg per dose",
+    "fr": "100 µg par dose"
+  },
+  "Salbutamol": {
+    "en": "Salbutamol",
+    "fr": "Salbutamol"
+  },
+  "Aërosol": {
+    "en": "Inhaler",
+    "fr": "Aérosol"
+  },
+  "Bij benauwdheid, vóór het sporten": {
+    "en": "For breathlessness, before sport",
+    "fr": "En cas de gêne respiratoire, avant le sport"
+  },
+  "Inspanningsastma": {
+    "en": "Exercise-induced asthma",
+    "fr": "Asthme à l’effort"
+  },
+  "Ventolin · pufjes bij benauwdheid": {
+    "en": "Ventolin · puffs for breathlessness",
+    "fr": "Ventolin · bouffées en cas de gêne respiratoire"
+  },
+  "Cetirizine EG": {
+    "en": "Cetirizine EG",
+    "fr": "Cetirizine EG"
+  },
+  "10 mg": {
+    "en": "10 mg",
+    "fr": "10 mg"
+  },
+  "Cetirizine": {
+    "en": "Cetirizine",
+    "fr": "Cétirizine"
+  },
+  "1× per dag in het pollenseizoen": {
+    "en": "1× a day during the pollen season",
+    "fr": "1× par jour pendant la saison pollinique"
+  },
+  "Hooikoorts": {
+    "en": "Hay fever",
+    "fr": "Rhume des foins"
+  },
+  "Cetirizine 10 mg · 1× per dag in het pollenseizoen": {
+    "en": "Cetirizine 10 mg · 1× a day during the pollen season",
+    "fr": "Cétirizine 10 mg · 1× par jour pendant la saison pollinique"
+  },
+  "Amoxicilline Sandoz": {
+    "en": "Amoxicilline Sandoz",
+    "fr": "Amoxicilline Sandoz"
+  },
+  "500 mg": {
+    "en": "500 mg",
+    "fr": "500 mg"
+  },
+  "Amoxicilline": {
+    "en": "Amoxicillin",
+    "fr": "Amoxicilline"
+  },
+  "Capsule": {
+    "en": "Capsule",
+    "fr": "Gélule"
+  },
+  "3× per dag, 7 dagen (afgerond oktober)": {
+    "en": "3× a day for 7 days (completed in October)",
+    "fr": "3× par jour pendant 7 jours (cure terminée en octobre)"
+  },
+  "Ontsteking verstandskies": {
+    "en": "Wisdom tooth inflammation",
+    "fr": "Inflammation de la dent de sagesse"
+  },
+  "Amoxicilline 500 mg · 3× per dag gedurende 7 dagen (oktober)": {
+    "en": "Amoxicillin 500 mg · 3× a day for 7 days (October)",
+    "fr": "Amoxicilline 500 mg · 3× par jour pendant 7 jours (octobre)"
+  },
+  "Nurofen": {
+    "en": "Nurofen",
+    "fr": "Nurofen"
+  },
+  "400 mg": {
+    "en": "400 mg",
+    "fr": "400 mg"
+  },
+  "Ibuprofen": {
+    "en": "Ibuprofen",
+    "fr": "Ibuprofène"
+  },
+  "Bij pijn, max. 3× per dag": {
+    "en": "For pain, maximum 3× a day",
+    "fr": "En cas de douleur, maximum 3× par jour"
+  },
+  "Bron: chat": {
+    "en": "Source: chat",
+    "fr": "Source : chat"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Geen geneesmiddelallergie": {
+    "en": "No drug allergy",
+    "fr": "Aucune allergie médicamenteuse"
+  },
+  "Aandacht bij narcose": {
+    "en": "General anaesthesia considerations",
+    "fr": "Points d’attention pour l’anesthésie générale"
+  },
+  "Inspanningsastma, Ventolin meebrengen": {
+    "en": "Exercise-induced asthma, bring Ventolin",
+    "fr": "Asthme à l’effort, apporter le Ventolin"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par la patiente"
+  },
+  "Gevoelsstoornis van onderlip, kin of tong": {
+    "en": "Altered sensation in the lower lip, chin or tongue",
+    "fr": "Trouble sensitif de la lèvre inférieure, du menton ou de la langue"
+  },
+  "Nabloeding": {
+    "en": "Postoperative bleeding",
+    "fr": "Saignement postopératoire"
+  },
+  "Zwelling en infectie": {
+    "en": "Swelling and infection",
+    "fr": "Gonflement et infection"
+  },
+  "true": {
+    "en": "true",
+    "fr": "true"
+  },
+  "Vooraf": {
+    "en": "Beforehand",
+    "fr": "Avant"
+  },
+  "Check-in dag 7": {
+    "en": "Day 7 check-in",
+    "fr": "Point de suivi au jour 7"
+  },
+  "Pijn (NRS)": {
+    "en": "Pain (NRS)",
+    "fr": "Douleur (EN)"
+  },
+  "Mondopening (vingers)": {
+    "en": "Mouth opening (finger-widths)",
+    "fr": "Ouverture buccale (travers de doigt)"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  },
+  "Vóór de ingreep": {
+    "en": "Before the procedure",
+    "fr": "Avant l’intervention"
+  },
+  "De opvolging volgt de behandeling die de arts kiest. Kiest de arts voor een andere aanpak, dan schakelt de opvolging mee.": {
+    "en": "Follow-up follows the treatment the doctor chooses. If the doctor chooses a different approach, follow-up adapts accordingly.",
+    "fr": "Le suivi s’adapte au traitement choisi par le médecin. Si le médecin choisit une autre approche, le suivi s’adapte également."
+  }
+}

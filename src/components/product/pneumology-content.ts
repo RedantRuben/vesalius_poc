@@ -132,6 +132,6 @@ export const PNEUMOLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, str
 
 export const PNEUMOLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Paul Bronchus, 64, COPD · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Paul Bronchus, 64, COPD · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Paul Bronchus, 64 ans, BPCO · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Paul Bronchus, 64, COPD · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Paul Bronchus, 64 ans, BPCO · étape ${step} sur ${total}`,
 };

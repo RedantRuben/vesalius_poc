@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import Image from 'next/image';
 import {
   AgendaCaseDemo,
@@ -59,13 +61,14 @@ export function DieteticsTriageDemo() {
 }
 
 export function DieteticsAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={LUC}
       visits={VISITS}
       urgentInitials="IL"
-      referrals="2 patiënten eerst doorgestuurd naar de huisarts"
-      readyLabel="Vragenlijst en maaltijdfoto's ontvangen"
+      referrals={t("2 patiënten eerst doorgestuurd naar de huisarts")}
+      readyLabel={t("Vragenlijst en maaltijdfoto's ontvangen")}
       hours={['08:30', '09:00', '09:30', '10:00', '10:30']}
     />
   );
@@ -78,13 +81,14 @@ const MEALS = [
 ];
 
 export function DieteticsPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={LUC}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Eetpatroon', 'Baseline']}
-      highlightField="Dranken"
+      highlightField={t("Dranken")}
       revealAt={{ 'Reden van consultatie': 2, Eetpatroon: 4 }}
       finalOptions={['Ja', 'Liever niet']}
       summaryAttachment={{
@@ -93,10 +97,10 @@ export function DieteticsPreConsultationDemo() {
           <div className="mt-2 pl-4">
             <div className="flex flex-wrap gap-2">
               {MEALS.map(({ src, label }) => (
-                <Image key={src} src={src} alt={label} width={56} height={56} className="rounded-lg object-cover ring-1 ring-[#E8EAEC]" />
+                <Image key={src} src={src} alt={t(label)} width={56} height={56} className="rounded-lg object-cover ring-1 ring-[#E8EAEC]" />
               ))}
             </div>
-            <p className="mt-1 text-[10px] text-[#949CB1]">Voorbeeldfoto’s · selectie uit het maaltijddagboek</p>
+            <p className="mt-1 text-[10px] text-[#949CB1]">{t("Voorbeeldfoto’s · selectie uit het maaltijddagboek")}</p>
           </div>
         ),
       }}
@@ -109,15 +113,16 @@ export function DieteticsVoiceDemo() {
 }
 
 export function DieteticsScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={LUC}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Diëtiek"
+      template={t("Diëtiek")}
       options={['Diabetes en gewicht', 'Maag-darm', 'Ondervoeding', 'Pediatrie']}
-      questionnaire="Diabetes type 2 en gewicht"
-      clinicianRole="Diëtist"
+      questionnaire={t("Diabetes type 2 en gewicht")}
+      clinicianRole={t("Diëtist")}
       speakers={['Diëtist', 'Patiënt', 'Diëtist', 'Partner', 'Patiënt']}
       featuredSections={['Diëtistische diagnose (PES)', 'Interventie']}
     />
@@ -150,18 +155,19 @@ const MEASURES = [
 ];
 
 export function DieteticsFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={LUC}
       rows={FOLLOW_ROWS}
       initials={['IL', 'LP', 'CC', 'PP']}
       alert={{ name: 'I. Langerhans', detail: FOLLOW_ALERT }}
-      greeting="Hallo Andreas!"
+      greeting={t("Hallo Andreas!")}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 6"
+      checkInTitle={t("Check-in week 6")}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Intake → week 6" color={LUC.color} />
+          <RecoveryScoreBars measures={MEASURES} period={t("Intake → week 6")} color={LUC.color} />
         </div>
       }
       scores={FOLLOW_SCORES}
@@ -169,9 +175,9 @@ export function DieteticsFollowUpDemo() {
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      plansTitle="Vragenlijsten per begeleiding"
-      treatment="Diabetes en gewicht (Luc)"
-      completedMoment="Week 6"
+      plansTitle={t("Vragenlijsten per begeleiding")}
+      treatment={t("Diabetes en gewicht (Luc)")}
+      completedMoment={t("Week 6")}
     />
   );
 }

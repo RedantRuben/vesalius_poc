@@ -1,0 +1,1150 @@
+{
+  "R. Etentio": {
+    "en": "R. Etentio",
+    "fr": "R. Etentio"
+  },
+  "RE": {
+    "en": "RE",
+    "fr": "RE"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Sinds vanochtend niet meer kunnen plassen, pijnlijke onderbuik": {
+    "en": "Unable to pass urine since this morning, painful lower abdomen",
+    "fr": "Impossible d’uriner depuis ce matin, douleur du bas-ventre"
+  },
+  "Spoed": {
+    "en": "Emergency care",
+    "fr": "Urgences"
+  },
+  "P. Prostata": {
+    "en": "P. Prostata",
+    "fr": "P. Prostata"
+  },
+  "PP": {
+    "en": "PP",
+    "fr": "PP"
+  },
+  "Zwakke straal, 's nachts 3× op, plassen lukt, geen koorts, PSA normaal": {
+    "en": "Weak stream, up 3× at night, able to urinate, no fever, normal PSA",
+    "fr": "Jet faible, 3 levers nocturnes, peut uriner, pas de fièvre, PSA normal"
+  },
+  "Plasklachten": {
+    "en": "Urinary symptoms",
+    "fr": "Troubles urinaires"
+  },
+  "V. Esicula": {
+    "en": "V. Esicula",
+    "fr": "V. Esicula"
+  },
+  "VE": {
+    "en": "VE",
+    "fr": "VE"
+  },
+  "PSA 7,8 ng/ml bij de huisarts, geen klachten · voorrang": {
+    "en": "PSA 7.8 ng/ml at the GP, no symptoms · priority",
+    "fr": "PSA 7,8 ng/ml chez le médecin traitant, aucun symptôme · prioritaire"
+  },
+  "Uro-oncologie": {
+    "en": "Uro-oncology",
+    "fr": "Uro-oncologie"
+  },
+  "U. Reter": {
+    "en": "U. Reter",
+    "fr": "U. Reter"
+  },
+  "UR": {
+    "en": "UR",
+    "fr": "UR"
+  },
+  "Koliekpijn in de linkerflank, gekende nierstenen, geen koorts": {
+    "en": "Colicky pain in the left flank, known kidney stones, no fever",
+    "fr": "Douleur colique du flanc gauche, calculs rénaux connus, pas de fièvre"
+  },
+  "Endo-urologie": {
+    "en": "Endourology",
+    "fr": "Endo-urologie"
+  },
+  "L. Evator": {
+    "en": "L. Evator",
+    "fr": "L. Evator"
+  },
+  "LE": {
+    "en": "LE",
+    "fr": "LE"
+  },
+  "Urineverlies bij hoesten, verzakkingsgevoel": {
+    "en": "Urinary leakage on coughing, feeling of prolapse",
+    "fr": "Fuites urinaires à la toux, sensation de prolapsus"
+  },
+  "Bekkenbodem": {
+    "en": "Pelvic floor",
+    "fr": "Plancher pelvien"
+  },
+  "S. Eminalis": {
+    "en": "S. Eminalis",
+    "fr": "S. Eminalis"
+  },
+  "SE": {
+    "en": "SE",
+    "fr": "SE"
+  },
+  "Eenmalig bloed in het sperma, 36 jaar, verder geen klachten → gewone plaats": {
+    "en": "Single episode of blood in semen, 36 years old, no other symptoms → routine appointment",
+    "fr": "Épisode unique de sang dans le sperme, 36 ans, aucune autre plainte → rendez-vous habituel"
+  },
+  "Geen rode vlag": {
+    "en": "No red flag",
+    "fr": "Aucun signe d’alerte"
+  },
+  "Kan sinds vanochtend niet meer plassen, pijnlijke onderbuik. Gevraagd meteen naar spoedgevallen te gaan. Secretariaat is verwittigd.": {
+    "en": "Unable to pass urine since this morning, painful lower abdomen. Advised to attend emergency care immediately. Reception has been notified.",
+    "fr": "Impossible d’uriner depuis ce matin, douleur du bas-ventre. Consigne de se rendre immédiatement aux urgences. Le secrétariat est prévenu."
+  },
+  "D. Etrusor": {
+    "en": "D. Etrusor",
+    "fr": "D. Etrusor"
+  },
+  "DE": {
+    "en": "DE",
+    "fr": "DE"
+  },
+  "Wissel verblijfssonde": {
+    "en": "Indwelling catheter change",
+    "fr": "Changement de sonde à demeure"
+  },
+  "Dringend · na retentie op spoed, sonde geplaatst": {
+    "en": "Urgent · after retention treated in emergency care, catheter inserted",
+    "fr": "Urgent · après rétention prise en charge aux urgences, sonde posée"
+  },
+  "Nieuwe patiënt · bloed in het sperma": {
+    "en": "New patient · blood in semen",
+    "fr": "Nouveau patient · sang dans le sperme"
+  },
+  "Nieuwe patiënt · plasklachten, flow en residu": {
+    "en": "New patient · urinary symptoms, flow and residual volume",
+    "fr": "Nouveau patient · troubles urinaires, débit et résidu"
+  },
+  "M. Eatus": {
+    "en": "M. Eatus",
+    "fr": "M. Eatus"
+  },
+  "ME": {
+    "en": "ME",
+    "fr": "ME"
+  },
+  "Controle na HoLEP, maand 3": {
+    "en": "Review after HoLEP, month 3",
+    "fr": "Contrôle après HoLEP, mois 3"
+  },
+  "N. Ephros": {
+    "en": "N. Ephros",
+    "fr": "N. Ephros"
+  },
+  "NE": {
+    "en": "NE",
+    "fr": "NE"
+  },
+  "Echo-controle nier": {
+    "en": "Kidney ultrasound review",
+    "fr": "Contrôle échographique du rein"
+  },
+  "Kunt u mij vertellen wat de aanleiding is van uw klachten en sinds wanneer u daar last van heeft?": {
+    "en": "Could you tell me what brought on your symptoms and how long you have had them?",
+    "fr": "Pouvez-vous me dire ce qui a motivé vos plaintes et depuis quand vous en souffrez ?"
+  },
+  "Al meer dan een jaar een zwakke straal. Het komt moeilijk op gang en het druppelt na. 's Nachts moet ik drie keer op.": {
+    "en": "A weak stream for over a year. It is difficult to get started and it dribbles afterwards. I have to get up three times at night.",
+    "fr": "Un jet faible depuis plus d’un an. Cela démarre difficilement et il y a des gouttes après. Je dois me lever trois fois la nuit."
+  },
+  "Heeft u soms zo'n dringende aandrang dat u het niet kunt ophouden? En verliest u weleens urine?": {
+    "en": "Do you sometimes feel such an urgent need to urinate that you cannot hold on? And do you ever leak urine?",
+    "fr": "Avez-vous parfois une envie tellement urgente d’uriner que vous ne pouvez pas vous retenir ? Et avez-vous parfois des fuites ?"
+  },
+  "Aandrang soms, maar ik verlies nooit urine.": {
+    "en": "Urgency sometimes, but I never leak urine.",
+    "fr": "Parfois des envies urgentes, mais jamais de fuites."
+  },
+  "Dank u. Wilt u de komende drie dagen een plasdagboek bijhouden? Ik stuur u telkens een berichtje: hoe laat, hoeveel u plast en wat u drinkt.": {
+    "en": "Thank you. Would you keep a bladder diary for the next three days? I will send you a message each time: what time, how much urine you pass and what you drink.",
+    "fr": "Merci. Pourriez-vous tenir un calendrier mictionnel pendant les trois prochains jours ? Je vous enverrai à chaque fois un message : l’heure, la quantité d’urine et ce que vous buvez."
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting concern",
+    "fr": "Motif"
+  },
+  "Zwakke straal, moeilijk op gang komen, nadruppelen, gevoel van onvolledige lediging. Onvoldoende effect van tamsulosine volgens de huisarts.": {
+    "en": "Weak stream, hesitancy, post-micturition dribbling, feeling of incomplete emptying. Insufficient response to tamsulosin according to the GP.",
+    "fr": "Jet faible, difficulté à démarrer, gouttes retardataires, sensation de vidange incomplète. Effet insuffisant de la tamsulosine selon le médecin traitant."
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Ruim een jaar, geleidelijk erger": {
+    "en": "Over a year, gradually worsening",
+    "fr": "Depuis plus d’un an, aggravation progressive"
+  },
+  "Overdag": {
+    "en": "Daytime",
+    "fr": "En journée"
+  },
+  "Om de 1,5 à 2 uur, soms dringend": {
+    "en": "Every 1.5 to 2 hours, sometimes urgent",
+    "fr": "Toutes les 1,5 à 2 heures, parfois urgent"
+  },
+  "'s Nachts": {
+    "en": "At night",
+    "fr": "La nuit"
+  },
+  "3 keer, soms 4": {
+    "en": "3 times, sometimes 4",
+    "fr": "3 fois, parfois 4"
+  },
+  "Urineverlies": {
+    "en": "Urinary leakage",
+    "fr": "Fuites urinaires"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Ooit niet kunnen plassen of een sonde": {
+    "en": "Ever unable to urinate or needed a catheter",
+    "fr": "Déjà une impossibilité d’uriner ou une sonde"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Koorts, bloed in de urine": {
+    "en": "Fever, blood in the urine",
+    "fr": "Fièvre, sang dans les urines"
+  },
+  "Nee / nooit gezien": {
+    "en": "No / never noticed",
+    "fr": "Non / jamais observé"
+  },
+  "Urineweginfecties, nierstenen": {
+    "en": "Urinary tract infections, kidney stones",
+    "fr": "Infections urinaires, calculs rénaux"
+  },
+  "PSA": {
+    "en": "PSA",
+    "fr": "PSA"
+  },
+  "Laatste waarde": {
+    "en": "Latest result",
+    "fr": "Dernière valeur"
+  },
+  "2,1 ng/ml, 6 weken geleden (huisarts). Twee jaar geleden 1,8 ng/ml": {
+    "en": "2.1 ng/ml, 6 weeks ago (GP). Two years ago 1.8 ng/ml",
+    "fr": "2,1 ng/ml, il y a 6 semaines (médecin traitant). Il y a deux ans 1,8 ng/ml"
+  },
+  "Impact": {
+    "en": "Impact",
+    "fr": "Impact"
+  },
+  "Dagelijks leven": {
+    "en": "Daily life",
+    "fr": "Vie quotidienne"
+  },
+  "Moet tijdens het fietsen om de 15 km stoppen. Moe op het werk door onderbroken slaap": {
+    "en": "Has to stop every 15 km when cycling. Tired at work because of interrupted sleep",
+    "fr": "Doit s’arrêter tous les 15 km à vélo. Fatigué au travail à cause du sommeil interrompu"
+  },
+  "Medische achtergrond": {
+    "en": "Medical background",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Tamsulosine 0,4 mg sinds 2 maanden: straal iets beter, nachtelijk plassen onveranderd. Prostaserene van de drogist, geen effect": {
+    "en": "Tamsulosin 0.4 mg for 2 months: stream slightly better, nocturia unchanged. Prostaserene from the chemist, no effect",
+    "fr": "Tamsulosine 0,4 mg depuis 2 mois : jet un peu meilleur, mictions nocturnes inchangées. Prostaserene acheté en droguerie, aucun effet"
+  },
+  "Voorgeschiedenis": {
+    "en": "Past medical history",
+    "fr": "Antécédents"
+  },
+  "Hoge bloeddruk, cholesterol. Geen diabetes, geen neurologische aandoening": {
+    "en": "High blood pressure, high cholesterol. No diabetes, no neurological condition",
+    "fr": "Hypertension, cholestérol élevé. Pas de diabète ni d’affection neurologique"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Antithrombotiques"
+  },
+  "Familie": {
+    "en": "Family history",
+    "fr": "Antécédents familiaux"
+  },
+  "Vader prostaatoperatie op 72, geen prostaatkanker gekend": {
+    "en": "Father had prostate surgery at 72, no known prostate cancer",
+    "fr": "Père opéré de la prostate à 72 ans, pas de cancer de la prostate connu"
+  },
+  "Seksuele functie": {
+    "en": "Sexual function",
+    "fr": "Fonction sexuelle"
+  },
+  "Erectie en zaadlozing": {
+    "en": "Erection and ejaculation",
+    "fr": "Érection et éjaculation"
+  },
+  "Normaal. Vindt het belangrijk dat dit zo blijft": {
+    "en": "Normal. It is important to him that this stays the case",
+    "fr": "Normales. Il tient à ce que cela reste ainsi"
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Drinken": {
+    "en": "Fluid intake",
+    "fr": "Boissons"
+  },
+  "±2,4 liter per dag, 3 tassen thee na het avondeten, wijn in het weekend": {
+    "en": "Approximately 2.4 litres a day, 3 cups of tea after the evening meal, wine at weekends",
+    "fr": "Environ 2,4 litres par jour, 3 tasses de thé après le repas du soir, vin le week-end"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Technisch tekenaar bij een studiebureau": {
+    "en": "Technical draughtsman at an engineering consultancy",
+    "fr": "Dessinateur technique dans un bureau d’études"
+  },
+  "Sport en hobby": {
+    "en": "Sport and hobbies",
+    "fr": "Sport et loisirs"
+  },
+  "Recreatief fietser, zondag 50 tot 70 km. Moestuin": {
+    "en": "Recreational cyclist, 50 to 70 km on Sundays. Vegetable garden",
+    "fr": "Cycliste amateur, 50 à 70 km le dimanche. Potager"
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,78 m / 84 kg": {
+    "en": "1.78 m / 84 kg",
+    "fr": "1,78 m / 84 kg"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "64 jaar": {
+    "en": "64 years",
+    "fr": "64 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. Claes, huisarts": {
+    "en": "Referred by Dr Claes, GP",
+    "fr": "Adressé par le Dr Claes, médecin traitant"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "IPSS": {
+    "en": "IPSS",
+    "fr": "IPSS"
+  },
+  "19 (0 tot 35, lager = beter) · levenskwaliteit 4 (0 tot 6, lager = beter)": {
+    "en": "19 (0 to 35, lower = better) · quality of life 4 (0 to 6, lower = better)",
+    "fr": "19 (0 à 35, plus bas = mieux) · qualité de vie 4 (0 à 6, plus bas = mieux)"
+  },
+  "Stenen": {
+    "en": "Stones",
+    "fr": "Calculs"
+  },
+  "Koliekpijn in de linkerflank, uitstralend naar de lies, sinds 2 dagen": {
+    "en": "Colicky pain in the left flank radiating to the groin, for 2 days",
+    "fr": "Douleur colique du flanc gauche irradiant vers l’aine, depuis 2 jours"
+  },
+  "Aard van de pijn": {
+    "en": "Nature of the pain",
+    "fr": "Caractéristiques de la douleur"
+  },
+  "Pijnscore": {
+    "en": "Pain score",
+    "fr": "Score de douleur"
+  },
+  "7/10, golvend": {
+    "en": "7/10, in waves",
+    "fr": "7/10, par vagues"
+  },
+  "Koorts of rillingen": {
+    "en": "Fever or chills",
+    "fr": "Fièvre ou frissons"
+  },
+  "Eerdere stenen": {
+    "en": "Previous stones",
+    "fr": "Calculs antérieurs"
+  },
+  "Twee keer, laatste in 2023, spontaan uitgeplast": {
+    "en": "Twice, most recently in 2023, passed spontaneously",
+    "fr": "Deux fois, la dernière en 2023, évacués spontanément"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Vrachtwagenchauffeur / 44 jaar": {
+    "en": "Lorry driver / 44 years",
+    "fr": "Chauffeur routier / 44 ans"
+  },
+  "Urineverlies bij hoesten, niezen en springen, sinds 2 jaar": {
+    "en": "Urinary leakage when coughing, sneezing and jumping, for 2 years",
+    "fr": "Fuites urinaires à la toux, aux éternuements et aux sauts, depuis 2 ans"
+  },
+  "Aandrang": {
+    "en": "Urgency",
+    "fr": "Urgenturie"
+  },
+  "Zelden": {
+    "en": "Rarely",
+    "fr": "Rarement"
+  },
+  "Klachten": {
+    "en": "Symptoms",
+    "fr": "Symptômes"
+  },
+  "Verzakkingsgevoel": {
+    "en": "Feeling of prolapse",
+    "fr": "Sensation de prolapsus"
+  },
+  "Ja, 's avonds een zwaar gevoel": {
+    "en": "Yes, a heavy feeling in the evening",
+    "fr": "Oui, sensation de pesanteur le soir"
+  },
+  "Bevallingen": {
+    "en": "Childbirths",
+    "fr": "Accouchements"
+  },
+  "3 vaginale bevallingen": {
+    "en": "3 vaginal births",
+    "fr": "3 accouchements par voie vaginale"
+  },
+  "Kleuterjuf / 58 jaar": {
+    "en": "Nursery school teacher / 58 years",
+    "fr": "Institutrice maternelle / 58 ans"
+  },
+  "Plasbeurten overdag (7 tot 23 uur)": {
+    "en": "Daytime voids (7:00 to 23:00)",
+    "fr": "Mictions en journée (de 7 à 23 heures)"
+  },
+  "Plasbeurten 's nachts": {
+    "en": "Night-time voids",
+    "fr": "Mictions nocturnes"
+  },
+  "Volume per plasbeurt": {
+    "en": "Volume per void",
+    "fr": "Volume par miction"
+  },
+  "120 tot 260 ml": {
+    "en": "120 to 260 ml",
+    "fr": "120 à 260 ml"
+  },
+  "Totaal per 24 uur": {
+    "en": "Total per 24 hours",
+    "fr": "Total par 24 heures"
+  },
+  "2.650 ml": {
+    "en": "2,650 ml",
+    "fr": "2 650 ml"
+  },
+  "'s Nachts (incl. eerste ochtendplas)": {
+    "en": "At night (including the first morning void)",
+    "fr": "La nuit (première miction du matin comprise)"
+  },
+  "1.000 ml (38% van het totaal)": {
+    "en": "1,000 ml (38% of the total)",
+    "fr": "1 000 ml (38% du total)"
+  },
+  "Gedronken": {
+    "en": "Fluid consumed",
+    "fr": "Volume bu"
+  },
+  "2.400 ml, waarvan 750 ml na 19 uur": {
+    "en": "2,400 ml, of which 750 ml after 19:00",
+    "fr": "2 400 ml, dont 750 ml après 19 heures"
+  },
+  "Goeiedag, mijn huisarts stuurt me door voor mijn prostaat. Ik moet 's nachts zo vaak plassen. Kan ik een afspraak krijgen?": {
+    "en": "Hello, my GP is referring me about my prostate. I have to pass urine so often at night. Could I get an appointment?",
+    "fr": "Bonjour, mon médecin traitant m’envoie pour ma prostate. Je dois uriner très souvent la nuit. Puis-je avoir un rendez-vous ?"
+  },
+  "Vervelend om te horen. Lukt het plassen op dit moment nog, en heeft u koorts of pijn in uw rug of zij?": {
+    "en": "Sorry to hear that. Are you still able to pass urine at the moment, and do you have a fever or pain in your back or side?",
+    "fr": "Je suis désolé de l’apprendre. Pouvez-vous encore uriner actuellement, et avez-vous de la fièvre ou une douleur dans le dos ou sur le côté ?"
+  },
+  "Plassen lukt, maar traag. Koorts heb ik niet.": {
+    "en": "I can pass urine, but slowly. I don’t have a fever.",
+    "fr": "J’arrive à uriner, mais lentement. Je n’ai pas de fièvre."
+  },
+  "Heeft u ooit bloed in uw urine gezien? En weet u of er al een PSA-waarde bepaald is?": {
+    "en": "Have you ever seen blood in your urine? And do you know whether a PSA level has already been checked?",
+    "fr": "Avez-vous déjà vu du sang dans vos urines ? Et savez-vous si un dosage du PSA a déjà été fait ?"
+  },
+  "Nooit bloed. De PSA was 2,1, zei de dokter.": {
+    "en": "Never any blood. The PSA was 2.1, the doctor said.",
+    "fr": "Jamais de sang. Le PSA était à 2,1, m’a dit le médecin."
+  },
+  "Dank u. Ik plan u in op de raadpleging plasklachten en stuur u een korte vragenlijst en een plasdagboek om uw bezoek voor te bereiden.": {
+    "en": "Thank you. I’ll book you into the urinary symptoms clinic and send you a short questionnaire and a bladder diary to prepare for your visit.",
+    "fr": "Merci. Je vous inscris à la consultation des troubles urinaires et vous envoie un court questionnaire et un calendrier mictionnel pour préparer votre visite."
+  },
+  "Afspraak ingepland op de raadpleging plasklachten: zwakke straal en nachtelijk plassen, PSA 2,1 ng/ml, geen rode vlaggen": {
+    "en": "Appointment booked at the urinary symptoms clinic: weak stream and nocturia, PSA 2.1 ng/ml, no red flags",
+    "fr": "Rendez-vous planifié à la consultation des troubles urinaires : jet faible et mictions nocturnes, PSA 2,1 ng/ml, aucun signe d’alerte"
+  },
+  "Uw flow haalt maximaal 9 milliliter per seconde, en er blijft 90 milliliter in de blaas na het plassen.": {
+    "en": "Your maximum flow is 9 millilitres per second, and 90 millilitres remain in the bladder after you pass urine.",
+    "fr": "Votre débit maximal est de 9 millilitres par seconde, et il reste 90 millilitres dans la vessie après la miction."
+  },
+  "Is dat veel?": {
+    "en": "Is that a lot?",
+    "fr": "Est-ce beaucoup ?"
+  },
+  "Het past bij een vergrote prostaat. Wat opvalt in uw dagboek: meer dan een derde van uw urine maakt u 's nachts. Die bloeddrukpil neemt u 's avonds, hé?": {
+    "en": "It fits with an enlarged prostate. What stands out in your diary is that you produce more than a third of your urine at night. You take that blood pressure tablet in the evening, don’t you?",
+    "fr": "Cela correspond à une prostate augmentée de volume. Ce qui ressort de votre calendrier, c’est que vous produisez plus d’un tiers de vos urines la nuit. Vous prenez ce comprimé pour la tension le soir, n’est-ce pas ?"
+  },
+  "Ja, bij het avondeten. Samen met mijn thee.": {
+    "en": "Yes, with my evening meal. Together with my tea.",
+    "fr": "Oui, au repas du soir. Avec mon thé."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Zwakke straal, moeilijk op gang komen, nadruppelen en onvolledige lediging sinds ruim een jaar. Overdag om de 1,5 à 2 uur, nocturie 3×. Soms aandrang, geen urineverlies. Verwezen door dr. Claes wegens onvoldoende effect van tamsulosine 0,4 mg (sinds 2 maanden). Geen urineweginfecties, nooit hematurie, geen retentie. PSA 2,1 ng/ml. IPSS 19, levenskwaliteit 4. Plasdagboek: nachtelijke polyurie-index 38%, 750 ml vocht na 19 uur. Loortan Plus 's avonds. Geen bloedverdunners. Erectie en ejaculatie normaal.": {
+    "en": "Weak stream, hesitancy, post-micturition dribbling and incomplete emptying for over a year. During the day every 1.5 to 2 hours, nocturia 3×. Occasional urgency, no urinary leakage. Referred by Dr Claes because of insufficient response to tamsulosin 0.4 mg (for 2 months). No urinary tract infections, never haematuria, no retention. PSA 2.1 ng/ml. IPSS 19, quality of life 4. Bladder diary: nocturnal polyuria index 38%, 750 ml fluid after 19:00. Loortan Plus in the evening. No blood thinners. Normal erection and ejaculation.",
+    "fr": "Jet faible, difficulté à démarrer, gouttes retardataires et vidange incomplète depuis plus d’un an. En journée toutes les 1,5 à 2 heures, nycturie 3×. Urgenturie occasionnelle, pas de fuite urinaire. Adressé par le Dr Claes pour effet insuffisant de la tamsulosine 0,4 mg (depuis 2 mois). Pas d’infections urinaires, jamais d’hématurie, pas de rétention. PSA 2,1 ng/ml. IPSS 19, qualité de vie 4. Calendrier mictionnel : index de polyurie nocturne 38%, 750 ml de liquide après 19 heures. Loortan Plus le soir. Aucun antithrombotique. Érection et éjaculation normales."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Abdomen soepel, blaas niet palpabel. Uitwendig genitaal normaal. Rectaal toucher: prostaat vergroot, geschat 50 ml, glad, elastisch, symmetrisch, geen noduli, niet pijnlijk. Urinestick negatief.": {
+    "en": "Abdomen soft, bladder not palpable. Normal external genitalia. Digital rectal examination: enlarged prostate, estimated 50 ml, smooth, elastic, symmetrical, no nodules, non-tender. Urine dipstick negative.",
+    "fr": "Abdomen souple, vessie non palpable. Organes génitaux externes normaux. Toucher rectal : prostate augmentée de volume, estimée à 50 ml, lisse, élastique, symétrique, sans nodule, indolore. Bandelette urinaire négative."
+  },
+  "Aanvullende onderzoeken": {
+    "en": "Further investigations",
+    "fr": "Examens complémentaires"
+  },
+  "Uroflowmetrie: Qmax 9 ml/s, uitgeplast volume 240 ml, afgeplatte curve. Residu 90 ml (bladderscan). Echografie: prostaatvolume 52 ml, blaaswand niet verdikt, geen hydronefrose. PSA-densiteit 0,04. Creatinine 0,94 mg/dl.": {
+    "en": "Uroflowmetry: Qmax 9 ml/s, voided volume 240 ml, flattened curve. Residual volume 90 ml (bladder scan). Ultrasound: prostate volume 52 ml, bladder wall not thickened, no hydronephrosis. PSA density 0.04. Creatinine 0.94 mg/dl.",
+    "fr": "Débitmétrie : Qmax 9 ml/s, volume uriné 240 ml, courbe aplatie. Résidu 90 ml (échographie vésicale). Échographie : volume prostatique 52 ml, paroi vésicale non épaissie, pas d’hydronéphrose. Densité du PSA 0,04. Créatinine 0,94 mg/dl."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "Mictie- en opslagklachten door benigne prostaathyperplasie (52 ml), IPSS 19. Nachtelijke polyurie, mee door avondinname van hydrochloorthiazide en vochtinname na 19 uur.": {
+    "en": "Voiding and storage symptoms due to benign prostatic hyperplasia (52 ml), IPSS 19. Nocturnal polyuria, partly due to evening hydrochlorothiazide and fluid intake after 19:00.",
+    "fr": "Symptômes mictionnels et de stockage liés à une hyperplasie bénigne de la prostate (52 ml), IPSS 19. Polyurie nocturne, favorisée par la prise vespérale d’hydrochlorothiazide et les boissons après 19 heures."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Tamsulosine vervangen door Combodart 0,5 mg/0,4 mg 1× per dag, effect na 3 tot 6 maanden, uitleg bijwerkingen. Loortan Plus voortaan 's ochtends (overleg huisarts). Minder drinken na 19 uur, totaal niet minderen. Prostaserene mag stoppen. PSA halveert onder dutasteride: bij controle verdubbelen. Oogarts verwittigen bij een geplande cataractoperatie. Herevaluatie na 6 maanden met IPSS, dagboek, flow en residu, bij onvoldoende effect TURP of HoLEP bespreken. Vangnet: spoed bij niet meer kunnen plassen, zelfde dag bij koorts met pijn bij plassen, contact bij zichtbaar bloed in de urine.": {
+    "en": "Replace tamsulosin with Combodart 0.5 mg/0.4 mg 1× a day, effect after 3 to 6 months, adverse effects explained. Loortan Plus to be taken in the morning from now on (liaise with GP). Drink less after 19:00, do not reduce total intake. Prostaserene may be stopped. Dutasteride halves PSA: double the result at follow-up. Inform the ophthalmologist of any planned cataract operation. Reassess after 6 months with IPSS, diary, flow and residual volume; if response is insufficient, discuss TURP or HoLEP. Safety-net advice: emergency care if unable to pass urine, same-day contact for fever with painful urination, contact for visible blood in the urine.",
+    "fr": "Remplacer la tamsulosine par Combodart 0,5 mg/0,4 mg 1× par jour, effet après 3 à 6 mois, effets indésirables expliqués. Prendre désormais Loortan Plus le matin (concertation avec le médecin traitant). Boire moins après 19 heures, sans réduire la quantité totale. Prostaserene peut être arrêté. Le dutastéride réduit le PSA de moitié : doubler la valeur au contrôle. Prévenir l’ophtalmologue en cas d’opération de la cataracte prévue. Réévaluation après 6 mois avec IPSS, calendrier, débit et résidu ; discuter une TURP ou HoLEP si l’effet est insuffisant. Consignes d’alerte : urgences en cas d’impossibilité d’uriner, contact le jour même en cas de fièvre avec miction douloureuse, contact en cas de sang visible dans les urines."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Urologie, voor het patiëntendossier": {
+    "en": "Urology template, for the patient record",
+    "fr": "Modèle d’urologie, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de huisarts": {
+    "en": "Letter to the GP",
+    "fr": "Lettre au médecin traitant"
+  },
+  "Bevindingen, diagnose en beleid voor de verwijzer": {
+    "en": "Findings, diagnosis and plan for the referrer",
+    "fr": "Constatations, diagnostic et conduite à tenir pour le correspondant"
+  },
+  "Voorschrift": {
+    "en": "Prescription",
+    "fr": "Ordonnance"
+  },
+  "Combodart 0,5 mg/0,4 mg": {
+    "en": "Combodart 0.5 mg/0.4 mg",
+    "fr": "Combodart 0,5 mg/0,4 mg"
+  },
+  "Uitleg voor de patiënt": {
+    "en": "Patient information",
+    "fr": "Informations au patient"
+  },
+  "Wat de medicatie doet, bijwerkingen, drinkadvies en wanneer dringend contact": {
+    "en": "How the medication works, adverse effects, fluid advice and when to seek urgent advice",
+    "fr": "Action des médicaments, effets indésirables, conseils sur les boissons et quand prendre contact en urgence"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Aanvraag controle": {
+    "en": "Follow-up request",
+    "fr": "Demande de contrôle"
+  },
+  "Uroflowmetrie en residu na 6 maanden": {
+    "en": "Uroflowmetry and residual volume after 6 months",
+    "fr": "Débitmétrie et résidu après 6 mois"
+  },
+  "Geachte collega, ik zag uw patiënt de heer Prostata voor plasklachten met onvoldoende effect van tamsulosine. Flow en echo passen bij een goedaardig vergrote prostaat van 52 ml. Het plasdagboek toont daarnaast een nachtelijke polyurie, mee door de avondinname van zijn plastablet.": {
+    "en": "Dear colleague, I saw your patient Mr Prostata for urinary symptoms with insufficient response to tamsulosin. Flow and ultrasound are consistent with benign prostate enlargement of 52 ml. The bladder diary also shows nocturnal polyuria, partly due to taking his diuretic in the evening.",
+    "fr": "Cher confrère, chère consœur, j’ai reçu votre patient M. Prostata pour des troubles urinaires avec effet insuffisant de la tamsulosine. Le débit et l’échographie sont compatibles avec une hypertrophie bénigne de la prostate à 52 ml. Le calendrier mictionnel montre également une polyurie nocturne, favorisée par la prise vespérale de son diurétique."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënt Paul Prostata, geboren op 22 juni 1962, die ik recent op de raadpleging plasklachten zag.": {
+    "en": "I am writing about your patient Paul Prostata, born on 22 June 1962, whom I recently saw in the urinary symptoms clinic.",
+    "fr": "Je vous écris au sujet de votre patient Paul Prostata, né le 22 juin 1962, que j’ai récemment reçu à la consultation des troubles urinaires."
+  },
+  "REDEN VOOR CONTACT Verwezen wegens plasklachten met onvoldoende effect van tamsulosine.": {
+    "en": "REASON FOR CONTACT Referred for urinary symptoms with insufficient response to tamsulosin.",
+    "fr": "MOTIF DE CONTACT Adressé pour des troubles urinaires avec effet insuffisant de la tamsulosine."
+  },
+  "ANAMNESE Sinds ruim een jaar geleidelijk toenemend een zwakke straal, moeilijk op gang komen, nadruppelen en een gevoel van onvolledige lediging. Overdag om de anderhalf à twee uur plassen, 's nachts drie keer. Nooit urineverlies, geen urineweginfecties, nooit zichtbaar bloed. Sinds twee maanden tamsulosine 0,4 mg: straal iets beter, nachtelijk plassen onveranderd. IPSS 19, levenskwaliteit 4. Het plasdagboek van drie dagen toont een nachtelijke polyurie (index 38%); hij drinkt 750 ml na 19 uur en neemt Loortan Plus 's avonds. Gekend met hypertensie en hypercholesterolemie. Geen bloedverdunners. Erectie en zaadlozing normaal. Geen allergieën.": {
+    "en": "HISTORY A gradually worsening weak stream, hesitancy, post-micturition dribbling and feeling of incomplete emptying for over a year. Passes urine every one and a half to two hours during the day, three times at night. Never any urinary leakage, no urinary tract infections, never visible blood. Tamsulosin 0.4 mg for two months: stream slightly better, nocturia unchanged. IPSS 19, quality of life 4. The three-day bladder diary shows nocturnal polyuria (index 38%); he drinks 750 ml after 19:00 and takes Loortan Plus in the evening. Known hypertension and hypercholesterolaemia. No blood thinners. Normal erection and ejaculation. No allergies.",
+    "fr": "ANAMNÈSE Depuis plus d’un an, aggravation progressive d’un jet faible, d’une difficulté à démarrer, de gouttes retardataires et d’une sensation de vidange incomplète. Mictions toutes les une heure et demie à deux heures en journée, trois fois la nuit. Jamais de fuite urinaire, pas d’infections urinaires, jamais de sang visible. Tamsulosine 0,4 mg depuis deux mois : jet un peu meilleur, mictions nocturnes inchangées. IPSS 19, qualité de vie 4. Le calendrier mictionnel de trois jours montre une polyurie nocturne (index 38%) ; il boit 750 ml après 19 heures et prend Loortan Plus le soir. Hypertension et hypercholestérolémie connues. Aucun antithrombotique. Érection et éjaculation normales. Aucune allergie."
+  },
+  "KLINISCH ONDERZOEK Blaas niet palpabel. Rectaal toucher: prostaat vergroot, ongeveer 50 ml, glad, elastisch, symmetrisch, geen noduli. Urinestick negatief.": {
+    "en": "CLINICAL EXAMINATION Bladder not palpable. Digital rectal examination: enlarged prostate, approximately 50 ml, smooth, elastic, symmetrical, no nodules. Urine dipstick negative.",
+    "fr": "EXAMEN CLINIQUE Vessie non palpable. Toucher rectal : prostate augmentée de volume, environ 50 ml, lisse, élastique, symétrique, sans nodule. Bandelette urinaire négative."
+  },
+  "AANVULLENDE ONDERZOEKEN Uroflowmetrie: Qmax 9 ml/s bij een uitgeplast volume van 240 ml, afgeplatte curve. Residu 90 ml. Echografie: prostaatvolume 52 ml, geen hydronefrose. PSA 2,1 ng/ml, creatinine normaal.": {
+    "en": "FURTHER INVESTIGATIONS Uroflowmetry: Qmax 9 ml/s with a voided volume of 240 ml, flattened curve. Residual volume 90 ml. Ultrasound: prostate volume 52 ml, no hydronephrosis. PSA 2.1 ng/ml, normal creatinine.",
+    "fr": "EXAMENS COMPLÉMENTAIRES Débitmétrie : Qmax 9 ml/s pour un volume uriné de 240 ml, courbe aplatie. Résidu 90 ml. Échographie : volume prostatique 52 ml, pas d’hydronéphrose. PSA 2,1 ng/ml, créatinine normale."
+  },
+  "DIAGNOSE Mictie- en opslagklachten door benigne prostaathyperplasie (52 ml), IPSS 19. Nachtelijke polyurie, mee door de avondinname van hydrochloorthiazide.": {
+    "en": "DIAGNOSIS Voiding and storage symptoms due to benign prostatic hyperplasia (52 ml), IPSS 19. Nocturnal polyuria, partly due to taking hydrochlorothiazide in the evening.",
+    "fr": "DIAGNOSTIC Symptômes mictionnels et de stockage liés à une hyperplasie bénigne de la prostate (52 ml), IPSS 19. Polyurie nocturne, favorisée par la prise vespérale d’hydrochlorothiazide."
+  },
+  "BELEID We vervangen tamsulosine door Combodart 0,5 mg/0,4 mg eenmaal daags. Graag uw akkoord om Loortan Plus voortaan 's ochtends te laten innemen. Paul drinkt voortaan minder na 19 uur. Prostaserene mag stoppen. Let op: dutasteride halveert de PSA-waarde; bij een latere controle de waarde verdubbelen. Bij een geplande cataractoperatie graag de oogarts verwittigen. Herevaluatie over zes maanden met IPSS, flow en residu; bij onvoldoende effect bespreken we een ingreep. Hij weet dat hij naar spoedgevallen gaat als plassen niet meer lukt, en dezelfde dag contact opneemt bij koorts met pijn bij het plassen.": {
+    "en": "PLAN We will replace tamsulosin with Combodart 0.5 mg/0.4 mg once daily. Please agree to Loortan Plus being taken in the morning from now on. Paul will drink less after 19:00. Prostaserene may be stopped. Please note: dutasteride halves the PSA level; double the value at any later review. Please inform the ophthalmologist of any planned cataract operation. Reassessment in six months with IPSS, flow and residual volume; if the response is insufficient, we will discuss an intervention. He knows to attend emergency care if unable to urinate and to contact the team the same day for fever with painful urination.",
+    "fr": "CONDUITE À TENIR Nous remplaçons la tamsulosine par Combodart 0,5 mg/0,4 mg une fois par jour. Merci de votre accord pour prendre désormais Loortan Plus le matin. Paul boira moins après 19 heures. Prostaserene peut être arrêté. Attention : le dutastéride réduit la valeur du PSA de moitié ; doubler cette valeur lors d’un contrôle ultérieur. Merci de prévenir l’ophtalmologue en cas d’opération de la cataracte prévue. Réévaluation dans six mois avec IPSS, débit et résidu ; une intervention sera discutée si l’effet est insuffisant. Il sait qu’il doit se rendre aux urgences s’il ne peut plus uriner et prendre contact le jour même en cas de fièvre avec miction douloureuse."
+  },
+  "Met vriendelijke groeten,": {
+    "en": "Kind regards,",
+    "fr": "Bien confraternellement,"
+  },
+  "Dr. Andreas Vesalius, uroloog": {
+    "en": "Dr Andreas Vesalius, urologist",
+    "fr": "Dr Andreas Vesalius, urologue"
+  },
+  "T. Rigonum": {
+    "en": "T. Rigonum",
+    "fr": "T. Rigonum"
+  },
+  "TURP · week 2": {
+    "en": "TURP · week 2",
+    "fr": "TURP · semaine 2"
+  },
+  "Medicatie · maand 6 · IPSS ingevuld": {
+    "en": "Medication · month 6 · IPSS completed",
+    "fr": "Traitement médicamenteux · mois 6 · IPSS rempli"
+  },
+  "HoLEP · maand 3": {
+    "en": "HoLEP · month 3",
+    "fr": "HoLEP · mois 3"
+  },
+  "Verblijfssonde · week 6": {
+    "en": "Indwelling catheter · week 6",
+    "fr": "Sonde à demeure · semaine 6"
+  },
+  "Meldt opnieuw bloed met stolsels in de urine en moeizaam plassen, elf dagen na de TURP. Neem vandaag contact op.": {
+    "en": "Reports blood and clots in the urine again and difficulty urinating, eleven days after TURP. Contact the patient today.",
+    "fr": "Signale à nouveau du sang avec caillots dans les urines et une miction difficile, onze jours après la TURP. Prenez contact aujourd’hui."
+  },
+  "Hoe vaak moet u 's nachts nog op sinds uw vorige consult?": {
+    "en": "How often do you still get up at night since your last consultation?",
+    "fr": "Combien de fois devez-vous encore vous lever la nuit depuis votre dernière consultation ?"
+  },
+  "Meestal maar één keer meer. Sinds ik die bloeddrukpil 's ochtends neem, slaap ik door tot vijf uur.": {
+    "en": "Usually only once now. Since taking that blood pressure tablet in the morning, I sleep through until five o’clock.",
+    "fr": "Généralement une seule fois maintenant. Depuis que je prends ce comprimé pour la tension le matin, je dors jusqu’à cinq heures."
+  },
+  "Fijn om te horen. Merkt u bijwerkingen van de nieuwe medicatie?": {
+    "en": "Good to hear. Have you noticed any adverse effects from the new medication?",
+    "fr": "C’est une bonne nouvelle. Remarquez-vous des effets indésirables avec le nouveau traitement ?"
+  },
+  "Minder zaad bij het vrijen. Dat had de dokter gezegd, dus dat valt mee.": {
+    "en": "Less semen during sex. The doctor had warned me, so it is manageable.",
+    "fr": "Moins de sperme pendant les rapports. Le médecin m’avait prévenu, donc ça va."
+  },
+  "Heeft u koorts gehad, bloed in uw urine gezien, of kon u ooit niet plassen?": {
+    "en": "Have you had a fever, seen blood in your urine or ever been unable to pass urine?",
+    "fr": "Avez-vous eu de la fièvre, vu du sang dans vos urines ou été incapable d’uriner ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tel."
+  },
+  "Dat het die avondpil was, had ik nooit gedacht. Op de zondagsrit moet ik niet meer de eerste zijn die afstapt.": {
+    "en": "I would never have guessed it was that evening tablet. On the Sunday ride, I no longer have to be the first to stop.",
+    "fr": "Je n’aurais jamais pensé que c’était ce comprimé du soir. Lors de la sortie du dimanche, je ne dois plus être le premier à m’arrêter."
+  },
+  "IPSS (0 tot 35, lager = beter)": {
+    "en": "IPSS (0 to 35, lower = better)",
+    "fr": "IPSS (0 à 35, plus bas = mieux)"
+  },
+  "Levenskwaliteit IPSS (0 tot 6, lager = beter)": {
+    "en": "IPSS quality of life (0 to 6, lower = better)",
+    "fr": "Qualité de vie IPSS (0 à 6, plus bas = mieux)"
+  },
+  "Nocturie": {
+    "en": "Nocturia",
+    "fr": "Nycturie"
+  },
+  "3× per nacht": {
+    "en": "3× a night",
+    "fr": "3× par nuit"
+  },
+  "1× per nacht": {
+    "en": "1× a night",
+    "fr": "1× par nuit"
+  },
+  "Slaap": {
+    "en": "Sleep",
+    "fr": "Sommeil"
+  },
+  "Onderbroken, moe op het werk": {
+    "en": "Interrupted, tired at work",
+    "fr": "Interrompu, fatigué au travail"
+  },
+  "Slaapt door tot 5 uur": {
+    "en": "Sleeps through until 5:00",
+    "fr": "Dort jusqu’à 5 heures"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "Voltijds, moe": {
+    "en": "Full-time, tired",
+    "fr": "Temps plein, fatigué"
+  },
+  "Voltijds, uitgerust": {
+    "en": "Full-time, rested",
+    "fr": "Temps plein, reposé"
+  },
+  "Fietsen": {
+    "en": "Cycling",
+    "fr": "Vélo"
+  },
+  "Om de 15 km stoppen": {
+    "en": "Stops every 15 km",
+    "fr": "Arrêt tous les 15 km"
+  },
+  "Rit van 60 km zonder stop": {
+    "en": "60 km ride without stopping",
+    "fr": "Sortie de 60 km sans arrêt"
+  },
+  "Leefstijl en afwachten": {
+    "en": "Lifestyle and watchful waiting",
+    "fr": "Mesures de mode de vie et surveillance"
+  },
+  "Maand 6 en 12": {
+    "en": "Months 6 and 12",
+    "fr": "Mois 6 et 12"
+  },
+  "Opvolging plasklachten": {
+    "en": "Urinary symptoms follow-up",
+    "fr": "Suivi des troubles urinaires"
+  },
+  "IPSS, nocturie, drinkpatroon, ooit niet kunnen plassen, open vragen, rode vlaggen": {
+    "en": "IPSS, nocturia, drinking pattern, any inability to urinate, open questions, red flags",
+    "fr": "IPSS, nycturie, habitudes de boisson, épisode d’impossibilité d’uriner, questions ouvertes, signes d’alerte"
+  },
+  "Medicatie (Paul)": {
+    "en": "Medication (Paul)",
+    "fr": "Traitement médicamenteux (Paul)"
+  },
+  "Week 6": {
+    "en": "Week 6",
+    "fr": "Semaine 6"
+  },
+  "Start combinatietherapie": {
+    "en": "Starting combination therapy",
+    "fr": "Début du traitement combiné"
+  },
+  "Inname, duizeligheid bij opstaan, zaadlozing en libido, nocturie sinds de bloeddrukpil 's ochtends": {
+    "en": "Adherence, dizziness on standing, ejaculation and libido, nocturia since taking the blood pressure tablet in the morning",
+    "fr": "Prise du traitement, vertiges au lever, éjaculation et libido, nycturie depuis la prise matinale du comprimé pour la tension"
+  },
+  "Maand 6": {
+    "en": "Month 6",
+    "fr": "Mois 6"
+  },
+  "Effect medicatie": {
+    "en": "Medication response",
+    "fr": "Effet du traitement médicamenteux"
+  },
+  "IPSS + levenskwaliteit, nocturie, plasdagboek, slaap, werk, fietsen, open vragen, rode vlaggen": {
+    "en": "IPSS + quality of life, nocturia, bladder diary, sleep, work, cycling, open questions, red flags",
+    "fr": "IPSS + qualité de vie, nycturie, calendrier mictionnel, sommeil, travail, vélo, questions ouvertes, signes d’alerte"
+  },
+  "Maand 12": {
+    "en": "Month 12",
+    "fr": "Mois 12"
+  },
+  "Opvolging + welzijn": {
+    "en": "Follow-up + wellbeing",
+    "fr": "Suivi + bien-être"
+  },
+  "Idem, aangevuld met EQ-5D-5L en PREM": {
+    "en": "As above, with EQ-5D-5L and PREM added",
+    "fr": "Idem, avec EQ-5D-5L et PREM"
+  },
+  "TURP of HoLEP": {
+    "en": "TURP or HoLEP",
+    "fr": "TURP ou HoLEP"
+  },
+  "Dag 2 na ontslag": {
+    "en": "Day 2 after discharge",
+    "fr": "Jour 2 après la sortie"
+  },
+  "Controle na de ingreep": {
+    "en": "Post-procedure review",
+    "fr": "Contrôle après l’intervention"
+  },
+  "Plassen lukt, bloed of stolsels, koorts, pijn": {
+    "en": "Able to urinate, blood or clots, fever, pain",
+    "fr": "Miction possible, sang ou caillots, fièvre, douleur"
+  },
+  "Week 2": {
+    "en": "Week 2",
+    "fr": "Semaine 2"
+  },
+  "Herstel": {
+    "en": "Recovery",
+    "fr": "Récupération"
+  },
+  "Late nabloeding, branderig plassen, aandrang": {
+    "en": "Delayed postoperative bleeding, burning urination, urgency",
+    "fr": "Saignement postopératoire tardif, brûlures mictionnelles, urgenturie"
+  },
+  "Continentie": {
+    "en": "Continence",
+    "fr": "Continence"
+  },
+  "Urineverlies, aandrang, droge zaadlozing": {
+    "en": "Urinary leakage, urgency, dry ejaculation",
+    "fr": "Fuites urinaires, urgenturie, éjaculation sèche"
+  },
+  "Maand 3 en 12": {
+    "en": "Months 3 and 12",
+    "fr": "Mois 3 et 12"
+  },
+  "Uitkomst na de ingreep": {
+    "en": "Post-procedure outcome",
+    "fr": "Résultat après l’intervention"
+  },
+  "IPSS, EQ-5D-5L, tevredenheid, PREM": {
+    "en": "IPSS, EQ-5D-5L, satisfaction, PREM",
+    "fr": "IPSS, EQ-5D-5L, satisfaction, PREM"
+  },
+  "De opvolging volgt de behandeling die de arts kiest. Kiest hij later voor een ingreep, dan schakelt de opvolging mee.": {
+    "en": "Follow-up follows the treatment the doctor chooses. If he later chooses an intervention, follow-up adapts accordingly.",
+    "fr": "Le suivi s’adapte au traitement choisi par le médecin. S’il choisit ultérieurement une intervention, le suivi s’adapte également."
+  },
+  "Neemt u geneesmiddelen? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Do you take any medicines? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ? Vous pouvez simplement envoyer une photo de votre schéma de médication, d’une ordonnance ou des boîtes."
+  },
+  "Dank u, ik heb 3 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 3 medicines:",
+    "fr": "Merci, j’ai trouvé 3 médicaments :"
+  },
+  "Ja. En ik neem ook Prostaserene van de drogist, één capsule per dag.": {
+    "en": "Yes. And I also take Prostaserene from the chemist, one capsule a day.",
+    "fr": "Oui. Et je prends aussi du Prostaserene acheté en droguerie, une capsule par jour."
+  },
+  "Genoteerd. Neemt u bloedverdunners, zoals Marevan, Xarelto, Eliquis of Asaflow?": {
+    "en": "Noted. Do you take blood thinners, such as Marevan, Xarelto, Eliquis or Asaflow?",
+    "fr": "C’est noté. Prenez-vous des antithrombotiques, comme Marevan, Xarelto, Eliquis ou Asaflow ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Apotheek Het Kruispunt · Medicatieschema · P. Prostata, ° 22-06-1962": {
+    "en": "Apotheek Het Kruispunt · Medication schedule · P. Prostata, ° 22-06-1962",
+    "fr": "Apotheek Het Kruispunt · Schéma de médication · P. Prostata, ° 22-06-1962"
+  },
+  "Tamsulosine Sandoz 0,4 mg capsules met gereguleerde afgifte": {
+    "en": "Tamsulosine Sandoz 0.4 mg modified-release capsules",
+    "fr": "Tamsulosine Sandoz 0,4 mg gélules à libération modifiée"
+  },
+  "1 capsule per dag, na het ontbijt": {
+    "en": "1 capsule a day, after breakfast",
+    "fr": "1 gélule par jour, après le petit-déjeuner"
+  },
+  "Loortan Plus 50 mg/12,5 mg filmomhulde tabletten": {
+    "en": "Loortan Plus 50 mg/12.5 mg film-coated tablets",
+    "fr": "Loortan Plus 50 mg/12,5 mg comprimés pelliculés"
+  },
+  "1 tablet 's avonds": {
+    "en": "1 tablet in the evening",
+    "fr": "1 comprimé le soir"
+  },
+  "Crestor 10 mg filmomhulde tabletten": {
+    "en": "Crestor 10 mg film-coated tablets",
+    "fr": "Crestor 10 mg comprimés pelliculés"
+  },
+  "Tamsulosine Sandoz": {
+    "en": "Tamsulosine Sandoz",
+    "fr": "Tamsulosine Sandoz"
+  },
+  "Tamsulosine": {
+    "en": "Tamsulosin",
+    "fr": "Tamsulosine"
+  },
+  "0,4 mg": {
+    "en": "0,4 mg",
+    "fr": "0,4 mg"
+  },
+  "Capsule, gereguleerde afgifte": {
+    "en": "Modified-release capsule",
+    "fr": "Gélule à libération modifiée"
+  },
+  "1× per dag, na het ontbijt": {
+    "en": "1× a day, after breakfast",
+    "fr": "1× par jour, après le petit-déjeuner"
+  },
+  "Plasklachten (prostaat)": {
+    "en": "Urinary symptoms (prostate)",
+    "fr": "Troubles urinaires (prostate)"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Tamsulosine 0,4 mg · 1× per dag na het ontbijt": {
+    "en": "Tamsulosin 0.4 mg · 1× a day after breakfast",
+    "fr": "Tamsulosine 0,4 mg · 1× par jour après le petit-déjeuner"
+  },
+  "Loortan Plus": {
+    "en": "Loortan Plus",
+    "fr": "Loortan Plus"
+  },
+  "Losartan + hydrochloorthiazide": {
+    "en": "Losartan + hydrochlorothiazide",
+    "fr": "Losartan + hydrochlorothiazide"
+  },
+  "50 mg / 12,5 mg": {
+    "en": "50 mg / 12,5 mg",
+    "fr": "50 mg / 12,5 mg"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "1× per dag, 's avonds": {
+    "en": "1× a day, in the evening",
+    "fr": "1× par jour, le soir"
+  },
+  "Hoge bloeddruk": {
+    "en": "High blood pressure",
+    "fr": "Hypertension artérielle"
+  },
+  "Loortan Plus 50 mg/12,5 mg · 1× per dag 's avonds": {
+    "en": "Loortan Plus 50 mg/12.5 mg · 1× a day in the evening",
+    "fr": "Loortan Plus 50 mg/12,5 mg · 1× par jour le soir"
+  },
+  "Crestor": {
+    "en": "Crestor",
+    "fr": "Crestor"
+  },
+  "Rosuvastatine": {
+    "en": "Rosuvastatin",
+    "fr": "Rosuvastatine"
+  },
+  "10 mg": {
+    "en": "10 mg",
+    "fr": "10 mg"
+  },
+  "Cholesterol": {
+    "en": "Cholesterol",
+    "fr": "Cholestérol"
+  },
+  "Crestor 10 mg · 1× per dag 's avonds": {
+    "en": "Crestor 10 mg · 1× a day in the evening",
+    "fr": "Crestor 10 mg · 1× par jour le soir"
+  },
+  "Prostaserene": {
+    "en": "Prostaserene",
+    "fr": "Prostaserene"
+  },
+  "Serenoa repens (extract)": {
+    "en": "Serenoa repens (extract)",
+    "fr": "Serenoa repens (extrait)"
+  },
+  "320 mg": {
+    "en": "320 mg",
+    "fr": "320 mg"
+  },
+  "Capsule": {
+    "en": "Capsule",
+    "fr": "Gélule"
+  },
+  "1× per dag": {
+    "en": "1× a day",
+    "fr": "1× par jour"
+  },
+  "Plasklachten (zelfzorg, drogist)": {
+    "en": "Urinary symptoms (self-care, chemist)",
+    "fr": "Troubles urinaires (automédication, droguerie)"
+  },
+  "Chat": {
+    "en": "Chat",
+    "fr": "Chat"
+  },
+  "Aangevuld in de chat": {
+    "en": "Added in chat",
+    "fr": "Ajouté dans le chat"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Plastablet": {
+    "en": "Diuretic",
+    "fr": "Diurétique"
+  },
+  "Hydrochloorthiazide (in Loortan Plus), 's avonds ingenomen": {
+    "en": "Hydrochlorothiazide (in Loortan Plus), taken in the evening",
+    "fr": "Hydrochlorothiazide (dans Loortan Plus), pris le soir"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par le patient"
+  },
+  "use client": {
+    "en": "use client",
+    "fr": "use client"
+  },
+  "Paul Prostata": {
+    "en": "Paul Prostata",
+    "fr": "Paul Prostata"
+  },
+  "Normaal verloop": {
+    "en": "Normal recovery",
+    "fr": "Évolution normale"
+  },
+  "3 patiënten doorgestuurd naar een collega": {
+    "en": "3 patients referred to a colleague",
+    "fr": "3 patients orientés vers un collègue"
+  },
+  "IPSS en plasdagboek ingevuld": {
+    "en": "IPSS and bladder diary completed",
+    "fr": "IPSS et calendrier mictionnel remplis"
+  },
+  "Plasdagboek · gemiddelde van 3 dagen": {
+    "en": "Bladder diary · average over 3 days",
+    "fr": "Calendrier mictionnel · moyenne sur 3 jours"
+  },
+  "Voorbeelddata": {
+    "en": "Example data",
+    "fr": "Données d’exemple"
+  },
+  "px-3 py-2": {
+    "en": "px-3 py-2",
+    "fr": "px-3 py-2"
+  },
+  "Ja, start vandaag": {
+    "en": "Yes, start today",
+    "fr": "Oui, commencer aujourd’hui"
+  },
+  "Liever morgen": {
+    "en": "Prefer tomorrow",
+    "fr": "Plutôt demain"
+  },
+  "Urologie": {
+    "en": "Urology",
+    "fr": "Urologie"
+  },
+  "Plasklachten man (met plasdagboek)": {
+    "en": "Male urinary symptoms (with bladder diary)",
+    "fr": "Troubles urinaires masculins (avec calendrier mictionnel)"
+  },
+  "Let op: dutasteride halveert de PSA-waarde; bij een latere controle de waarde verdubbelen.": {
+    "en": "Please note: dutasteride halves the PSA level; double the value at any later review.",
+    "fr": "Attention : le dutastéride réduit la valeur du PSA de moitié ; doubler cette valeur lors d’un contrôle ultérieur."
+  },
+  "Levenskwaliteit IPSS": {
+    "en": "IPSS quality of life",
+    "fr": "Qualité de vie IPSS"
+  },
+  "true": {
+    "en": "true",
+    "fr": "true"
+  },
+  "☾ ☾ ☾": {
+    "en": "☾ ☾ ☾",
+    "fr": "☾ ☾ ☾"
+  },
+  "☾": {
+    "en": "☾",
+    "fr": "☾"
+  },
+  "☾ ☾": {
+    "en": "☾ ☾",
+    "fr": "☾ ☾"
+  },
+  "TR": {
+    "en": "TR",
+    "fr": "TR"
+  },
+  "Check-in maand 6": {
+    "en": "Month 6 check-in",
+    "fr": "Point de suivi au mois 6"
+  },
+  "Baseline → maand 6": {
+    "en": "Baseline → month 6",
+    "fr": "Bilan initial → mois 6"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  }
+}

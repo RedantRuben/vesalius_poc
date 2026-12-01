@@ -132,6 +132,6 @@ export const GENERAL_SURGERY_STEPS: Record<SiteLocale, Record<ModuleKey, [string
 
 export const GENERAL_SURGERY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Dirk Inguinalis, 56, liesbreuk · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Dirk Inguinalis, 56, inguinal hernia · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Dirk Inguinalis, 56 ans, hernie inguinale · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Dirk Inguinalis, 56, inguinal hernia · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Dirk Inguinalis, 56 ans, hernie inguinale · étape ${step} sur ${total}`,
 };

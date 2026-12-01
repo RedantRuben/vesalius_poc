@@ -8,6 +8,8 @@
  */
 
 import { Fragment } from 'react';
+import { useLocale } from 'next-intl';
+import { useDemoCopy, useDemoText } from './demo-localization';
 import { AnimatePresence, motion } from 'framer-motion';
 import type { SiteLocale } from '@/content/orthopedics';
 import { APP, AppButton, AppCard, AppFrame, AppIcon, Initials } from '../app-ui';
@@ -107,6 +109,7 @@ function Tag({ tag }: { tag: MedTag }) {
 }
 
 export function Phone({ intro, progress, placeholder, fill, scrollableTranscript, children }: { intro: string; progress: string; placeholder: string; fill: number; scrollableTranscript?: boolean; children: React.ReactNode }) {
+  const t = useDemoText();
   return (
     <div className="mx-auto w-full max-w-[280px] md:max-w-[300px] rounded-[40px] bg-[#111] p-[9px] shadow-[0_40px_80px_-40px_rgba(42,58,81,0.6)]">
       <div className="rounded-[32px] bg-white overflow-hidden h-[540px] flex flex-col text-[#2A3A51]">
@@ -122,7 +125,7 @@ export function Phone({ intro, progress, placeholder, fill, scrollableTranscript
           </span>
         </div>
         {scrollableTranscript ? (
-          <div className="flex min-h-0 flex-1 flex-col-reverse overflow-y-auto px-3 py-3" tabIndex={0} aria-label="Gesprek">
+          <div className="flex min-h-0 flex-1 flex-col-reverse overflow-y-auto px-3 py-3" tabIndex={0} aria-label={t("Gesprek")}>
             <div className="flex shrink-0 flex-col gap-2.5">{children}</div>
           </div>
         ) : (
@@ -178,8 +181,12 @@ function PhotoMessage({ scanning, label, schedule }: { scanning: boolean; label:
 
 const GRID = 'grid grid-cols-[1.25fr_1fr] md:grid-cols-[1.35fr_1fr_1.35fr_1fr] gap-x-3';
 
-export function MedicationChatDemo({ copy, patient }: { copy: Record<SiteLocale, MedicationCopy>; patient: MedicationPatient }) {
-  const c = useLocalized(copy);
+export function MedicationChatDemo({ copy, patient: originalPatient }: { copy: Record<SiteLocale, MedicationCopy>; patient: MedicationPatient }) {
+  const locale = useLocale();
+  const activeLocale = locale === 'nl' || locale === 'fr' ? locale : 'en';
+  const patient = useDemoCopy(originalPatient);
+  const translated = useDemoCopy(useLocalized(copy));
+  const c = { ...translated, recognised: MED_UI[activeLocale].recognised };
   // 1 the assistant asks, 2 the photo arrives, 3 it is read, 4 the list (in the chat and in the record), 5 confirmed,
   // then optionally a follow-up question and its answer, two steps per question
   const asks = c.followUps ?? (c.followUp ? [c.followUp] : []);

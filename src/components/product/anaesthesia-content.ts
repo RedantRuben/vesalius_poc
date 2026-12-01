@@ -132,6 +132,6 @@ export const ANAESTHESIA_STEPS: Record<SiteLocale, Record<ModuleKey, [string, st
 
 export const ANAESTHESIA_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Frans Larynx, 68, pre-op voor een knieprothese · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Frans Larynx, 68, pre-op for a knee replacement · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Frans Larynx, 68 ans, bilan préopératoire pour une prothèse du genou · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Frans Larynx, 68, pre-op for a knee replacement · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Frans Larynx, 68 ans, bilan préopératoire pour une prothèse du genou · étape ${step} sur ${total}`,
 };

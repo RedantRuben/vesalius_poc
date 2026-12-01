@@ -132,6 +132,6 @@ export const KINESITHERAPY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, 
 
 export const KINESITHERAPY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Lotte Cruciatum, 24, kruisbandreconstructie · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Lotte Cruciatum, 24, ACL reconstruction · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Lotte Cruciatum, 24 ans, reconstruction du LCA · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Lotte Cruciatum, 24, ACL reconstruction · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Lotte Cruciatum, 24 ans, reconstruction du LCA · étape ${step} sur ${total}`,
 };

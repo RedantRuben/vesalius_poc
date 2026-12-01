@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import Image from 'next/image';
 import {
   AgendaCaseDemo,
@@ -57,17 +59,19 @@ export function PodiatryTriageDemo() {
 }
 
 export function PodiatryAgendaDemo() {
-  return <AgendaCaseDemo patient={SARA} visits={VISITS} urgentInitials="MM" referrals="2 patiënten eerst naar de huisarts" />;
+  const t = useDemoText();
+  return <AgendaCaseDemo patient={SARA} visits={VISITS} urgentInitials="MM" referrals={t("2 patiënten eerst naar de huisarts")} />;
 }
 
 export function PodiatryPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={SARA}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Aard van de pijn', 'Rode vlaggen']}
-      highlightField="Eerste stappen 's ochtends"
+      highlightField={t("Eerste stappen 's ochtends")}
       revealAt={{ 'Reden van consultatie': 2, 'Aard van de pijn': 4 }}
     />
   );
@@ -85,15 +89,16 @@ export function PodiatryVoiceDemo() {
 }
 
 export function PodiatryScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={SARA}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Podologie"
+      template={t("Podologie")}
       options={['Biomechanica en sport', 'Diabetische voet', 'Nagels en huid', 'Kinderpodologie']}
-      questionnaire="Hielpijn"
-      clinicianRole="Podoloog"
+      questionnaire={t("Hielpijn")}
+      clinicianRole={t("Podoloog")}
     />
   );
 }
@@ -106,6 +111,7 @@ export function PodiatryMedicationDemo() {
 }
 
 export function PodiatryDocumentDemo() {
+  const t = useDemoText();
   return (
     <DocumentCaseDemo
       patient={SARA}
@@ -120,14 +126,14 @@ export function PodiatryDocumentDemo() {
           <div className="mt-2 flex items-center gap-3 rounded-lg border border-[#E8EAEC] bg-white px-4 py-3 text-[12px] leading-relaxed">
             <Image
               src="/demo/podiatry/orthotics.jpg"
-              alt="Voetsilhouet met de mediale ondersteuning en de diepe hielcup in groen"
+              alt={t("Voetsilhouet met de mediale ondersteuning en de diepe hielcup in groen")}
               width={64}
               height={64}
               className="shrink-0 object-contain"
             />
             <div>
-              <p className="font-semibold">Steunzolen voor loop- en werkschoenen</p>
-              <p className="text-[#4E5670]">Mediale ondersteuning, diepe hielcup en zachte hielzone.</p>
+              <p className="font-semibold">{t("Steunzolen voor loop- en werkschoenen")}</p>
+              <p className="text-[#4E5670]">{t("Mediale ondersteuning, diepe hielcup en zachte hielzone.")}</p>
             </div>
           </div>
         ),
@@ -143,18 +149,19 @@ const MEASURES = [
 ];
 
 export function PodiatryFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={SARA}
       rows={FOLLOW_ROWS}
       initials={['OU', 'SC', 'AA', 'LH']}
       alert={{ name: 'O. Unguis', detail: FOLLOW_ALERT }}
-      greeting="Hallo Andreas!"
+      greeting={t("Hallo Andreas!")}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 6"
+      checkInTitle={t("Check-in week 6")}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Baseline → week 6" color={SARA.color} />
+          <RecoveryScoreBars measures={MEASURES} period={t("Baseline → week 6")} color={SARA.color} />
         </div>
       }
       scores={FOLLOW_SCORES}
@@ -162,8 +169,8 @@ export function PodiatryFollowUpDemo() {
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Steunzolen + oefeningen (Sara)"
-      completedMoment="Week 6"
+      treatment={t("Steunzolen + oefeningen (Sara)")}
+      completedMoment={t("Week 6")}
     />
   );
 }

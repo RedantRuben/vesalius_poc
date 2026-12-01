@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import {
   AgendaCaseDemo, DocumentCaseDemo, FollowUpCaseDemo, PreConsultationCaseDemo,
   REFERRAL_STYLE, RecoveryScoreBars, ScribeCaseDemo, TriageCaseDemo, VoiceCaseDemo,
@@ -34,24 +36,26 @@ export function NeurologyTriageDemo() {
 }
 
 export function NeurologyAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={EVA}
       visits={VISITS}
       urgentInitials="GT"
-      referrals="1 patiënt naar spoed, 2 doorgestuurd naar een collega"
+      referrals={t("1 patiënt naar spoed, 2 doorgestuurd naar een collega")}
     />
   );
 }
 
 export function NeurologyPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={EVA}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Hoofdpijnpatroon', 'Acute medicatie']}
-      highlightField="Dagen per maand"
+      highlightField={t("Dagen per maand")}
       revealAt={{ 'Reden van consultatie': 2, Hoofdpijnpatroon: 4, 'Acute medicatie': 4 }}
       options={{ after: 5, rows: [['Ja', 'Nee']], selected: 'Ja' }}
       finalOptions={[]}
@@ -64,14 +68,15 @@ export function NeurologyVoiceDemo() {
 }
 
 export function NeurologyScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={EVA}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Neurologie"
+      template={t("Neurologie")}
       options={['Hoofdpijn', 'Epilepsie', 'Bewegingsstoornissen', 'Neuromusculair']}
-      questionnaire="Hoofdpijn"
+      questionnaire={t("Hoofdpijn")}
     />
   );
 }
@@ -103,6 +108,7 @@ const MEASURES = [
 ];
 
 export function NeurologyFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={EVA}
@@ -110,15 +116,15 @@ export function NeurologyFollowUpDemo() {
       initials={['VV', 'ET', 'OB', 'AC']}
       alert={{ name: 'V. Vagus', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in maand 3"
-      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period="Baseline → maand 3" color={EVA.color} /></div>}
+      checkInTitle={t("Check-in maand 3")}
+      charts={<div className="mb-3"><RecoveryScoreBars measures={MEASURES} period={t("Baseline → maand 3")} color={EVA.color} /></div>}
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Baseline', 'Maand 3']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="CGRP-antistof (Eva)"
-      completedMoment="Maand 3"
+      treatment={t("CGRP-antistof (Eva)")}
+      completedMoment={t("Maand 3")}
     />
   );
 }

@@ -132,6 +132,6 @@ export const CARDIOLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, str
 
 export const CARDIOLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Marc Atrium, 66, voorkamerfibrillatie · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Marc Atrium, 66, atrial fibrillation · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Marc Atrium, 66 ans, fibrillation atriale · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Marc Atrium, 66, atrial fibrillation · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Marc Atrium, 66 ans, fibrillation atriale · étape ${step} sur ${total}`,
 };

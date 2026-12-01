@@ -132,6 +132,6 @@ export const PODIATRY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, strin
 
 export const PODIATRY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Sara Calcaneus, 46, hielpijn · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Sara Calcaneus, 46, heel pain · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Sara Calcaneus, 46 ans, douleur du talon · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Sara Calcaneus, 46, heel pain · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Sara Calcaneus, 46 ans, douleur du talon · étape ${step} sur ${total}`,
 };

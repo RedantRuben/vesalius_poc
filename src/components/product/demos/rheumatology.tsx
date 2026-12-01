@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import {
   AgendaCaseDemo, DocumentCaseDemo, FollowUpCaseDemo, PreConsultationCaseDemo,
   REFERRAL_STYLE, RecoveryScoreBars, ScribeCaseDemo, TriageCaseDemo, VoiceCaseDemo,
@@ -34,12 +36,13 @@ export function RheumatologyTriageDemo() {
 }
 
 export function RheumatologyAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={LIES}
       visits={VISITS}
       urgentInitials="GT"
-      referrals="2 patiënten doorgestuurd naar een collega of andere dienst"
+      referrals={t("2 patiënten doorgestuurd naar een collega of andere dienst")}
     />
   );
 }
@@ -55,33 +58,35 @@ const JOINTS = [
 ];
 
 function JointDiagram() {
+  const t = useDemoText();
   return (
     <figure className="mx-auto mt-2 w-full max-w-60 rounded-lg border border-[#E8EAEC] bg-white p-2">
-      <figcaption className="text-center text-[11px] font-semibold text-[#4E5670]">Gewrichtenschema · zelf aangeduid</figcaption>
-      <svg viewBox="0 0 240 150" className="w-full" role="img" aria-label="Knokkels wijs- en middelvinger beide handen, middelste kootje middelvinger rechts en rechterpols gemarkeerd">
+      <figcaption className="text-center text-[11px] font-semibold text-[#4E5670]">{t("Gewrichtenschema · zelf aangeduid")}</figcaption>
+      <svg viewBox="0 0 240 150" className="w-full" role="img" aria-label={t("Knokkels wijs- en middelvinger beide handen, middelste kootje middelvinger rechts en rechterpols gemarkeerd")}>
         {(['right', 'left'] as const).map(side => (
           <g key={side} transform={side === 'right' ? 'translate(0 5)' : 'translate(240 5) scale(-1 1)'}>
             <path d={HAND_OUTLINE} fill="#F4F6F8" stroke="#A1A9B5" strokeWidth="1.5" />
             {JOINTS.map(({ x, y, ...selected }) => <circle key={`${x}-${y}`} cx={x} cy={y} r={selected[side] ? 5 : 3} fill={selected[side] ? LIES.color : '#D5D9E0'} stroke="white" strokeWidth="1" />)}
           </g>
         ))}
-        <text x="59" y="148" textAnchor="middle" fontSize="10" fill="#4E5670">Rechts</text>
-        <text x="181" y="148" textAnchor="middle" fontSize="10" fill="#4E5670">Links</text>
+        <text x="59" y="148" textAnchor="middle" fontSize="10" fill="#4E5670">{t("Rechts")}</text>
+        <text x="181" y="148" textAnchor="middle" fontSize="10" fill="#4E5670">{t("Links")}</text>
       </svg>
-      <p className="mt-1 text-[10px] leading-snug text-[#4E5670]">Ook gemeld: voetzolen bij de tenen.</p>
-      <p className="mt-1 text-[9px] text-[#949CB1]">Voorbeelddata · groen = pijnlijk of gezwollen</p>
+      <p className="mt-1 text-[10px] leading-snug text-[#4E5670]">{t("Ook gemeld: voetzolen bij de tenen.")}</p>
+      <p className="mt-1 text-[9px] text-[#949CB1]">{t("Voorbeelddata · groen = pijnlijk of gezwollen")}</p>
     </figure>
   );
 }
 
 export function RheumatologyPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={LIES}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Reden van consultatie', 'Gewrichten', 'Ontstekingsbeeld']}
-      highlightField="Ochtendstijfheid"
+      highlightField={t("Ochtendstijfheid")}
       revealAt={{ 'Reden van consultatie': 2, Gewrichten: 5, Ontstekingsbeeld: 4 }}
       finalOptions={[]}
       finalContent={<JointDiagram />}
@@ -95,14 +100,15 @@ export function RheumatologyVoiceDemo() {
 }
 
 export function RheumatologyScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={LIES}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Reumatologie"
+      template={t("Reumatologie")}
       options={['Vroege artritis', 'Spondyloartritis', 'Bindweefselziekten', 'Jicht']}
-      questionnaire="Vroege artritis"
+      questionnaire={t("Vroege artritis")}
     />
   );
 }
@@ -133,6 +139,7 @@ const MEASURES = [
 ];
 
 export function RheumatologyFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={LIES}
@@ -140,10 +147,10 @@ export function RheumatologyFollowUpDemo() {
       initials={['EO', 'LC', 'AG', 'TH']}
       alert={{ name: 'E. Olecranon', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 12"
+      checkInTitle={t("Check-in week 12")}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Baseline → week 12" color={LIES.color} />
+          <RecoveryScoreBars measures={MEASURES} period={t("Baseline → week 12")} color={LIES.color} />
           <p className="mt-3 text-[11px] leading-snug text-[#4E5670]">{FOLLOW_NOTE}</p>
         </div>
       }
@@ -152,8 +159,8 @@ export function RheumatologyFollowUpDemo() {
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Methotrexaat (Lies)"
-      completedMoment="Week 12"
+      treatment={t("Methotrexaat (Lies)")}
+      completedMoment={t("Week 12")}
     />
   );
 }

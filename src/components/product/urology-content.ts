@@ -132,6 +132,6 @@ export const UROLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, string
 
 export const UROLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Paul Prostata, 64, plasklachten · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Paul Prostata, 64, urinary symptoms · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Paul Prostata, 64 ans, troubles urinaires · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Paul Prostata, 64, urinary symptoms · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Paul Prostata, 64 ans, troubles urinaires · étape ${step} sur ${total}`,
 };

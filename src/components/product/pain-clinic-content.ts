@@ -132,6 +132,6 @@ export const PAIN_CLINIC_STEPS: Record<SiteLocale, Record<ModuleKey, [string, st
 
 export const PAIN_CLINIC_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Ingrid Sacrum, 48, chronische lage rugpijn · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Ingrid Sacrum, 48, chronic low back pain · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Ingrid Sacrum, 48 ans, lombalgie chronique · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Ingrid Sacrum, 48, chronic low back pain · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Ingrid Sacrum, 48 ans, lombalgie chronique · étape ${step} sur ${total}`,
 };

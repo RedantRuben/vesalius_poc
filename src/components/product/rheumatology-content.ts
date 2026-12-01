@@ -132,6 +132,6 @@ export const RHEUMATOLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, s
 
 export const RHEUMATOLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Lies Carpus, 46, beginnende reumatoïde artritis · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Lies Carpus, 46, early rheumatoid arthritis · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Lies Carpus, 46 ans, polyarthrite rhumatoïde débutante · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Lies Carpus, 46, early rheumatoid arthritis · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Lies Carpus, 46 ans, polyarthrite rhumatoïde débutante · étape ${step} sur ${total}`,
 };

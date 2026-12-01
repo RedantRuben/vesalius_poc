@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion, useInView } from 'framer-motion';
-import { NextIntlClientProvider, useLocale, useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FinalCta from '@/components/FinalCta';
@@ -608,7 +608,6 @@ const VARIANTS: Record<
   TailoredId,
   {
     demos: Record<ModuleKey, () => React.JSX.Element>;
-    demoLocale?: SiteLocale;
     steps: Record<SiteLocale, Record<ModuleKey, [string, string, string]>>;
     trajectory: Record<SiteLocale, (step: number, total: number) => string>;
   }
@@ -624,21 +623,21 @@ const VARIANTS: Record<
   gynaecology: { demos: GYNAECOLOGY_DEMOS, steps: GYNAECOLOGY_STEPS, trajectory: GYNAECOLOGY_TRAJECTORY },
   nephrology: { demos: NEPHROLOGY_DEMOS, steps: NEPHROLOGY_STEPS, trajectory: NEPHROLOGY_TRAJECTORY },
   endocrinology: { demos: ENDOCRINOLOGY_DEMOS, steps: ENDOCRINOLOGY_STEPS, trajectory: ENDOCRINOLOGY_TRAJECTORY },
-  maxillofacialSurgery: { demos: MKA_DEMOS, steps: MKA_STEPS, trajectory: MKA_TRAJECTORY, demoLocale: 'nl' },
-  dermatology: { demos: DERMATOLOGY_DEMOS, steps: DERMATOLOGY_STEPS, trajectory: DERMATOLOGY_TRAJECTORY, demoLocale: 'nl' },
-  anaesthesia: { demos: ANAESTHESIA_DEMOS, steps: ANAESTHESIA_STEPS, trajectory: ANAESTHESIA_TRAJECTORY, demoLocale: 'nl' },
-  podiatry: { demos: PODIATRY_DEMOS, steps: PODIATRY_STEPS, trajectory: PODIATRY_TRAJECTORY, demoLocale: 'nl' },
-  urology: { demos: UROLOGY_DEMOS, steps: UROLOGY_STEPS, trajectory: UROLOGY_TRAJECTORY, demoLocale: 'nl' },
-  dietetics: { demos: DIETETICS_DEMOS, steps: DIETETICS_STEPS, trajectory: DIETETICS_TRAJECTORY, demoLocale: 'nl' },
-  cardiology: { demos: CARDIOLOGY_DEMOS, steps: CARDIOLOGY_STEPS, trajectory: CARDIOLOGY_TRAJECTORY, demoLocale: 'nl' },
-  neurology: { demos: NEUROLOGY_DEMOS, steps: NEUROLOGY_STEPS, trajectory: NEUROLOGY_TRAJECTORY, demoLocale: 'nl' },
-  pneumology: { demos: PNEUMOLOGY_DEMOS, steps: PNEUMOLOGY_STEPS, trajectory: PNEUMOLOGY_TRAJECTORY, demoLocale: 'nl' },
-  painClinic: { demos: PAIN_CLINIC_DEMOS, steps: PAIN_CLINIC_STEPS, trajectory: PAIN_CLINIC_TRAJECTORY, demoLocale: 'nl' },
-  rheumatology: { demos: RHEUMATOLOGY_DEMOS, steps: RHEUMATOLOGY_STEPS, trajectory: RHEUMATOLOGY_TRAJECTORY, demoLocale: 'nl' },
-  sportsMedicine: { demos: SPORTS_MEDICINE_DEMOS, steps: SPORTS_MEDICINE_STEPS, trajectory: SPORTS_MEDICINE_TRAJECTORY, demoLocale: 'nl' },
-  physiotherapy: { demos: KINESITHERAPY_DEMOS, steps: KINESITHERAPY_STEPS, trajectory: KINESITHERAPY_TRAJECTORY, demoLocale: 'nl' },
-  gastroenterology: { demos: GASTRO_DEMOS, steps: GASTRO_STEPS, trajectory: GASTRO_TRAJECTORY, demoLocale: 'nl' },
-  generalSurgery: { demos: GENERAL_SURGERY_DEMOS, steps: GENERAL_SURGERY_STEPS, trajectory: GENERAL_SURGERY_TRAJECTORY, demoLocale: 'nl' },
+  maxillofacialSurgery: { demos: MKA_DEMOS, steps: MKA_STEPS, trajectory: MKA_TRAJECTORY },
+  dermatology: { demos: DERMATOLOGY_DEMOS, steps: DERMATOLOGY_STEPS, trajectory: DERMATOLOGY_TRAJECTORY },
+  anaesthesia: { demos: ANAESTHESIA_DEMOS, steps: ANAESTHESIA_STEPS, trajectory: ANAESTHESIA_TRAJECTORY },
+  podiatry: { demos: PODIATRY_DEMOS, steps: PODIATRY_STEPS, trajectory: PODIATRY_TRAJECTORY },
+  urology: { demos: UROLOGY_DEMOS, steps: UROLOGY_STEPS, trajectory: UROLOGY_TRAJECTORY },
+  dietetics: { demos: DIETETICS_DEMOS, steps: DIETETICS_STEPS, trajectory: DIETETICS_TRAJECTORY },
+  cardiology: { demos: CARDIOLOGY_DEMOS, steps: CARDIOLOGY_STEPS, trajectory: CARDIOLOGY_TRAJECTORY },
+  neurology: { demos: NEUROLOGY_DEMOS, steps: NEUROLOGY_STEPS, trajectory: NEUROLOGY_TRAJECTORY },
+  pneumology: { demos: PNEUMOLOGY_DEMOS, steps: PNEUMOLOGY_STEPS, trajectory: PNEUMOLOGY_TRAJECTORY },
+  painClinic: { demos: PAIN_CLINIC_DEMOS, steps: PAIN_CLINIC_STEPS, trajectory: PAIN_CLINIC_TRAJECTORY },
+  rheumatology: { demos: RHEUMATOLOGY_DEMOS, steps: RHEUMATOLOGY_STEPS, trajectory: RHEUMATOLOGY_TRAJECTORY },
+  sportsMedicine: { demos: SPORTS_MEDICINE_DEMOS, steps: SPORTS_MEDICINE_STEPS, trajectory: SPORTS_MEDICINE_TRAJECTORY },
+  physiotherapy: { demos: KINESITHERAPY_DEMOS, steps: KINESITHERAPY_STEPS, trajectory: KINESITHERAPY_TRAJECTORY },
+  gastroenterology: { demos: GASTRO_DEMOS, steps: GASTRO_STEPS, trajectory: GASTRO_TRAJECTORY },
+  generalSurgery: { demos: GENERAL_SURGERY_DEMOS, steps: GENERAL_SURGERY_STEPS, trajectory: GENERAL_SURGERY_TRAJECTORY },
 };
 
 const reveal = {
@@ -658,7 +657,6 @@ function DemoStage({ entry, ui, variant }: { entry: ModuleEntry; ui: UiCopy; var
   const siteLocale: SiteLocale = locale === 'nl' || locale === 'fr' ? locale : 'en';
   const config = variant ? VARIANTS[variant] : null;
   const Demo = (config?.demos ?? DEMOS)[entry.key];
-  const demoLocale = config?.demoLocale;
   const trajectory = config?.trajectory[siteLocale](MODULES.indexOf(entry) + 1, MODULES.length);
 
   return (
@@ -684,10 +682,8 @@ function DemoStage({ entry, ui, variant }: { entry: ModuleEntry; ui: UiCopy; var
           </button>
         </span>
       </div>
-      <div className="min-h-[300px]" data-ui lang={demoLocale}>
-        {inView && (demoLocale && demoLocale !== siteLocale ? (
-          <NextIntlClientProvider locale={demoLocale}><Demo key={run} /></NextIntlClientProvider>
-        ) : <Demo key={run} />)}
+      <div className="min-h-[300px]" data-ui lang={siteLocale}>
+        {inView && <Demo key={run} />}
       </div>
       {trajectory && <p className="px-2 pt-4 text-center text-[12px] text-slate-500">{trajectory}</p>}
     </div>

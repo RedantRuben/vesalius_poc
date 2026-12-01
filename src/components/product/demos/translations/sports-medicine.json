@@ -1,0 +1,1150 @@
+{
+  "V. Septum": {
+    "en": "V. Septum",
+    "fr": "V. Septum"
+  },
+  "VS": {
+    "en": "VS",
+    "fr": "VS"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Gisteren bijna flauwgevallen met druk op de borst tijdens een beklimming met de fiets": {
+    "en": "Yesterday I almost fainted with pressure in my chest during a climb by bike",
+    "fr": "Hier, j'ai failli m'évanouir à cause d'une pression dans la poitrine lors d'une montée à vélo"
+  },
+  "Vandaag contact": {
+    "en": "Contact today",
+    "fr": "Contact aujourd’hui"
+  },
+  "K. Soleus": {
+    "en": "K. Soleus",
+    "fr": "K. Soleus"
+  },
+  "KS": {
+    "en": "KS",
+    "fr": "KS"
+  },
+  "Geleidelijke pijn in de achillespees rechts sinds 3 maanden, kan lopen, geen knal": {
+    "en": "Gradual pain in the right Achilles tendon for 3 months, can walk, no bang",
+    "fr": "Douleur progressive au tendon d'Achille droit depuis 3 mois, je peux marcher, pas de coup"
+  },
+  "Sportarts": {
+    "en": "Sports doctor",
+    "fr": "Médecin du sport"
+  },
+  "P. Plantaris": {
+    "en": "P. Plantaris",
+    "fr": "P. Plantaris"
+  },
+  "PP": {
+    "en": "PP",
+    "fr": "PP"
+  },
+  "Plotse knal achteraan de kuit tijdens padel, kan niet op de tenen staan": {
+    "en": "Sudden pop at the back of the calf during padel, unable to stand on toes",
+    "fr": "Pop soudain à l'arrière du mollet pendant le padel, impossible de se tenir sur la pointe des pieds"
+  },
+  "Orthopedie voet en enkel": {
+    "en": "Orthopedics foot and ankle",
+    "fr": "Orthopédie pied et cheville"
+  },
+  "Voorrang": {
+    "en": "Priority",
+    "fr": "Prioritaire"
+  },
+  "L. Lumbalis": {
+    "en": "L. Lumbalis",
+    "fr": "L. Lumbalis"
+  },
+  "LL": {
+    "en": "LL",
+    "fr": "LL"
+  },
+  "Lage rugpijn na tuinieren, sport niet": {
+    "en": "Lower back pain after gardening, no sports",
+    "fr": "Douleurs au bas du dos après avoir jardiné, pas de sport"
+  },
+  "Fysische geneeskunde": {
+    "en": "Physical medicine",
+    "fr": "Médecine physique"
+  },
+  "F. Fascia": {
+    "en": "F. Fascia",
+    "fr": "F. Fascia"
+  },
+  "FF": {
+    "en": "FF",
+    "fr": "FF"
+  },
+  "Hielpijn bij de eerste stappen 's ochtends, sinds 6 weken": {
+    "en": "Heel pain when taking the first steps in the morning, since 6 weeks",
+    "fr": "Douleur au talon lors des premiers pas le matin, depuis 6 semaines"
+  },
+  "B. Femoris": {
+    "en": "B. Femoris",
+    "fr": "B. Femoris"
+  },
+  "BF": {
+    "en": "BF",
+    "fr": "BF"
+  },
+  "Vraag over afspraak": {
+    "en": "Question about an appointment",
+    "fr": "Question concernant un rendez-vous"
+  },
+  "Bijna flauwgevallen met druk op de borst tijdens inspanning. Secretariaat neemt vandaag contact op: ECG en overleg met de sportcardioloog.": {
+    "en": "Almost fainted with pressure on chest during exertion. Secretariat will contact you today: ECG and consultation with the sports cardiologist.",
+    "fr": "Presque évanoui à cause d’une pression sur la poitrine pendant l’effort. Le secrétariat vous contactera aujourd'hui : ECG et consultation avec le cardiologue du sport."
+  },
+  "J. Sartorius": {
+    "en": "J. Sartorius",
+    "fr": "J. Sartorius"
+  },
+  "JS": {
+    "en": "JS",
+    "fr": "JS"
+  },
+  "Sportmedisch onderzoek · voetbal, ECG": {
+    "en": "Sports medical examination · football, ECG",
+    "fr": "Examen médical du sport · football, ECG"
+  },
+  "Dringend · bijna flauwgevallen bij inspanning, ECG": {
+    "en": "Urgent · almost fainted on exertion, ECG",
+    "fr": "Urgent · presque évanoui à l'effort, ECG"
+  },
+  "Nieuwe patiënt · hielpijn": {
+    "en": "New patient · heel pain",
+    "fr": "Nouveau patient · douleur au talon"
+  },
+  "Nieuwe patiënt · achillespees, echografie": {
+    "en": "New patient · Achilles tendon, ultrasound",
+    "fr": "Nouveau patient · Tendon d'Achille, échographie"
+  },
+  "Terugkeer naar sport · hamstring, week 4": {
+    "en": "Return to sport · hamstring, week 4",
+    "fr": "Reprise du sport · ischio-jambiers, semaine 4"
+  },
+  "S. Gastrocnemius": {
+    "en": "S. Gastrocnemius",
+    "fr": "S. Gastrocnemius"
+  },
+  "SG": {
+    "en": "SG",
+    "fr": "SG"
+  },
+  "Schokgolftherapie · sessie 2": {
+    "en": "Shockwave therapy · session 2",
+    "fr": "Thérapie par ondes de choc · séance 2"
+  },
+  "Welke sport doet u, en hoeveel trainde u per week de laatste twee maanden?": {
+    "en": "What sport do you do, and how much did you train per week in the last two months?",
+    "fr": "Quel sport pratiquez-vous et combien de temps vous êtes-vous entraîné par semaine au cours des deux derniers mois ?"
+  },
+  "Lopen, vier keer per week. In de zomer ben ik in zes weken van 30 naar 55 km per week gegaan, met intervallen en heuvels. Nu nog een kilometer of 25, met pijn.": {
+    "en": "Walking, four times a week. In the summer I went from 30 to 55 km per week in six weeks, with intervals and hills. Now another 25 kilometres or so, with pain.",
+    "fr": "Marcher, quatre fois par semaine. L'été, je faisais de 30 à 55 km par semaine en six semaines, avec des intervalles et des montées. Maintenant encore 25 kilomètres environ, avec douleur."
+  },
+  "Is er in die periode nog iets veranderd, zoals uw schoenen of de ondergrond?": {
+    "en": "Has anything changed during that period, such as your shoes or the surface?",
+    "fr": "Est-ce que quelque chose a changé pendant cette période, comme vos chaussures ou la surface ?"
+  },
+  "Nieuwe schoenen in juli, met minder hak.": {
+    "en": "New shoes in July, with less heel.",
+    "fr": "Nouvelles chaussures en juillet, avec moins de talon."
+  },
+  "Hoe lang is uw pees 's ochtends stijf, en hoeveel pijn heeft u op 10 bij het begin van het lopen?": {
+    "en": "How long is your tendon stiff in the morning, and how much pain out of 10 do you have when you start walking?",
+    "fr": "Combien de temps votre tendon est-il raide le matin et quelle est votre douleur sur 10 lorsque vous commencez à marcher ?"
+  },
+  "Een halfuur. Bij de start 6, na een paar kilometer 3.": {
+    "en": "Half an hour. At the start 6, after a few kilometres 3.",
+    "fr": "Une demi-heure. Au départ 6, après quelques kilomètres 3."
+  },
+  "Heeft u ooit een plotse knal gevoeld, of kon u niet meer op uw tenen staan?": {
+    "en": "Have you ever felt a sudden pop, or found yourself unable to stand on your toes?",
+    "fr": "Avez-vous déjà ressenti un bruit soudain ou vous êtes-vous retrouvé incapable de vous tenir sur la pointe des pieds ?"
+  },
+  "Overbelasting": {
+    "en": "Overload",
+    "fr": "Surcharge"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting concern",
+    "fr": "Motif"
+  },
+  "Pijn en stijfheid achillespees rechts, een paar cm boven de hiel. Verwezen door de huisarts.": {
+    "en": "Pain and stiffness in the right Achilles tendon, a few cm above the heel. Referred by the GP.",
+    "fr": "Douleur et raideur au tendon d'Achille droit, quelques cm au-dessus du talon. Référé par le médecin généraliste."
+  },
+  "Duur en ontstaan": {
+    "en": "Duration and origin",
+    "fr": "Durée et origine"
+  },
+  "Drie maanden, geleidelijk. Sinds eind september erger. Geen knal": {
+    "en": "Three months, gradually. Worse since the end of September. No bang",
+    "fr": "Trois mois, progressivement. Pire depuis fin septembre. Pas de coup"
+  },
+  "Sportanamnese": {
+    "en": "Sports history",
+    "fr": "Histoire du sport"
+  },
+  "Sport en niveau": {
+    "en": "Sport and level",
+    "fr": "Sport et niveau"
+  },
+  "Lopen, recreatief, loopclub, 4× per week": {
+    "en": "Running, recreational, running club, 4x per week",
+    "fr": "Course à pied, récréatif, club de course, 4x par semaine"
+  },
+  "Trainingsvolume": {
+    "en": "Training volume",
+    "fr": "Volume d'entraînement"
+  },
+  "Van 30 naar 55 km per week in 6 weken, nu ±25 km met pijn": {
+    "en": "From 30 to 55 km per week in 6 weeks, now ±25 km with pain",
+    "fr": "De 30 à 55 km par semaine en 6 semaines, maintenant ±25 km avec douleur"
+  },
+  "Recente wijzigingen": {
+    "en": "Recent changes",
+    "fr": "Modifications récentes"
+  },
+  "Intervallen en heuvels toegevoegd, nieuwe schoenen met drop 4 mm (was 10 mm)": {
+    "en": "Added intervals and hills, new shoes with 4mm drop (was 10mm)",
+    "fr": "Ajout d'intervalles et de collines, de nouvelles chaussures avec une chute de 4 mm (au lieu de 10 mm)"
+  },
+  "Doel": {
+    "en": "Goal",
+    "fr": "Objectif"
+  },
+  "Marathon van Rotterdam, april 2027": {
+    "en": "Rotterdam Marathon, April 2027",
+    "fr": "Marathon de Rotterdam, avril 2027"
+  },
+  "Aard van de pijn": {
+    "en": "Nature of the pain",
+    "fr": "Caractéristiques de la douleur"
+  },
+  "Ochtendstijfheid": {
+    "en": "Morning stiffness",
+    "fr": "Raideur matinale"
+  },
+  "30 minuten": {
+    "en": "30 minutes",
+    "fr": "30 minutes"
+  },
+  "Pijn (NRS)": {
+    "en": "Pain (NRS)",
+    "fr": "Douleur (EN)"
+  },
+  "Start lopen 6/10, na 2 km 3/10, de ochtend erna 6/10": {
+    "en": "Start running 6/10, after 2 km 3/10, the morning after 6/10",
+    "fr": "Commencez à courir le 6/10, après 2 km le 3/10, le matin après le 6/10"
+  },
+  "Erger bij": {
+    "en": "Worse with",
+    "fr": "Aggravée par"
+  },
+  "Start van het lopen, heuvels, intervallen, trappen op de werf": {
+    "en": "Start of running, hills, intervals, stairs on the yard",
+    "fr": "Début de course, côtes, intervalles, escaliers dans la cour"
+  },
+  "Beter bij": {
+    "en": "Better with",
+    "fr": "Soulagée par"
+  },
+  "Inwarmen, rust, ibuprofen": {
+    "en": "Warm up, rest, ibuprofen",
+    "fr": "Échauffement, repos, ibuprofène"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Knal, niet op de tenen staan": {
+    "en": "Bang, don't step on toes",
+    "fr": "Bang, ne marche pas sur les pieds"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Klachten bij inspanning (borst, hartkloppingen, flauwvallen)": {
+    "en": "Complaints during exertion (chest, palpitations, fainting)",
+    "fr": "Plaintes à l'effort (poitrine, palpitations, évanouissements)"
+  },
+  "Andere melding": {
+    "en": "Other message",
+    "fr": "Autre message"
+  },
+  "Kuitkrampen 's nachts na een lange duurloop, zonder zwelling (geen rode vlag)": {
+    "en": "Calf cramps at night after a long run, without swelling (not a red flag)",
+    "fr": "Crampes aux mollets la nuit après une longue course, sans gonflement (pas de signal d'alarme)"
+  },
+  "Medische achtergrond": {
+    "en": "Medical background",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Twee weken rust, ijs, stretching. Ibuprofen soms vóór het lopen. Geen kine": {
+    "en": "Two weeks of rest, ice, stretching. Ibuprofen sometimes before running. No kine",
+    "fr": "Deux semaines de repos, de glace, de stretching. Ibuprofène parfois avant de courir. Pas de vache"
+  },
+  "Eerdere blessures": {
+    "en": "Previous injuries",
+    "fr": "Blessures antérieures"
+  },
+  "Enkelverstuiking rechts, 2015, hersteld": {
+    "en": "Right ankle sprain, 2015, repaired",
+    "fr": "Entorse de la cheville droite, 2015, réparée"
+  },
+  "Beeldvorming elders": {
+    "en": "Imaging elsewhere",
+    "fr": "Imagerie réalisée ailleurs"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Allergieën / bloedverdunners": {
+    "en": "Allergies/blood thinners",
+    "fr": "Allergies/anticoagulants"
+  },
+  "Geen / nee": {
+    "en": "None / no",
+    "fr": "Aucun/non"
+  },
+  "Familie": {
+    "en": "Family history",
+    "fr": "Antécédents familiaux"
+  },
+  "Vader hypertensie. Geen plotse dood vóór 50": {
+    "en": "Father hypertension. No sudden death before 50",
+    "fr": "Père hypertension. Pas de mort subite avant 50 ans"
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Roken / alcohol": {
+    "en": "Smoking / alcohol",
+    "fr": "Tabac / alcool"
+  },
+  "Nooit / 3 à 4 glazen per week": {
+    "en": "Never / 3 to 4 glasses per week",
+    "fr": "Jamais / 3 à 4 verres par semaine"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Projectleider bouwbedrijf, half bureau, half werf": {
+    "en": "Project manager construction company, half agency, half site",
+    "fr": "Chef de projet entreprise de construction, moitié agence, moitié chantier"
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,84 m / 79 kg": {
+    "en": "1.84m / 79kg",
+    "fr": "1,84m / 79kg"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "42 jaar": {
+    "en": "42 years",
+    "fr": "42 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. Claes, huisarts": {
+    "en": "Referred by Dr Claes, GP",
+    "fr": "Adressé par le Dr Claes, médecin traitant"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "VISA-A": {
+    "en": "VISA-A",
+    "fr": "VISA-A"
+  },
+  "48 (0–100, hoger = beter)": {
+    "en": "48 (0–100, higher = better)",
+    "fr": "48 (0-100, plus élevé = meilleur)"
+  },
+  "Acuut letsel": {
+    "en": "Acute injury",
+    "fr": "Blessure aiguë"
+  },
+  "Enkelverstuiking rechts tijdens een voetbalmatch, gisteren": {
+    "en": "Right ankle sprain during a football match yesterday",
+    "fr": "Entorse de la cheville droite hier lors d'un match de football"
+  },
+  "Voetbal, provinciaal, 3× per week": {
+    "en": "Football, provincial, 3x a week",
+    "fr": "Football, provincial, 3x par semaine"
+  },
+  "Mechanisme": {
+    "en": "Mechanism",
+    "fr": "Mécanisme"
+  },
+  "Hoe": {
+    "en": "How",
+    "fr": "Comment"
+  },
+  "Voet naar binnen omgeslagen bij een sprong": {
+    "en": "Foot turned inwards during a jump",
+    "fr": "Pied tourné vers l'intérieur lors d'un saut"
+  },
+  "Doorstappen / zwelling binnen het uur": {
+    "en": "Stepping/swelling within the hour",
+    "fr": "Marche/gonflement dans l'heure"
+  },
+  "Nee / ja": {
+    "en": "No/yes",
+    "fr": "Non/oui"
+  },
+  "Eerdere verstuikingen": {
+    "en": "Previous sprains",
+    "fr": "Entorses antérieures"
+  },
+  "Twee keer dezelfde enkel": {
+    "en": "The same ankle twice",
+    "fr": "La même cheville deux fois"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Magazijnier / 29 jaar": {
+    "en": "Warehouseman / 29 years old",
+    "fr": "Manutentionnaire / 29 ans"
+  },
+  "Sportkeuring": {
+    "en": "Sports inspection",
+    "fr": "Inspection sportive"
+  },
+  "Sportmedisch onderzoek voor de voetbalclub": {
+    "en": "Sports medical research for the football club",
+    "fr": "Recherche médicale sportive pour le club de football"
+  },
+  "Voetbal, U18, 4× per week": {
+    "en": "Football, U18, 4x per week",
+    "fr": "Football, U18, 4x par semaine"
+  },
+  "Cardiovasculair": {
+    "en": "Cardiovascular",
+    "fr": "Cardiovasculaire"
+  },
+  "Klachten bij inspanning": {
+    "en": "Complaints during exertion",
+    "fr": "Plaintes pendant l'effort"
+  },
+  "Plotse dood in de familie vóór 50": {
+    "en": "Sudden death in the family before 50",
+    "fr": "Mort subite dans la famille avant 50 ans"
+  },
+  "Groeipijn knie (Osgood-Schlatter), 2023": {
+    "en": "Knee Growing Pains (Osgood-Schlatter), 2023",
+    "fr": "Douleurs de croissance au genou (Osgood-Schlatter), 2023"
+  },
+  "17 jaar": {
+    "en": "17 years",
+    "fr": "17 ans"
+  },
+  "Hallo, ik heb al een tijd last van mijn achillespees en mijn huisarts stuurt me naar de sportarts. Kan ik een afspraak maken?": {
+    "en": "Hello, I have been suffering from my Achilles tendon for some time and my GP is sending me to the sports doctor. Can I make an appointment?",
+    "fr": "Bonjour, je souffre depuis quelques temps de mon tendon d'Achille et mon médecin généraliste m'envoie chez le médecin du sport. Puis-je prendre rendez-vous ?"
+  },
+  "Vervelend om te horen. Is de pijn geleidelijk gekomen, of voelde u plots een knal achteraan uw been? En kunt u op uw tenen staan?": {
+    "en": "Annoying to hear. Did the pain come on gradually, or did you suddenly feel a pop at the back of your leg? And can you stand on your toes?",
+    "fr": "Ennuyeux à entendre. La douleur est-elle apparue progressivement ou avez-vous soudainement ressenti un claquement à l'arrière de votre jambe ? Et peux-tu te tenir sur la pointe des pieds ?"
+  },
+  "Geleidelijk. Op mijn tenen staan lukt, maar rechts doet het pijn.": {
+    "en": "Gradually. I can stand on my toes, but it hurts on my right side.",
+    "fr": "Petit à petit. Je peux me tenir sur la pointe des pieds, mais j'ai mal au côté droit."
+  },
+  "Heeft u bij inspanning ooit pijn of druk op de borst gehad, hartkloppingen, of bent u bijna flauwgevallen?": {
+    "en": "Have you ever had chest pain or pressure, palpitations, or almost fainted when exercising?",
+    "fr": "Avez-vous déjà ressenti des douleurs ou une pression dans la poitrine, des palpitations ou avez-vous failli vous évanouir pendant l'exercice ?"
+  },
+  "Nee, nooit.": {
+    "en": "No, never.",
+    "fr": "Non, jamais."
+  },
+  "Dank u. Ik plan u in bij de sportarts, in een langere afspraak zodat er tijd is voor een echografie. U krijgt een vragenlijst om uw bezoek voor te bereiden.": {
+    "en": "Thank you. I will schedule you with the sports doctor for a longer appointment so that there is time for an ultrasound. You will receive a questionnaire to prepare your visit.",
+    "fr": "Merci. Je vous fixerai un rendez-vous plus long avec le médecin du sport afin d'avoir le temps de faire une échographie. Vous recevrez un questionnaire pour préparer votre visite."
+  },
+  "Afspraak ingepland bij de sportarts, lang blok met echo: geleidelijke achillespeespijn, geen knal, geen rode vlaggen": {
+    "en": "Appointment scheduled with the sports doctor, long block with ultrasound: gradual Achilles tendon pain, no bangs, no red flags",
+    "fr": "Rendez-vous prévu chez le médecin du sport, bloc long avec échographie : douleur au tendon d'Achille progressive, pas de frange, pas de signal d'alarme"
+  },
+  "Ik knijp even in uw pees, van onder naar boven. Zeg maar waar het het meest pijn doet.": {
+    "en": "I will squeeze your tendon from bottom to top. Just tell me where it hurts the most.",
+    "fr": "Je vais serrer ton tendon de bas en haut. Dis-moi juste où ça fait le plus mal."
+  },
+  "Daar, een paar centimeter boven de hiel. Dat knobbeltje voel ik 's ochtends ook.": {
+    "en": "There, a few inches above the heel. I also feel that lump in the morning.",
+    "fr": "Là, quelques centimètres au-dessus du talon. Je ressens aussi cette bosse le matin."
+  },
+  "Ga nu op uw rechterbeen staan en kom zo vaak mogelijk op de tenen. Ik tel mee.": {
+    "en": "Now stand on your right leg and come up on your toes as often as possible. I'm counting.",
+    "fr": "Maintenant, placez-vous sur votre jambe droite et montez sur la pointe des pieds aussi souvent que possible. Je compte."
+  },
+  "… veertien. Dan brandt het.": {
+    "en": "…fourteen. Then it burns.",
+    "fr": "… quatorze. Puis ça brûle."
+  },
+  "Links haalde u er achtentwintig, zonder pijn. Dan kijken we nu met de echo.": {
+    "en": "You achieved twenty-eight on the left, without pain. Then we will now look with the ultrasound.",
+    "fr": "Vous avez atteint le vingt-huit à gauche, sans douleur. Ensuite, nous allons maintenant regarder avec l'échographie."
+  },
+  "Recreatieve loper, loopclub, 4× per week. Opbouw van 30 naar 55 km per week in 6 weken, met intervallen en heuvels. Nieuwe schoenen met lagere drop (4 mm, was 10 mm). Doel: marathon van Rotterdam, april 2027. Nu ±25 km per week met pijn.": {
+    "en": "Recreational runner, running club, 4x per week. Build up from 30 to 55 km per week in 6 weeks, with intervals and hills. New shoes with lower drop (4 mm, was 10 mm). Goal: Rotterdam marathon, April 2027. Now ±25 km per week with pain.",
+    "fr": "Coureur récréatif, club de course à pied, 4x par semaine. Construisez de 30 à 55 km par semaine en 6 semaines, avec des intervalles et des montées. Nouvelles chaussures avec une chute inférieure (4 mm, auparavant 10 mm). Objectif : marathon de Rotterdam, avril 2027. Maintenant ±25 km par semaine avec douleur."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Geleidelijke pijn en stijfheid achillespees rechts sinds drie maanden, sinds eind september erger, kort na een kuur ciprofloxacine. Ochtendstijfheid 30 minuten. NRS 6/10 bij de start, 3/10 na inwarmen, 6/10 de ochtend erna. Geen knal. Ibuprofen soms vóór het lopen. Geen klachten bij inspanning die op het hart wijzen. Geen bloedverdunners.": {
+    "en": "Gradual pain and stiffness in the right Achilles tendon for three months, worse since the end of September, shortly after a course of ciprofloxacin. Morning stiffness 30 minutes. NRS 6/10 at the start, 3/10 after warming up, 6/10 the morning after. No bang. Ibuprofen sometimes before running. No complaints during exertion that indicate the heart. No blood thinners.",
+    "fr": "Douleur et raideur progressives au tendon d'Achille droit depuis trois mois, aggravées depuis fin septembre, peu après une cure de ciprofloxacine. Raideur matinale 30 minutes. NRS 6/10 au départ, 3/10 après l'échauffement, 6/10 le lendemain matin. Pas de coup. Ibuprofène parfois avant de courir. Aucune plainte à l'effort qui indique le cœur. Pas d'anticoagulants."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Normaal gangpatroon. Spoelvormige, drukpijnlijke verdikking achillespees rechts, 3 tot 5 cm boven de insertie. Arc sign en Royal London Hospital test positief. Insertie niet drukpijnlijk. Thompson negatief beiderzijds. Knie-tot-muur rechts 9 cm, links 11 cm. Kuiten soepel, geen zwelling.": {
+    "en": "Normal gait. Spindle-shaped, painful thickening of the Achilles tendon on the right, 3 to 5 cm above the insertion. Arc sign and Royal London Hospital tests positive. Insertion is not painful when pressed. Thompson negative bilaterally. Knee-to-wall right 9 cm, left 11 cm. Calves supple, no swelling.",
+    "fr": "Démarche normale. Épaississement fusiforme et douloureux du tendon d'Achille à droite, 3 à 5 cm au-dessus de l'insertion. Signe Arc et test du Royal London Hospital positif. L'insertion n'est pas douloureuse lorsqu'on appuie dessus. Thompson négatif bilatéralement. Genou au mur droit 9 cm, gauche 11 cm. Mollets souples, pas de gonflement."
+  },
+  "Functionele testen": {
+    "en": "Functional testing",
+    "fr": "Tests fonctionnels"
+  },
+  "Single-leg heel raise: rechts 14 met pijn 5/10, links 28 zonder pijn (verschil 50%). Hinken 10×: rechts pijn 4/10, links pijnvrij.": {
+    "en": "Single-leg heel raise: right 14 with pain 5/10, left 28 without pain (difference 50%). Limping 10×: right pain 4/10, left pain free.",
+    "fr": "Talonnage sur une jambe : droite 14 avec douleur 5/10, gauche 28 sans douleur (différence 50 %). Boiterie 10× : douleur droite 4/10, gauche sans douleur."
+  },
+  "Echografie": {
+    "en": "Ultrasound",
+    "fr": "Échographie"
+  },
+  "Achillespees rechts verdikt in het midportion, AP-diameter 8,9 mm (links 5,4 mm). Hypo-echogene zone over 2 cm, neovascularisatie op power Doppler. Geen partiële ruptuur. Insertie en bursa normaal.": {
+    "en": "Right Achilles tendon thickened in the midportion, AP diameter 8.9 mm (left 5.4 mm). Hypoechogenic zone over 2 cm, neovascularization on power Doppler. No partial rupture. Insertion and bursa normal.",
+    "fr": "Tendon d'Achille droit épaissi dans la partie médiane, diamètre AP 8,9 mm (gauche 5,4 mm). Zone hypoéchogène sur 2 cm, néovascularisation au Doppler puissance. Pas de rupture partielle. Insertion et bourse normales."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "Midportion achillestendinopathie rechts bij overbelasting. Recente fluorochinolonkuur als bijkomende risicofactor.": {
+    "en": "Midportion Achilles tendinopathy on the right due to overload. Recent fluoroquinolone treatment as an additional risk factor.",
+    "fr": "Tendinopathie d'Achille de la partie médiane à droite en raison d'une surcharge. Traitement récent aux fluoroquinolones comme facteur de risque supplémentaire."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Oefentherapie via kine: kuitversterking met zware, trage herhalingen, 3× per week, 12 weken. Blijven lopen binnen pijngrens 3/10, de ochtend erna niet stijver. Geen intervallen of heuvels. Tijdelijk schoenen met drop 8 à 10 mm. Geen ibuprofen vóór het lopen. Fluorochinolonen vermijden. Geen corticoïdinfiltratie. Beslissing marathonplan in week 12. Bij onvoldoende verbetering: schokgolftherapie. Vangnet: dringend contact bij een plotse knal of als hij niet meer op de tenen kan staan. Opvolging met VISA-A.": {
+    "en": "Exercise therapy via physiotherapy: calf strengthening with heavy, slow repetitions, 3x per week, 12 weeks. Continue walking within the pain threshold of 3/10, not stiffer the morning after. No intervals or hills. Temporary shoes with drop 8 to 10 mm. No ibuprofen before running. Avoid fluoroquinolones. No corticoid infiltration. Decision on marathon plan in week 12. If there is insufficient improvement: shock wave therapy. Safety net: urgent contact in the event of a sudden bang or if he can no longer stand on his toes. Follow up with VISA-A.",
+    "fr": "Thérapie par l'exercice par physiothérapie : renforcement des mollets avec des répétitions lourdes et lentes, 3 fois par semaine, 12 semaines. Continuez à marcher dans le seuil de douleur de 3/10, pas plus raide le lendemain matin. Pas d'intervalles ni de collines. Chaussures provisoires avec chute de 8 à 10 mm. Pas d'ibuprofène avant de courir. Évitez les fluoroquinolones. Pas d'infiltration corticoïde. Décision sur le plan marathon à la semaine 12. Si l'amélioration est insuffisante : thérapie par ondes de choc. Filet de sécurité : contact urgent en cas de choc soudain ou s'il ne peut plus se tenir sur la pointe des pieds. Faites un suivi avec VISA-A."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Sportgeneeskunde, voor het patiëntendossier": {
+    "en": "Sports medicine template, for the patient file",
+    "fr": "Modèle de médecine du sport, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de huisarts": {
+    "en": "Letter to the GP",
+    "fr": "Lettre au médecin traitant"
+  },
+  "Bevindingen, diagnose en beleid voor de verwijzer": {
+    "en": "Findings, diagnosis and plan for the referrer",
+    "fr": "Constatations, diagnostic et conduite à tenir pour le correspondant"
+  },
+  "Voorschrift kinesitherapie": {
+    "en": "Physiotherapy prescription",
+    "fr": "Prescription de physiothérapie"
+  },
+  "Oefentherapie, kuitversterking met zware, trage herhalingen": {
+    "en": "Exercise therapy, calf strengthening with heavy, slow repetitions",
+    "fr": "Thérapie par l'exercice, renforcement des mollets avec des répétitions lourdes et lentes"
+  },
+  "Belastingsschema voor de patiënt": {
+    "en": "Patient load schedule",
+    "fr": "Calendrier de charge des patients"
+  },
+  "Pijngrens, opbouw lopen, oefeningen en wanneer dringend contact": {
+    "en": "Pain threshold, walking structure, exercises and when urgent contact",
+    "fr": "Seuil de douleur, structure de marche, exercices et en cas de contact urgent"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Attest voor de club": {
+    "en": "Certificate for the club",
+    "fr": "Certificat pour le club"
+  },
+  "Aangepaste training, geen wedstrijden tot herevaluatie": {
+    "en": "Adjusted training, no competitions until reevaluation",
+    "fr": "Entraînement adapté, pas de compétitions jusqu'à réévaluation"
+  },
+  "Geachte collega, ik zag uw patiënt de heer Soleus voor pijn in de achillespees rechts sinds drie maanden, na een snelle opbouw van zijn looptraining. De echografie toont een midportion achillestendinopathie zonder partiële ruptuur. We starten oefentherapie met belastingsmanagement en herevalueren in week 12.": {
+    "en": "Dear colleague, I saw your patient Mr. Soleus for pain in the right Achilles tendon for three months, after a rapid increase in his walking training. The ultrasound shows a midportion Achilles tendinopathy without partial rupture. We start exercise therapy with load management and reevaluate in week 12.",
+    "fr": "Cher collègue, j'ai vu votre patient M. Soleus pour des douleurs au tendon d'Achille droit depuis trois mois, après une augmentation rapide de son entraînement à la marche. L'échographie montre une tendinopathie d'Achille médiane sans rupture partielle. Nous commençons la thérapie par l'exercice avec la gestion de la charge et réévaluons à la semaine 12."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënt Koen Soleus, geboren op 8 mei 1984, die ik recent op de raadpleging sportgeneeskunde zag.": {
+    "en": "I am writing to you about your patient Koen Soleus, born on May 8, 1984, whom I recently saw at the sports medicine consultation.",
+    "fr": "Je vous écris au sujet de votre patient Koen Soleus, né le 8 mai 1984, que j'ai vu récemment à la consultation de médecine du sport."
+  },
+  "REDEN VOOR CONTACT Verwezen wegens pijn in de achillespees rechts sinds drie maanden. Recreatieve loper in voorbereiding op een marathon.": {
+    "en": "REASON FOR CONTACT Referred for pain in the right Achilles tendon for three months. Recreational runner preparing for a marathon.",
+    "fr": "MOTIF DE CONTACT Référé pour douleur au tendon d'Achille droit depuis trois mois. Coureur récréatif se préparant pour un marathon."
+  },
+  "ANAMNESE Geleidelijk ontstane pijn en stijfheid boven de rechterhiel, na een opbouw van 30 naar 55 km per week in zes weken, met intervallen en heuveltraining, en een wissel naar loopschoenen met een lagere drop. Ochtendstijfheid van 30 minuten. Pijn 6 op 10 bij de start van het lopen, warmt in, opnieuw 6 op 10 na het lopen en de ochtend erna. Sinds eind september duidelijk erger, kort na een behandeling met ciprofloxacine voor een prostaatontsteking. Geen knal, geen trauma. Neemt soms ibuprofen vóór het lopen. Hooikoorts, behandeld met cetirizine. Geen klachten op de borst, geen hartkloppingen of flauwvallen bij inspanning. Geen allergieën, geen bloedverdunners.": {
+    "en": "HISTORY Gradually developing pain and stiffness above the right heel, after increasing from 30 to 55 km per week over six weeks, with intervals and hill training, and a change to running shoes with a lower drop. Morning stiffness of 30 minutes. Pain 6 out of 10 at the start of walking, warms up, again 6 out of 10 after walking and the morning after. Clearly worse since the end of September, shortly after treatment with ciprofloxacin for a prostate infection. No bang, no trauma. Sometimes takes ibuprofen before running. Hay fever, treated with cetirizine. No chest complaints, no palpitations or fainting on exertion. No allergies, no blood thinners.",
+    "fr": "ANAMNÈSE Développement progressif de douleurs et de raideurs au-dessus du talon droit, après une augmentation de 30 à 55 km par semaine pendant six semaines, avec des intervalles et un entraînement en côte, et un changement pour des chaussures de course avec un dénivelé plus faible. Raideur matinale de 30 minutes. Douleur 6 sur 10 en début de marche, échauffement, encore 6 sur 10 après la marche et le lendemain matin. Clairement pire depuis fin septembre, peu après un traitement à la ciprofloxacine pour une infection de la prostate. Pas de coup, pas de traumatisme. Prend parfois de l'ibuprofène avant de courir. Rhume des foins, traité à la cétirizine. Pas de plaintes thoraciques, pas de palpitations ni d'évanouissement à l'effort. Pas d'allergies, pas d'anticoagulants."
+  },
+  "KLINISCH ONDERZOEK Spoelvormige, drukpijnlijke verdikking van de achillespees rechts, 3 tot 5 cm boven de insertie. Arc sign en Royal London Hospital test positief. Aanhechting niet drukpijnlijk. Thompson-test negatief, pees intact. Single-leg heel raise test: rechts 14 herhalingen met pijn, links 28 zonder pijn. Dorsiflexie enkel rechts licht beperkt.": {
+    "en": "CLINICAL EXAMINATION Fusiform, painful thickening of the Achilles tendon on the right, 3 to 5 cm above the insertion. Arc sign and Royal London Hospital tests positive. Attachment not painful when pressed. Thompson test negative, tendon intact. Single-leg heel raise test: right 14 repetitions with pain, left 28 without pain. Dorsiflexion of the right ankle slightly limited.",
+    "fr": "EXAMEN CLINIQUE Épaississement fusiforme et douloureux du tendon d'Achille à droite, 3 à 5 cm au-dessus de l'insertion. Signe Arc et test du Royal London Hospital positif. Attache non douloureuse lorsqu'on appuie dessus. Test de Thompson négatif, tendon intact. Test d'élévation du talon sur une jambe : 14 répétitions à droite avec douleur, 28 à gauche sans douleur. Dorsiflexion de la cheville droite légèrement limitée."
+  },
+  "AANVULLENDE ONDERZOEKEN Echografie: verdikte achillespees rechts in het midportion (AP-diameter 8,9 mm, links 5,4 mm), hypo-echogene zone over 2 cm met neovascularisatie. Geen partiële ruptuur, insertie en bursa normaal.": {
+    "en": "FURTHER INVESTIGATIONS Ultrasound: thickened Achilles tendon in the right midportion (AP diameter 8.9 mm, left 5.4 mm), hypoechogenic zone over 2 cm with neovascularization. No partial rupture, insertion and bursa normal.",
+    "fr": "EXAMENS COMPLÉMENTAIRES Echographie : épaississement du tendon d'Achille en partie médiane droite (diamètre AP 8,9 mm, gauche 5,4 mm), zone hypoéchogène sur 2 cm avec néovascularisation. Pas de rupture partielle, insertion et bourse normale."
+  },
+  "DIAGNOSE Midportion achillestendinopathie rechts, bij overbelasting. Recente fluorochinolonkuur als bijkomende risicofactor.": {
+    "en": "DIAGNOSIS Midportion Achilles tendinopathy on the right, due to overload. Recent fluoroquinolone treatment as an additional risk factor.",
+    "fr": "DIAGNOSTIC Tendinopathie d'Achille médiane à droite, due à une surcharge. Traitement récent aux fluoroquinolones comme facteur de risque supplémentaire."
+  },
+  "BELEID We starten oefentherapie bij de kinesitherapeut met kuitversterking volgens zware, trage herhalingen, drie keer per week gedurende twaalf weken. Koen blijft lopen binnen een pijngrens van 3 op 10, zonder intervallen of heuvels, en bouwt op volgens een belastingsschema. Hij schakelt tijdelijk terug naar schoenen met een hogere drop en neemt geen ibuprofen meer vóór het lopen. Graag vermijden we fluorochinolonen in de toekomst. Corticoïdinfiltraties zijn niet aangewezen. Herevaluatie in week 12, waar we ook het marathonplan bespreken. Bij onvoldoende verbetering komt schokgolftherapie in aanmerking. Hij weet dat hij dringend contact opneemt bij een plotse knal achteraan de kuit of als hij niet meer op zijn tenen kan staan.": {
+    "en": "PLAN We start exercise therapy with the physiotherapist with calf strengthening using heavy, slow repetitions, three times a week for twelve weeks. Koen continues to walk within a pain threshold of 3 out of 10, without intervals or hills, and builds up according to a loading schedule. He temporarily switches back to shoes with a higher drop and no longer takes ibuprofen before running. We would like to avoid fluoroquinolones in the future. Corticoid infiltrations are not indicated. Reevaluation in week 12, where we also discuss the marathon plan. If there is insufficient improvement, shock wave therapy may be considered. He knows that he should contact us urgently if there is a sudden bang in the back of the calf or if he can no longer stand on his toes.",
+    "fr": "CONDUITE À TENIR Nous commençons la thérapie par les exercices avec le physiothérapeute avec un renforcement des mollets à répétitions lourdes et lentes, trois fois par semaine pendant douze semaines. Koen continue de marcher avec un seuil de douleur de 3 sur 10, sans intervalles ni collines, et progresse selon un programme de charge. Il revient temporairement à des chaussures avec un drop plus élevé et ne prend plus d'ibuprofène avant de courir. Nous aimerions éviter les fluoroquinolones à l’avenir. Les infiltrations de corticoïdes ne sont pas indiquées. Réévaluation en semaine 12, où nous discutons également du plan marathon. Si l’amélioration est insuffisante, une thérapie par ondes de choc peut être envisagée. Il sait qu'il doit nous contacter en urgence en cas de coup soudain à l'arrière du mollet ou s'il ne peut plus se tenir sur la pointe des pieds."
+  },
+  "Met vriendelijke groeten, Dr. Andreas Vesalius, sportarts": {
+    "en": "Kind regards, Dr. Andreas Vesalius, sports doctor",
+    "fr": "Cordialement, Dr Andreas Vesalius, médecin du sport"
+  },
+  "D. Peroneus": {
+    "en": "D. Peroneus",
+    "fr": "D. Peroneus"
+  },
+  "Enkelverstuiking · week 2": {
+    "en": "Ankle sprain · week 2",
+    "fr": "Entorse de la cheville · semaine 2"
+  },
+  "Achillespees, oefentherapie · week 6 · VISA-A ingevuld": {
+    "en": "Achilles tendon, exercise therapy · week 6 · VISA-A completed",
+    "fr": "Tendon d'Achille, thérapie par l'exercice · semaine 6 · VISA-A terminé"
+  },
+  "Schokgolftherapie · na sessie 1": {
+    "en": "Shockwave therapy · after session 1",
+    "fr": "Thérapie par ondes de choc · après la séance 1"
+  },
+  "Hamstringletsel · week 4": {
+    "en": "Hamstring injury · week 4",
+    "fr": "Blessure aux ischio-jambiers · semaine 4"
+  },
+  "Meldt een warme, gezwollen en pijnlijke kuit, twee weken na een enkelverstuiking in een brace. Neem vandaag contact op.": {
+    "en": "Reports a warm, swollen and painful calf two weeks after an ankle sprain in a brace. Get in touch today.",
+    "fr": "Signale un mollet chaud, gonflé et douloureux deux semaines après une entorse de la cheville dans un corset. Contactez-nous dès aujourd'hui."
+  },
+  "Hoe lang is uw pees 's ochtends nog stijf?": {
+    "en": "How long is your tendon still stiff in the morning?",
+    "fr": "Combien de temps votre tendon reste-t-il raide le matin ?"
+  },
+  "Na een kwartier is het weg. Vroeger was dat een halfuur.": {
+    "en": "After fifteen minutes it is gone. Previously it was half an hour.",
+    "fr": "Au bout d'un quart d'heure, c'est parti. Auparavant, c'était une demi-heure."
+  },
+  "Lukte het om uw kuitoefeningen te doen, en hoe voelde de pees na uw langste loop deze week?": {
+    "en": "Did you manage to do your calf exercises, and how did the tendon feel after your longest run this week?",
+    "fr": "Avez-vous réussi à faire vos exercices pour les mollets et quelle a été la sensation du tendon après votre plus longue course de cette semaine ?"
+  },
+  "Drie keer per week, zoals afgesproken. Zondag tien kilometer rustig, pijn 2 op 10, en de ochtend erna niet stijver.": {
+    "en": "Three times a week, as agreed. Sunday ten kilometres easy, pain 2 out of 10, and not stiffer the morning after.",
+    "fr": "Trois fois par semaine, comme convenu. Dimanche dix kilomètres faciles, douleur 2 sur 10, et pas plus raide le lendemain matin."
+  },
+  "Fijn om te horen. Heeft u een plotse knal gevoeld, of kon u niet meer op uw tenen staan?": {
+    "en": "Nice to hear. Did you feel a sudden pop, or were you unable to stand on your toes?",
+    "fr": "C'est agréable à entendre. Avez-vous ressenti un bruit soudain ou étiez-vous incapable de vous tenir sur la pointe des pieds ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tel."
+  },
+  "VISA-A (0 tot 100, hoger = beter)": {
+    "en": "VISA-A (0 to 100, higher = better)",
+    "fr": "VISA-A (0 à 100, plus élevé = meilleur)"
+  },
+  "NRS pijn na het lopen (0 tot 10, lager = beter)": {
+    "en": "NRS pain after walking (0 to 10, lower = better)",
+    "fr": "Douleur NRS après la marche (0 à 10, plus faible = meilleure)"
+  },
+  "15 minuten": {
+    "en": "15 minutes",
+    "fr": "15 minutes"
+  },
+  "Kilometers per week": {
+    "en": "Kilometres per week",
+    "fr": "Kilomètres par semaine"
+  },
+  "±25, met pijn": {
+    "en": "±25, with pain",
+    "fr": "±25, avec douleur"
+  },
+  "20, binnen de pijngrens": {
+    "en": "20, within the pain threshold",
+    "fr": "20, dans le seuil de douleur"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "Trappen op de werf pijnlijk": {
+    "en": "Stairs on the construction site painful",
+    "fr": "Escaliers sur le chantier douloureux"
+  },
+  "Zonder klachten": {
+    "en": "Without complaints",
+    "fr": "Sans plaintes"
+  },
+  "Sportdoel": {
+    "en": "Sports goal",
+    "fr": "Objectif sportif"
+  },
+  "Marathon onzeker": {
+    "en": "Marathon uncertain",
+    "fr": "Marathon incertain"
+  },
+  "Beslissing in week 12": {
+    "en": "Decision in week 12",
+    "fr": "Décision en semaine 12"
+  },
+  "Oefentherapie + belastingsmanagement (Koen)": {
+    "en": "Exercise therapy + load management (Koen)",
+    "fr": "Thérapie par l'exercice + gestion de la charge (Koen)"
+  },
+  "Week 2": {
+    "en": "Week 2",
+    "fr": "Semaine 2"
+  },
+  "Start belastingsschema": {
+    "en": "Start tax schedule",
+    "fr": "Début du barème d'imposition"
+  },
+  "Pijn tijdens en na het lopen, ochtendstijfheid, oefeningen gedaan, kilometers, rode vlaggen": {
+    "en": "Pain during and after running, morning stiffness, exercises done, miles, red flags",
+    "fr": "Douleur pendant et après la course, raideur matinale, exercices effectués, kilomètres, signaux d'alarme"
+  },
+  "Week 6": {
+    "en": "Week 6",
+    "fr": "Semaine 6"
+  },
+  "Opvolging achillespees": {
+    "en": "Achilles tendon follow-up",
+    "fr": "Suivi du tendon d'Achille"
+  },
+  "VISA-A, NRS, ochtendstijfheid, kilometers, kine, slaap, werk, open vragen, rode vlaggen": {
+    "en": "VISA-A, NRS, morning stiffness, kilometres, physiotherapy, sleep, work, open questions, red flags",
+    "fr": "VISA-A, NRS, raideur matinale, kilomètres, physiothérapie, sommeil, travail, questions ouvertes, drapeaux rouges"
+  },
+  "Week 12 en maand 6": {
+    "en": "Week 12 and month 6",
+    "fr": "Semaine 12 et mois 6"
+  },
+  "Terugkeer naar sport + welzijn": {
+    "en": "Return to sport + well-being",
+    "fr": "Reprise du sport + bien-être"
+  },
+  "VISA-A, sportniveau vergeleken met vóór de blessure, wedstrijdplan, EQ-5D-5L, PREM (maand 6)": {
+    "en": "VISA-A, sport level compared to before injury, competition plan, EQ-5D-5L, PREM (month 6)",
+    "fr": "VISA-A, niveau sportif par rapport à avant blessure, plan de compétition, EQ-5D-5L, PREM (mois 6)"
+  },
+  "Schokgolftherapie": {
+    "en": "Shockwave therapy",
+    "fr": "Thérapie par ondes de choc"
+  },
+  "Na sessie 1": {
+    "en": "After session 1",
+    "fr": "Après la séance 1"
+  },
+  "Controle na schokgolf": {
+    "en": "Check after shock wave",
+    "fr": "Vérifier après l'onde de choc"
+  },
+  "Pijn tijdens en na de sessie, zwelling, blauwe plek": {
+    "en": "Pain during and after the session, swelling, bruising",
+    "fr": "Douleur pendant et après la séance, gonflement, ecchymose"
+  },
+  "Week 12 na de laatste sessie": {
+    "en": "Week 12 after the last session",
+    "fr": "Semaine 12 après la dernière séance"
+  },
+  "Effect schokgolf": {
+    "en": "Shockwave effect",
+    "fr": "Effet d'onde de choc"
+  },
+  "VISA-A, NRS, kilometers": {
+    "en": "VISA-A, NRS, kilometres",
+    "fr": "VISA-A, NRS, kilomètres"
+  },
+  "Enkelverstuiking": {
+    "en": "Ankle sprain",
+    "fr": "Entorse de cheville"
+  },
+  "Controle enkel": {
+    "en": "Control ankle",
+    "fr": "Cheville de contrôle"
+  },
+  "Zwelling, belasten, brace, pijn of zwelling in de kuit": {
+    "en": "Swelling, straining, brace, pain or swelling in the calf",
+    "fr": "Gonflement, effort, attelle, douleur ou gonflement du mollet"
+  },
+  "Week 6 en maand 3": {
+    "en": "Week 6 and month 3",
+    "fr": "Semaine 6 et mois 3"
+  },
+  "Terugkeer naar sport": {
+    "en": "Return to sports",
+    "fr": "Retour au sport"
+  },
+  "CAIT, doorzakken, sportniveau, open vragen": {
+    "en": "CAIT, sagging, sports level, open questions",
+    "fr": "CAIT, relâchement, niveau sportif, questions ouvertes"
+  },
+  "De opvolging volgt de behandeling die de arts kiest, met op vaste momenten dezelfde gevalideerde vragenlijst. Kiest hij later voor schokgolftherapie, dan schakelt de opvolging mee. Elk letsel heeft zijn eigen standaard.": {
+    "en": "The follow-up follows the treatment chosen by the doctor, with the same validated questionnaire at fixed times. If he later opts for shock wave therapy, the follow-up will follow suit. Every injury has its own standard.",
+    "fr": "Le suivi suit le traitement choisi par le médecin, avec le même questionnaire validé à heures fixes. S’il opte par la suite pour une thérapie par ondes de choc, le suivi suivra. Chaque blessure a sa propre norme."
+  },
+  "Elke vragenlijst gaat opnieuw de rode vlaggen na.": {
+    "en": "Every questionnaire checks for red flags again.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte."
+  },
+  "De ochtenden zijn veel beter. Ik had nooit gedacht dat ik mocht blijven lopen, maar met die pijngrens weet ik eindelijk wanneer ik moet stoppen.": {
+    "en": "Mornings are much better. I never thought I could keep walking, but with that pain threshold I finally know when to stop.",
+    "fr": "Les matins sont bien meilleurs. Je n'aurais jamais cru pouvoir continuer à marcher, mais avec ce seuil de douleur, je sais enfin quand m'arrêter."
+  },
+  "Neemt u geneesmiddelen, of nam u de laatste maanden een kuur? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Are you taking medication or have you taken a treatment in recent months? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ou avez-vous suivi un traitement ces derniers mois ? Vous pouvez simplement envoyer une photo de votre programme de médicaments, une ordonnance ou les boîtes."
+  },
+  "Dank u, ik heb 3 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 3 medicines:",
+    "fr": "Merci, j’ai trouvé 3 médicaments :"
+  },
+  "Ja, klopt. Die Ciproxine was voor een prostaatontsteking, ik dacht niet dat dat ertoe deed. De ibuprofen neem ik soms voor het lopen.": {
+    "en": "Yes, that's right. That Ciproxin was for a prostate infection, I didn't think that mattered. I sometimes take the ibuprofen before running.",
+    "fr": "Oui, c'est vrai. Que Ciproxin soit destiné à une infection de la prostate, je ne pensais pas que cela importait. Je prends parfois de l'ibuprofène avant de courir."
+  },
+  "Genoteerd, de arts ziet het. Neemt u bloedverdunners, zoals Marevan, Xarelto of Eliquis?": {
+    "en": "Noted, the doctor sees it. Are you taking blood thinners, such as Marevan, Xarelto or Eliquis?",
+    "fr": "C'est noté, le médecin le voit. Prenez-vous des anticoagulants, comme Marevan, Xarelto ou Eliquis ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Apotheek Sint-Jan · Medicatieschema · K. Soleus, ° 08-05-1984": {
+    "en": "Sint-Jan Pharmacy · Medication schedule · K. Soleus, ° 08-05-1984",
+    "fr": "Pharmacie Sint-Jan · Calendrier des médicaments · K. Soleus, ° 08-05-1984"
+  },
+  "Ibuprofen EG 400 mg filmomhulde tabletten": {
+    "en": "Ibuprofen EC 400 mg film-coated tablets",
+    "fr": "Ibuprofène EG 400 mg comprimés pelliculés"
+  },
+  "1 tablet bij pijn, max. 3× per dag, tijdens de maaltijd": {
+    "en": "1 tablet for pain, max. 3 times a day, during a meal",
+    "fr": "1 comprimé contre la douleur, max. 3 fois par jour, pendant un repas"
+  },
+  "Cetirizine EG 10 mg filmomhulde tabletten": {
+    "en": "Cetirizine EG 10 mg film-coated tablets",
+    "fr": "Cetirizine EG 10 mg comprimés pelliculés"
+  },
+  "1 tablet per dag, april tot juli": {
+    "en": "1 tablet a day, April to July",
+    "fr": "1 comprimé par jour, d’avril à juillet"
+  },
+  "Ciproxine 500 mg filmomhulde tabletten": {
+    "en": "Ciproxin 500 mg film-coated tablets",
+    "fr": "Ciproxine 500 mg comprimés pelliculés"
+  },
+  "1 tablet 2× per dag, 14 dagen (afgeleverd 05-09-2026)": {
+    "en": "1 tablet 2x per day, 14 days (delivered 05-09-2026)",
+    "fr": "1 comprimé 2× par jour, pendant 14 jours (délivré le 05-09-2026)"
+  },
+  "Ibuprofen EG": {
+    "en": "Ibuprofen EC",
+    "fr": "Ibuprofène EC"
+  },
+  "Ibuprofen": {
+    "en": "Ibuprofen",
+    "fr": "Ibuprofène"
+  },
+  "400 mg": {
+    "en": "400mg",
+    "fr": "400 mg"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "Bij pijn, max. 3× per dag": {
+    "en": "For pain, maximum 3× a day",
+    "fr": "En cas de douleur, maximum 3× par jour"
+  },
+  "Pijn (NSAID)": {
+    "en": "Pain (NSAID)",
+    "fr": "Douleur (AINS)"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Ibuprofen 400 mg · bij pijn, max. 3× per dag": {
+    "en": "Ibuprofen 400 mg · for pain, max. 3× a day",
+    "fr": "Ibuprofen 400 mg · en cas de douleur, max. 3× par jour"
+  },
+  "Cetirizine EG": {
+    "en": "Cetirizine EC",
+    "fr": "Cétirizine EC"
+  },
+  "Cetirizine": {
+    "en": "Cetirizine",
+    "fr": "Cétirizine"
+  },
+  "10 mg": {
+    "en": "10 mg",
+    "fr": "10 mg"
+  },
+  "1× per dag, april tot juli": {
+    "en": "1× a day, April to July",
+    "fr": "1× par jour, d’avril à juillet"
+  },
+  "Hooikoorts": {
+    "en": "Hay fever",
+    "fr": "Rhume des foins"
+  },
+  "Cetirizine 10 mg · 1× per dag, april tot juli": {
+    "en": "Cetirizine 10 mg · 1× a day, April to July",
+    "fr": "Cetirizine 10 mg · 1× par jour, d’avril à juillet"
+  },
+  "Ciproxine": {
+    "en": "Ciproxin",
+    "fr": "Ciproxine"
+  },
+  "Ciprofloxacine": {
+    "en": "Ciprofloxacin",
+    "fr": "Ciprofloxacine"
+  },
+  "500 mg": {
+    "en": "500 mg",
+    "fr": "500 mg"
+  },
+  "2× per dag, 14 dagen, afgerond 19-09-2026": {
+    "en": "2x per day, 14 days, completed 19-09-2026",
+    "fr": "2x par jour, 14 jours, terminé le 19-09-2026"
+  },
+  "Prostaatontsteking (antibioticum, fluorochinolon)": {
+    "en": "Prostatitis (antibiotic, fluoroquinolone)",
+    "fr": "Prostatite (antibiotique, fluoroquinolone)"
+  },
+  "Ciproxine 500 mg · 2× per dag, 14 dagen, in september": {
+    "en": "Ciproxine 500 mg · 2x per day, 14 days, in September",
+    "fr": "Ciproxine 500 mg · 2x par jour, 14 jours, en septembre"
+  },
+  "Niet zelf vermeld · kuur afgerond": {
+    "en": "Not self-reported · treatment completed",
+    "fr": "Non déclaré · traitement terminé"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Antithrombotiques"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Recent antibioticum": {
+    "en": "Recent antibiotic",
+    "fr": "Antibiotique récent"
+  },
+  "Fluorochinolon (Ciproxine), afgerond 19-09-2026: risicofactor voor peesklachten": {
+    "en": "Fluoroquinolone (Ciproxine), completed 19-09-2026: risk factor for tendon complaints",
+    "fr": "Fluoroquinolone (Ciproxine), complété le 19-09-2026 : facteur de risque de plaintes tendineuses"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par la patiente"
+  },
+  "use client": {
+    "en": "useclient",
+    "fr": "utiliser le client"
+  },
+  "Koen Soleus": {
+    "en": "Koen Soleus",
+    "fr": "Koen Soleus"
+  },
+  "Sportintake en VISA-A ingevuld": {
+    "en": "Sports intake and VISA-A completed",
+    "fr": "Admission sport et VISA-A terminées"
+  },
+  "2 patiënten doorgestuurd naar een andere dienst": {
+    "en": "2 patients referred to another service",
+    "fr": "2 patients référés vers un autre service"
+  },
+  "Lang blok met echo": {
+    "en": "Long block with echo",
+    "fr": "Bloc long avec écho"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  },
+  "Rechts": {
+    "en": "Right",
+    "fr": "Droite"
+  },
+  "Links": {
+    "en": "Left",
+    "fr": "Gauche"
+  },
+  "Verschil": {
+    "en": "Difference",
+    "fr": "Différence"
+  },
+  "Single-leg heel raise": {
+    "en": "Single-leg heel raise",
+    "fr": "Relèvement du talon sur une jambe"
+  },
+  "14 · pijn 5/10": {
+    "en": "14 · pain 5/10",
+    "fr": "14 · douleur 5/10"
+  },
+  "28 · pijnvrij": {
+    "en": "28 · pain-free",
+    "fr": "28 · sans douleur"
+  },
+  "50% minder rechts": {
+    "en": "50% less right",
+    "fr": "50% moins raison"
+  },
+  "Hinken · 10×": {
+    "en": "Limping · 10×",
+    "fr": "Boitant · 10×"
+  },
+  "Pijn 4/10": {
+    "en": "Pain 4/10",
+    "fr": "Douleur 4/10"
+  },
+  "Pijnvrij": {
+    "en": "Pain-free",
+    "fr": "Sans douleur"
+  },
+  "—": {
+    "en": "—",
+    "fr": "—"
+  },
+  "Knie-tot-muur": {
+    "en": "Knee-to-wall",
+    "fr": "Du genou au mur"
+  },
+  "9 cm": {
+    "en": "9 cm",
+    "fr": "9 cm"
+  },
+  "11 cm": {
+    "en": "11 cm",
+    "fr": "11 cm"
+  },
+  "2 cm": {
+    "en": "2 cm",
+    "fr": "2 cm"
+  },
+  "AP-diameter achillespees": {
+    "en": "AP diameter Achilles tendon",
+    "fr": "Tendon d'Achille de diamètre AP"
+  },
+  "8,9 mm": {
+    "en": "8.9mm",
+    "fr": "8,9 mm"
+  },
+  "5,4 mm": {
+    "en": "5.4mm",
+    "fr": "5,4 mm"
+  },
+  "3,5 mm": {
+    "en": "3.5mm",
+    "fr": "3,5 mm"
+  },
+  "Sportgeneeskunde": {
+    "en": "Sports medicine",
+    "fr": "Médecine du sport"
+  },
+  "Overbelasting pees en spier": {
+    "en": "Overload of tendon and muscle",
+    "fr": "Surcharge des tendons et des muscles"
+  },
+  "Gewricht": {
+    "en": "Joint",
+    "fr": "Commune"
+  },
+  "Overbelasting pees": {
+    "en": "Tendon overload",
+    "fr": "Surcharge tendineuse"
+  },
+  "NRS pijn na het lopen": {
+    "en": "NRS pain after walking",
+    "fr": "Douleur NRS après la marche"
+  },
+  "DP": {
+    "en": "DP",
+    "fr": "DP"
+  },
+  "Check-in week 6": {
+    "en": "Week 6 check-in",
+    "fr": "Point à la semaine 6"
+  },
+  "Baseline → week 6": {
+    "en": "Baseline → week 6",
+    "fr": "Bilan initial → semaine 6"
+  }
+}

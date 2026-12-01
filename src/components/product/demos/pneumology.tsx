@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import {
   AgendaCaseDemo, DocumentCaseDemo, FollowUpCaseDemo, PreConsultationCaseDemo,
   REFERRAL_STYLE, RecoveryScoreBars, ScribeCaseDemo, TriageCaseDemo, VoiceCaseDemo,
@@ -34,12 +36,13 @@ export function PneumologyTriageDemo() {
 }
 
 export function PneumologyAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={PAUL}
       visits={VISITS}
       urgentInitials="HH"
-      referrals="2 patiënten doorgestuurd naar een collega"
+      referrals={t("2 patiënten doorgestuurd naar een collega")}
     />
   );
 }
@@ -63,14 +66,15 @@ export function PneumologyVoiceDemo() {
 }
 
 export function PneumologyScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={PAUL}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Pneumologie"
+      template={t("Pneumologie")}
       options={['COPD', 'Astma', 'Slaapapneu', 'Thoracale oncologie']}
-      questionnaire="COPD"
+      questionnaire={t("COPD")}
     />
   );
 }
@@ -100,6 +104,7 @@ const MEASURES = [
 ];
 
 export function PneumologyFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={PAUL}
@@ -107,12 +112,12 @@ export function PneumologyFollowUpDemo() {
       initials={['BB', 'PB', 'DD', 'EE']}
       alert={{ name: 'B. Bronchiolus', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in maand 3"
+      checkInTitle={t("Check-in maand 3")}
       checkInNote={FOLLOW_QUOTE}
       charts={
         <div className="mb-3">
-          <RecoveryScoreBars measures={MEASURES} period="Baseline → maand 3" color={PAUL.color} />
-          <p className="mt-3"><span className="inline-flex rounded-full bg-[#E9FFF7] px-2 py-0.5 text-[10px] font-semibold text-[#1F9E6E]">Rookvrij · 7 weken</span></p>
+          <RecoveryScoreBars measures={MEASURES} period={t("Baseline → maand 3")} color={PAUL.color} />
+          <p className="mt-3"><span className="inline-flex rounded-full bg-[#E9FFF7] px-2 py-0.5 text-[10px] font-semibold text-[#1F9E6E]">{t("Rookvrij · 7 weken")}</span></p>
         </div>
       }
       scores={FOLLOW_SCORES}
@@ -120,8 +125,8 @@ export function PneumologyFollowUpDemo() {
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
       planNote={FOLLOW_PLAN_NOTE}
-      treatment="Inhalatietherapie + rookstop (Paul)"
-      completedMoment="Maand 3"
+      treatment={t("Inhalatietherapie + rookstop (Paul)")}
+      completedMoment={t("Maand 3")}
     />
   );
 }

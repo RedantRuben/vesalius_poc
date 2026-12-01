@@ -1,0 +1,1150 @@
+{
+  "P. Pleura": {
+    "en": "P. Pleura",
+    "fr": "P. Pleura"
+  },
+  "PP": {
+    "en": "PP",
+    "fr": "PP"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Plots kortademig, stekende pijn bij inademen, gezwollen kuit, vorige week lange vlucht": {
+    "en": "Suddenly short of breath, stabbing pain when breathing in, swollen calf, long flight last week",
+    "fr": "Essoufflement soudain, douleur lancinante à l'inspiration, mollet enflé, long vol la semaine dernière"
+  },
+  "Spoed": {
+    "en": "Emergency care",
+    "fr": "Urgences"
+  },
+  "P. Bronchus": {
+    "en": "P. Bronchus",
+    "fr": "P. Bronchus"
+  },
+  "PB": {
+    "en": "PB",
+    "fr": "PB"
+  },
+  "Kortademig bij inspanning sinds 2 jaar, ochtendhoest met slijm, rookt, 2 opstoten vorige winter": {
+    "en": "Shortness of breath on exertion for 2 years, morning cough with mucus, smokes, 2 exacerbations last winter",
+    "fr": "Essoufflement à l'effort depuis 2 ans, toux matinale avec mucus, tabagisme, 2 exacerbations l'hiver dernier"
+  },
+  "COPD": {
+    "en": "COPD",
+    "fr": "COPD"
+  },
+  "L. Lobus": {
+    "en": "L. Lobus",
+    "fr": "L. Lobus"
+  },
+  "LL": {
+    "en": "LL",
+    "fr": "LL"
+  },
+  "Kortademig bij plat liggen, slaapt op drie kussens, dikke enkels": {
+    "en": "Shortness of breath when lying flat, sleeps on three pillows, swollen ankles",
+    "fr": "Essoufflement en position couchée, dort sur trois oreillers, chevilles enflées"
+  },
+  "Cardiologie": {
+    "en": "Cardiology",
+    "fr": "Cardiologie"
+  },
+  "A. Alveolus": {
+    "en": "A. Alveolus",
+    "fr": "A. Alveolus"
+  },
+  "AA": {
+    "en": "AA",
+    "fr": "AA"
+  },
+  "Piepen en hoesten 's nachts en bij inspanning, hooikoorts, rookt niet": {
+    "en": "Wheezing and coughing at night and during exertion, hay fever, does not smoke",
+    "fr": "Respiration sifflante et toux la nuit et à l'effort, rhume des foins, ne fume pas"
+  },
+  "Astma": {
+    "en": "Asthma",
+    "fr": "Asthme"
+  },
+  "H. Hilus": {
+    "en": "H. Hilus",
+    "fr": "H. Hilus"
+  },
+  "HH": {
+    "en": "HH",
+    "fr": "HH"
+  },
+  "Bloedsporen in het slijm, 6 kg afgevallen, rookt al 50 jaar": {
+    "en": "Traces of blood in the mucus, lost 6 kg, has been smoking for 50 years",
+    "fr": "Traces de sang dans le mucus, perte de 6 kg, fume depuis 50 ans"
+  },
+  "Thoracale oncologie": {
+    "en": "Thoracic oncology",
+    "fr": "Oncologie thoracique"
+  },
+  "Voorrang": {
+    "en": "Priority",
+    "fr": "Prioritaire"
+  },
+  "C. Carina": {
+    "en": "C. Carina",
+    "fr": "C. Carina"
+  },
+  "CC": {
+    "en": "CC",
+    "fr": "CC"
+  },
+  "Vraag over afspraak": {
+    "en": "Question about an appointment",
+    "fr": "Question concernant un rendez-vous"
+  },
+  "Plots kortademig met stekende pijn bij inademen en een gezwollen kuit, na een lange vlucht. Patiënt verwezen naar 112, secretariaat verwittigd.": {
+    "en": "Suddenly short of breath with stabbing pain when breathing in and a swollen calf, after a long flight. Patient referred to 112, secretariat notified.",
+    "fr": "Soudainement essoufflé avec douleur lancinante à l'inspiration et mollet enflé, après un long vol. Patient référé au 112, secrétariat prévenu."
+  },
+  "D. Diafragma": {
+    "en": "D. Diafragma",
+    "fr": "D. Diafragma"
+  },
+  "DD": {
+    "en": "DD",
+    "fr": "DD"
+  },
+  "Controle na opname voor opstoot": {
+    "en": "Check after admission for exacerbation",
+    "fr": "Vérifier après l'admission s'il y a une exacerbation"
+  },
+  "Voorrang · bloedsporen in het slijm en gewichtsverlies": {
+    "en": "Precedence · traces of blood in the mucus and weight loss",
+    "fr": "Priorité · traces de sang dans le mucus et perte de poids"
+  },
+  "Hoest sinds 5 weken": {
+    "en": "Cough since 5 weeks",
+    "fr": "Toux depuis 5 semaines"
+  },
+  "Nieuwe patiënt · COPD · spirometrie": {
+    "en": "New patient · COPD · spirometry",
+    "fr": "Nouveau patient · COPD · spirométrie"
+  },
+  "B. Bronchiolus": {
+    "en": "B. Bronchiolus",
+    "fr": "B. Bronchiolus"
+  },
+  "BB": {
+    "en": "BB",
+    "fr": "BB"
+  },
+  "Controle COPD na opstoot": {
+    "en": "Control COPD after exacerbation",
+    "fr": "Contrôler COPD après uppercut"
+  },
+  "E. Epiglottis": {
+    "en": "E. Epiglottis",
+    "fr": "E. Epiglottis"
+  },
+  "EE": {
+    "en": "EE",
+    "fr": "EE"
+  },
+  "Opvolging longrevalidatie": {
+    "en": "Pulmonary rehabilitation follow-up",
+    "fr": "Suivi de rééducation pulmonaire"
+  },
+  "Kunt u mij vertellen wat de aanleiding is van uw klachten en sinds wanneer u daar last van heeft?": {
+    "en": "Could you tell me what brought on your symptoms and how long you have had them?",
+    "fr": "Pouvez-vous me dire ce qui a motivé vos plaintes et depuis quand vous en souffrez ?"
+  },
+  "Al twee jaar word ik steeds sneller kortademig. Na één trap moet ik stoppen.": {
+    "en": "For two years now I have been getting short of breath more and more quickly. After one flight of stairs I have to stop.",
+    "fr": "Depuis deux ans, je m'essouffle de plus en plus vite. Après un escalier, je dois m'arrêter."
+  },
+  "Hoe ver kunt u nog wandelen op vlak terrein, zonder te stoppen?": {
+    "en": "How far can you walk on level ground without stopping?",
+    "fr": "Jusqu'où pouvez-vous marcher sur un terrain plat sans vous arrêter ?"
+  },
+  "Een 500 meter. Vroeger deed ik 2 km met de hond.": {
+    "en": "A 500 meters. I used to do 2 km with the dog.",
+    "fr": "A 500 mètres. Je faisais 2 km avec le chien."
+  },
+  "Hoe vaak moest u het voorbije jaar antibiotica of cortisone nemen voor uw longen?": {
+    "en": "How often did you have to take antibiotics or cortisone for your lungs in the past year?",
+    "fr": "À quelle fréquence avez-vous dû prendre des antibiotiques ou de la cortisone pour vos poumons au cours de la dernière année ?"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting concern",
+    "fr": "Motif"
+  },
+  "Toenemende kortademigheid bij inspanning en ochtendhoest met slijm. Vermoeden van COPD volgens de huisarts.": {
+    "en": "Increasing shortness of breath on exertion and morning cough with phlegm. Suspected COPD according to the GP.",
+    "fr": "Essoufflement croissant à l’effort et toux matinale accompagnée de mucosités. Soupçon de COPD selon le médecin généraliste."
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Kortademigheid twee jaar, hoest al jaren": {
+    "en": "Shortness of breath for two years, cough for years",
+    "fr": "Essoufflement depuis deux ans, toux depuis des années"
+  },
+  "Klachten": {
+    "en": "Symptoms",
+    "fr": "Symptômes"
+  },
+  "Kortademigheid": {
+    "en": "Shortness of breath",
+    "fr": "Essoufflement"
+  },
+  "Stopt na één trap, wandelt 500 m (mMRC 2). Niet in rust, niet bij plat liggen": {
+    "en": "Stops after one flight of stairs, walks 500 m (mMRC 2). Not at rest, not when lying flat",
+    "fr": "S'arrête après un escalier, marche 500 m (mMRC 2). Pas au repos, pas à plat"
+  },
+  "Hoest en slijm": {
+    "en": "Cough and phlegm",
+    "fr": "Toux et mucosités"
+  },
+  "Elke ochtend, wit slijm, een eetlepel. Geen bloed": {
+    "en": "Elke ochtend, wit slijm, een eetlepel. No blood",
+    "fr": "Chaque matin, du mucus blanc, une cuillère à soupe. Pas de sang"
+  },
+  "Piepen": {
+    "en": "Squeak",
+    "fr": "Grincement"
+  },
+  "Soms, bij kou en 's ochtends": {
+    "en": "Sometimes, in cold weather and in the morning",
+    "fr": "Parfois, par temps froid et le matin"
+  },
+  "Opstoten": {
+    "en": "Bumping up",
+    "fr": "Se heurter"
+  },
+  "Voorbije jaar": {
+    "en": "Past year",
+    "fr": "Année passée"
+  },
+  "2: januari bij de huisarts, maart op spoed (niet opgenomen). Telkens antibiotica en Medrol": {
+    "en": "2: January at the GP, March at the emergency room (not admitted). Telkens antibiotica en Medrol",
+    "fr": "2 : janvier chez le généraliste, mars aux urgences (non admis). Antibiotiques et Medrol à chaque fois"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Bloed opgehoest": {
+    "en": "Coughed up blood",
+    "fr": "Il a craché du sang"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Gewichtsverlies, koorts, nachtzweten": {
+    "en": "Weight loss, fever, night sweats",
+    "fr": "Perte de poids, fièvre, sueurs nocturnes"
+  },
+  "Pijn op de borst, dikke enkels": {
+    "en": "Chest pain, swollen ankles",
+    "fr": "Douleur thoracique, chevilles enflées"
+  },
+  "Roken": {
+    "en": "Smoking",
+    "fr": "Tabac"
+  },
+  "Status": {
+    "en": "Status",
+    "fr": "Statut"
+  },
+  "Rookt nog, 15 sigaretten per dag. Sinds zijn 17de: ±45 pakjaren": {
+    "en": "Still smokes, 15 cigarettes a day. Sinds zijn 17de: ±45 pakjaren",
+    "fr": "Fume toujours, 15 cigarettes par jour. Depuis l'âge de 17 ans : ±45 pack années"
+  },
+  "Stoppogingen": {
+    "en": "Stopping attempts",
+    "fr": "Arrêter les tentatives"
+  },
+  "2, zonder hulp, hield het 3 weken vol": {
+    "en": "2, without help, survived for 3 weeks",
+    "fr": "2, sans aide, ont survécu pendant 3 semaines"
+  },
+  "Blootstelling": {
+    "en": "Exposure",
+    "fr": "Exposition"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "38 jaar lasser, lasdampen, vaak zonder afzuiging": {
+    "en": "Welder for 38 years, welding fumes, often without extraction",
+    "fr": "Soudeur depuis 38 ans, fumées de soudure, souvent sans extraction"
+  },
+  "Thuis": {
+    "en": "Home",
+    "fr": "Domicile"
+  },
+  "Hond. Geen vogels, geen schimmel": {
+    "en": "Dog. No birds, no mold",
+    "fr": "Chien. Pas d'oiseaux, pas de moisissure"
+  },
+  "Medische achtergrond": {
+    "en": "Medical background",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Spiriva sinds 6 maanden, \"iets beter\". Ventolin 4 à 5 keer per dag, zonder voorzetkamer": {
+    "en": "Spiriva since 6 months, \"slightly better\". Ventolin 4 to 5 times a day, without spacer",
+    "fr": "Spiriva depuis 6 mois, \"un peu mieux\". Ventolin 4 à 5 fois par jour, sans espaceur"
+  },
+  "Eerdere onderzoeken": {
+    "en": "Previous studies",
+    "fr": "Études antérieures"
+  },
+  "RX thorax in maart, AZ Sint-Maarten. Nooit een longfunctietest": {
+    "en": "Chest X-ray in March, AZ Sint-Maarten. Never a lung function test",
+    "fr": "Radiographie pulmonaire en mars, AZ Sint-Maarten. Jamais de test de la fonction pulmonaire"
+  },
+  "Voorgeschiedenis": {
+    "en": "Past medical history",
+    "fr": "Antécédents"
+  },
+  "Hypertensie, prostaatvergroting": {
+    "en": "Hypertension, prostate enlargement",
+    "fr": "Hypertension, hypertrophie de la prostate"
+  },
+  "Vaccinaties": {
+    "en": "Vaccinations",
+    "fr": "Vaccinations"
+  },
+  "Griep vorig jaar. Pneumokokken, COVID-19, RSV: weet het niet": {
+    "en": "Flu last year. Pneumococcal, COVID-19, RSV: don't know",
+    "fr": "Grippe l'année dernière. Pneumocoque, COVID-19, RSV : je ne sais pas"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Antithrombotiques"
+  },
+  "Familie": {
+    "en": "Family history",
+    "fr": "Antécédents familiaux"
+  },
+  "Vader COPD, moeder diabetes": {
+    "en": "Father COPD, mother diabetes",
+    "fr": "Père COPD, mère diabétique"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Gepensioneerd lasser, sinds vorig jaar": {
+    "en": "Retired welder, since last year",
+    "fr": "Soudeur à la retraite, depuis l'année dernière"
+  },
+  "Hobby's": {
+    "en": "Hobbies",
+    "fr": "Loisirs"
+  },
+  "Wandelen met de hond, vissen aan het kanaal, kleinkinderen op woensdag": {
+    "en": "Walking the dog, fishing at the canal, grandchildren on Wednesdays",
+    "fr": "Promener le chien, pêcher au canal, petits-enfants le mercredi"
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,74 m / 71 kg, gewicht stabiel": {
+    "en": "1.74m / 71kg, weight stable",
+    "fr": "1,74 m / 71 kg, poids stable"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "64 jaar": {
+    "en": "64 years",
+    "fr": "64 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. Claes, huisarts": {
+    "en": "Referred by Dr Claes, GP",
+    "fr": "Adressé par le Dr Claes, médecin traitant"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "CAT": {
+    "en": "CAT",
+    "fr": "CAT"
+  },
+  "22 (0 tot 40, lager = beter)": {
+    "en": "22 (0 to 40, lower = better)",
+    "fr": "22 (0 à 40, inférieur = meilleur)"
+  },
+  "Piepen en hoesten 's nachts en bij inspanning, sinds 6 maanden": {
+    "en": "Wheezing and coughing at night and during exertion, since 6 months",
+    "fr": "Respiration sifflante et toux la nuit et à l'effort, depuis 6 mois"
+  },
+  "Nachtelijke klachten": {
+    "en": "Nocturnal complaints",
+    "fr": "Plaintes nocturnes"
+  },
+  "2 à 3 nachten per week wakker van hoest": {
+    "en": "Awake 2 to 3 nights a week with a cough",
+    "fr": "Réveillez-vous 2 à 3 nuits par semaine avec une toux"
+  },
+  "Uitlokkers": {
+    "en": "Triggers",
+    "fr": "Déclencheurs"
+  },
+  "Lopen in de kou, stof, katten, lente": {
+    "en": "Walking in the cold, dust, cats, spring",
+    "fr": "Marcher dans le froid, la poussière, les chats, le printemps"
+  },
+  "Nooit gerookt": {
+    "en": "Never smoked",
+    "fr": "Jamais fumé"
+  },
+  "Allergie": {
+    "en": "Allergy",
+    "fr": "Allergie"
+  },
+  "Hooikoorts sinds de kindertijd": {
+    "en": "Hay fever since childhood",
+    "fr": "Rhume des foins depuis l'enfance"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Kleuterjuf / 32 jaar": {
+    "en": "Kindergarten teacher / 32 years old",
+    "fr": "Professeur de maternelle / 32 ans"
+  },
+  "Chronische hoest": {
+    "en": "Chronic cough",
+    "fr": "Toux chronique"
+  },
+  "Droge hoest sinds 5 weken, na een verkoudheid": {
+    "en": "Dry cough since 5 weeks, after a cold",
+    "fr": "Toux sèche depuis 5 semaines, après un rhume"
+  },
+  "Bloed, koorts, gewichtsverlies": {
+    "en": "Blood, fever, weight loss",
+    "fr": "Sang, fièvre, perte de poids"
+  },
+  "Reflux, loopneus": {
+    "en": "Reflux, runny nose",
+    "fr": "Reflux, nez qui coule"
+  },
+  "Soms zuur oprispen": {
+    "en": "Sometimes acid reflux",
+    "fr": "Parfois des reflux acides"
+  },
+  "Medicatie": {
+    "en": "Medication",
+    "fr": "Médicaments"
+  },
+  "Bloeddrukmiddel": {
+    "en": "Blood pressure medicine",
+    "fr": "Médicament contre la tension artérielle"
+  },
+  "Geen ACE-remmer": {
+    "en": "No ACE inhibitor",
+    "fr": "Pas d'inhibiteur de l'ECA"
+  },
+  "Callcentermedewerker / 41 jaar": {
+    "en": "Call center employee / 41 years old",
+    "fr": "Employé de centre d'appels / 41 ans"
+  },
+  "Hallo, mijn huisarts denkt dat ik COPD heb. Kan ik een afspraak krijgen bij de longarts?": {
+    "en": "Hello, my doctor thinks I have COPD. Can I get an appointment with the pulmonologist?",
+    "fr": "Bonjour, mon médecin pense que j'ai COPD. Puis-je obtenir un rendez-vous avec le pneumologue ?"
+  },
+  "Vervelend om te horen. Wanneer bent u kortademig: bij inspanning, in rust, of als u plat ligt?": {
+    "en": "Annoying to hear. When are you short of breath: during exertion, at rest, or when you lie flat?",
+    "fr": "Ennuyeux à entendre. Quand êtes-vous essoufflé : à l’effort, au repos ou lorsque vous êtes allongé à plat ?"
+  },
+  "Bij inspanning. Een trap, of wandelen met de hond.": {
+    "en": "During exertion. Stairs, or walking the dog.",
+    "fr": "Pendant l'effort. Escaliers ou promener le chien."
+  },
+  "Heeft u bloed opgehoest, koorts gehad of bent u ongewild vermagerd?": {
+    "en": "Have you coughed up blood, had a fever or have you unintentionally lost weight?",
+    "fr": "Avez-vous craché du sang, eu de la fièvre ou avez-vous perdu du poids involontairement ?"
+  },
+  "Nee, dat niet.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tout cela."
+  },
+  "Dank u. Ik plan u in op de COPD-raadpleging, met tijd voor een longfunctietest, en stuur u een korte vragenlijst om uw bezoek voor te bereiden.": {
+    "en": "Thank you. I will schedule you for the COPD consultation, with time for a lung function test, and send you a short questionnaire to prepare for your visit.",
+    "fr": "Merci. Je vous planifierai pour la consultation COPD, avec du temps pour un test de la fonction pulmonaire, et je vous enverrai un court questionnaire pour préparer votre visite."
+  },
+  "Afspraak ingepland op de COPD-raadpleging met spirometrie: kortademig bij inspanning, geen rode vlaggen": {
+    "en": "Appointment scheduled for the COPD consultation with spirometry: shortness of breath on exertion, no red flags",
+    "fr": "Rendez-vous prévu pour la consultation COPD avec spirométrie : essoufflement à l'effort, pas de signal d'alarme"
+  },
+  "Uw longfunctie toont een vernauwing die niet verdwijnt na de puffer. Dat past bij COPD.": {
+    "en": "Your lung function shows a narrowing that does not disappear after the puffer. That fits COPD.",
+    "fr": "Votre fonction pulmonaire présente un rétrécissement qui ne disparaît pas après l'administration de l'inhalateur. Cela correspond à COPD."
+  },
+  "Is dat van het lassen of van het roken?": {
+    "en": "Is that from welding or smoking?",
+    "fr": "Est-ce dû au soudage ou au tabagisme ?"
+  },
+  "Vooral het roken, het lassen speelt mee. Toon me eens hoe u uw Ventolin neemt.": {
+    "en": "Smoking and welding in particular play a role. Show me how to take your Ventolin.",
+    "fr": "Le fumage et le soudage jouent notamment un rôle. Montre-moi comment prendre ton Ventolin."
+  },
+  "Zo, gewoon puffen en inademen.": {
+    "en": "So, just puff and inhale.",
+    "fr": "Alors, soufflez et inspirez."
+  },
+  "U ademt te snel in. Met een voorzetkamer komt er veel meer in uw longen.": {
+    "en": "You are breathing in too quickly. With a spacer, much more gets into your lungs.",
+    "fr": "Vous inspirez trop vite. Avec une entretoise, beaucoup plus pénètre dans vos poumons."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Sinds twee jaar progressieve inspanningsdyspneu, stopt na één trap, wandelt 500 m (mMRC 2). Chronische ochtendhoest met wit sputum, geen hemoptoe. Twee matige exacerbaties het voorbije jaar (antibiotica en methylprednisolon, één spoedbezoek zonder opname). Tiotropium sinds 6 maanden met beperkt effect, salbutamol 4 à 5× per dag zonder voorzetkamer. Actief roker, 45 pakjaren. 38 jaar lasser. Geen gewichtsverlies, geen orthopneu, geen enkeloedeem. CAT 22.": {
+    "en": "Progressive exertional dyspnoea for two years, stops after one flight of stairs, walks 500 m (mMRC 2). Chronic morning cough with white sputum, no hemoptysis. Two moderate exacerbations in the past year (antibiotics and methylprednisolone, one emergency visit without admission). Tiotropium for 6 months with limited effect, salbutamol 4 to 5 times per day without spacer. Actief roker, 45 pakjaren. Welder for 38 years. No weight loss, no orthopnea, no ankle ooedema. CAT 22.",
+    "fr": "Dyspnée d'effort progressive depuis deux ans, s'arrête après un escalier, marche 500 m (mMRC 2). Toux matinale chronique avec crachats blancs, pas d'hémoptysie. Deux exacerbations modérées au cours de la dernière année (antibiotiques et méthylprednisolone, une visite aux urgences sans admission). Tiotropium pendant 6 mois avec effet limité, salbutamol 4 à 5 fois par jour sans espaceur. Fumeur actif, 45 paquets-années. Soudeur depuis 38 ans. Pas de perte de poids, pas d'orthopnée, pas d'œdème de la cheville. CAT22."
+  },
+  "Klinisch onderzoek": {
+    "en": "Clinical examination",
+    "fr": "Examen clinique"
+  },
+  "Ademfrequentie 18/min, SpO2 93% in rust. BMI 23,5. Verlengd expirium, verminderd vesiculair ademgeruis bilateraal, enkele expiratoire wheezing basaal. Geen crepitaties. Geen clubbing, geen oedeem. Harttonen regelmatig. Inhalatietechniek: salbutamol te snelle inademing en slechte coördinatie; Respimat zonder adempauze. Gecorrigeerd.": {
+    "en": "Respiratory rate 18/min, SpO2 93% at rest. BMI 23.5. Prolonged expiration, decreased vesicular breath sounds bilaterally, some expiratory wheezing basally. No crepitations. No clubbing, no oedema. Heart sounds regular. Inhalation technique: salbutamol too rapid inhalation and poor coordination; Respimat without breathing space. Corrected.",
+    "fr": "Fréquence respiratoire 18/min, SpO2 93% au repos. IMC 23,5. Expiration prolongée, diminution des bruits respiratoires vésiculaires bilatéralement, quelques respirations respiratoires expiratoires basales. Pas de crépitations. Pas de clubbing, pas d'œdème. Le cœur semble régulier. Technique d'inhalation : salbutamol inhalation trop rapide et mauvaise coordination ; Respimat sans espace respiratoire. Corrigé."
+  },
+  "Longfunctie": {
+    "en": "Lung function",
+    "fr": "Fonction pulmonaire"
+  },
+  "Spirometrie na bronchodilatatie: FEV1 1,52 l (51%), FVC 3,10 l (80%), FEV1/FVC 0,49. Reversibiliteit +90 ml (6%). DLCO 58%. 6MWT 380 m, desaturatie tot 89%.": {
+    "en": "Spirometry after bronchodilation: FEV1 1.52 l (51%), FVC 3.10 l (80%), FEV1/FVC 0.49. Reversibiliteit +90 ml (6%). DLCO 58%. 6MWT 380 m, desaturatie tot 89%.",
+    "fr": "Spirométrie après bronchodilatation : FEV1 1,52 l (51%), FVC 3,10 l (80%), FEV1/FVC 0,49. Réversibilité +90 ml (6%). DLCO 58%. 6MWT 380 m, désaturation jusqu'à 89%."
+  },
+  "Beeldvorming en labo": {
+    "en": "Imaging and lab",
+    "fr": "Imagerie et laboratoire"
+  },
+  "CT thorax lage dosis: centrilobulair emfyseem bovenkwabben, geen verdachte nodus. Eosinofielen 220/µl, alfa-1-antitrypsine normaal, NT-proBNP 95 pg/ml.": {
+    "en": "Chest CT low dose: centrilobular emphysema upper lobes, no suspicious nodule. Eosinophils 220/µl, alpha-1-antitrypsin normal, NT-proBNP 95 pg/ml.",
+    "fr": "TDM thoracique faible dose : emphysème centrolobulaire lobes supérieurs, pas de nodule suspect. Éosinophiles 220/µl, alpha-1-antitrypsine normale, NT-proBNP 95 pg/ml."
+  },
+  "Diagnose": {
+    "en": "Diagnosis",
+    "fr": "Diagnostic"
+  },
+  "COPD GOLD 2, groep E, met emfyseem. Actief roker. Lichte inspanningsdesaturatie.": {
+    "en": "COPD GOLD 2, groep E, met emfyseem. Active smoker. Lichte inspanningsdesaturatie.",
+    "fr": "COPD GOLD 2, groupe E, avec emphysème. Fumeur actif. Légère désaturation à l’exercice."
+  },
+  "Beleid": {
+    "en": "Plan",
+    "fr": "Conduite à tenir"
+  },
+  "Tiotropium vervangen door tiotropium/olodaterol (Spiolto Respimat) 2 inhalaties 1× per dag. Geen ICS nu (eosinofielen 220/µl), heroverwegen bij nieuwe opstoot. Salbutamol met voorzetkamer. Rookstop: tabacoloog, nicotinepleister 21 mg en kauwgom. Ambulante longrevalidatie. Vaccinaties via huisarts. Actieplan bij opstoot. Plasklachten opvolgen (dutasteride/tamsulosine). Herevaluatie na 3 maanden met spirometrie. Vangnet: 112 bij ernstige dyspneu in rust, cyanose of sufheid; zelfde dag contact bij opstoot of bloed in het sputum.": {
+    "en": "Replace tiotropium with tiotropium/olodaterol (Spiolto Respimat) 2 inhalations 1× per day. No ICS now (eosinophils 220/µl), reconsider in case of new exacerbation. Salbutamol with spacer. Stop smoking: smoking cessation specialist, nicotine patch 21 mg and chewing gum. Outpatient pulmonary rehabilitation. Vaccinations through your GP. Action plan in case of an exacerbation. Monitor urinary complaints (dutasteride/tamsulosin). Re-evaluation after 3 months with spirometry. Safety net: 112 in case of severe dyspnoea at rest, cyanosis or drowsiness; same day contact in case of exacerbation or blood in the sputum.",
+    "fr": "Remplacer le tiotropium par du tiotropium/olodatérol (Spiolto Respimat) 2 inhalations 1× par jour. Pas de CSI maintenant (éosinophiles 220/µl), à reconsidérer en cas de nouvelle exacerbation. Salbutamol avec chambre d’inhalation. Arrêter de fumer : tabacologue, patch nicotine 21 mg et chewing-gum. Rééducation pulmonaire ambulatoire. Vaccinations via votre médecin généraliste. Plan d'action en cas d'exacerbation. Surveiller les plaintes urinaires (dutastéride/tamsulosine). Réévaluation après 3 mois avec spirométrie. Filet de sécurité : 112 en cas de dyspnée sévère au repos, de cyanose ou de somnolence ; contact le jour même en cas de exacerbation ou de sang dans les crachats."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Pneumologie, voor het patiëntendossier": {
+    "en": "Pneumology template, for the patient file",
+    "fr": "Modèle de pneumologie, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Brief aan de huisarts": {
+    "en": "Letter to the GP",
+    "fr": "Lettre au médecin traitant"
+  },
+  "Bevindingen, diagnose en beleid voor de verwijzer": {
+    "en": "Findings, diagnosis and plan for the referrer",
+    "fr": "Constatations, diagnostic et conduite à tenir pour le correspondant"
+  },
+  "Voorschrift": {
+    "en": "Prescription",
+    "fr": "Ordonnance"
+  },
+  "Spiolto Respimat en voorzetkamer": {
+    "en": "Spiolto Respimat and spacer",
+    "fr": "Spiolto Respimat et chambre d’inhalation"
+  },
+  "Aanvraag longrevalidatie": {
+    "en": "Request pulmonary rehabilitation",
+    "fr": "Demander une rééducation pulmonaire"
+  },
+  "Ambulante revalidatie, 3 maanden": {
+    "en": "Outpatient rehabilitation, 3 months",
+    "fr": "Rééducation ambulatoire, 3 mois"
+  },
+  "Verwijzing tabacoloog": {
+    "en": "Tobaccologist referral",
+    "fr": "Référence d'un tabacologue"
+  },
+  "Rookstopbegeleiding met nicotinevervanging": {
+    "en": "Smoking cessation counseling with nicotine replacement",
+    "fr": "Conseils pour arrêter de fumer avec substitut nicotinique"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Actieplan bij een opstoot": {
+    "en": "Action plan in case of an exacerbation",
+    "fr": "Plan d'action en cas d'exacerbation"
+  },
+  "Voor de patiënt: wat doen en wanneer bellen": {
+    "en": "For the patient: what to do and when to call",
+    "fr": "Pour le patient : que faire et quand appeler"
+  },
+  "Geachte collega, ik zag uw patiënt de heer Bronchus voor toenemende kortademigheid bij inspanning en chronische hoest. De spirometrie bevestigt COPD GOLD 2, met twee opstoten het voorbije jaar. We starten tiotropium/olodaterol, longrevalidatie en rookstopbegeleiding, en herevalueren over drie maanden.": {
+    "en": "Dear Colleague, I saw your patient Mr. Bronchus for increasing shortness of breath on exertion and chronic cough. The spirometry confirms COPD GOLD 2, with two exacerbations in the past year. We start tiotropium/olodaterol, pulmonary rehabilitation and smoking cessation guidance, and reevaluate in three months.",
+    "fr": "Cher collègue, j'ai vu votre patient M. Bronchus pour un essoufflement croissant à l'effort et une toux chronique. La spirométrie confirme COPD GOLD 2, avec deux exacerbations l'année dernière. Nous commençons le tiotropium/olodatérol, la rééducation pulmonaire et les conseils en matière d'abandon du tabac, et réévaluons dans trois mois."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënt Paul Bronchus, geboren op 22 augustus 1962, die ik recent op de COPD-raadpleging zag.": {
+    "en": "I am writing to you about your patient Paul Bronchus, born on August 22, 1962, whom I recently saw at the COPD consultation.",
+    "fr": "Je vous écris au sujet de votre patient Paul Bronchus, né le 22 août 1962, que j'ai vu récemment à la consultation COPD."
+  },
+  "REDEN VOOR CONTACT Verwezen wegens toenemende kortademigheid bij inspanning en chronische hoest, met vermoeden van COPD.": {
+    "en": "REASON FOR CONTACT Referred due to increasing shortness of breath on exertion and chronic cough, with suspicion of COPD.",
+    "fr": "MOTIF DE CONTACT Référé en raison d'un essoufflement croissant à l'effort et d'une toux chronique, avec suspicion de BPCO."
+  },
+  "ANAMNESE Sinds twee jaar geleidelijk toenemende kortademigheid: moet na één trap stoppen, wandelt nog 500 meter (mMRC 2). Elke ochtend hoest met wit slijm, geen bloed. Het voorbije jaar twee opstoten, behandeld met antibiotica en methylprednisolon, waarvan één op de spoedgevallen zonder opname. Sinds zes maanden tiotropium met beperkt effect; gebruikt salbutamol vier à vijf keer per dag, zonder voorzetkamer. Actief roker, ongeveer 45 pakjaren, twee eerdere stoppogingen zonder hulp. 38 jaar lasser. Gekend met hypertensie en prostaatvergroting (dutasteride/tamsulosine). Vader had COPD. Geen allergieën, geen bloedverdunners. CAT 22.": {
+    "en": "HISTORY Gradually increasing shortness of breath for two years: has to stop after one flight of stairs, walks another 500 meters (mMRC 2). Cough every morning with white mucus, no blood. Two exacerbations in the past year, treated with antibiotics and methylprednisolone, one of which was in the emergency department without admission. Tiotropium for six months with limited effect; uses salbutamol four to five times a day, without a spacer. Active smoker, approximately 45 pack years, two previous quit attempts without assistance. Welder for 38 years. Known with hypertension and prostate enlargement (dutasteride/tamsulosin). Father had COPD. No allergies, no blood thinners. CAT 22.",
+    "fr": "ANAMNÈSE Essoufflement qui augmente progressivement depuis deux ans : doit s'arrêter après un escalier, marche encore 500 mètres (mMRC 2). Toux tous les matins avec du mucus blanc, pas de sang. Deux exacerbations au cours de la dernière année, traitées aux antibiotiques et à la méthylprednisolone, dont une aux urgences sans admission. Tiotropium pendant six mois avec effet limité ; utilise du salbutamol quatre à cinq fois par jour, sans espaceur. Fumeur actif, environ 45 paquets-années, deux tentatives antérieures d'arrêt sans aide. Soudeur depuis 38 ans. Connu en cas d'hypertension et d'hypertrophie de la prostate (dutastéride/tamsulosine). Mon père souffrait de BPCO. Pas d'allergies, pas d'anticoagulants. CHAT 22."
+  },
+  "KLINISCH ONDERZOEK Ademfrequentie 18 per minuut, saturatie 93% in rust. Verlengd expirium, verminderd ademgeruis, enkele expiratoire wheezing basaal. Geen crepitaties, geen tekenen van hartfalen. Inhalatietechniek onvoldoende, gecorrigeerd.": {
+    "en": "CLINICAL EXAMINATION Respiratory rate 18 per minute, saturation 93% at rest. Prolonged expiration, decreased breath sounds, some expiratory wheezing basally. No crepitations, no signs of heart failure. Inhalation technique insufficient, corrected.",
+    "fr": "EXAMEN CLINIQUE Fréquence respiratoire 18 par minute, saturation 93% au repos. Expiration prolongée, diminution des bruits respiratoires, quelques respirations respiratoires basales. Pas de crépitations, pas de signes d'insuffisance cardiaque. Technique d'inhalation insuffisante, corrigée."
+  },
+  "AANVULLENDE ONDERZOEKEN Spirometrie na bronchodilatatie: FEV1 1,52 l (51%), FVC 3,10 l (80%), FEV1/FVC 0,49, niet significant reversibel. DLCO 58%. Zes-minutenwandeltest 380 m met desaturatie tot 89%. CT thorax: centrilobulair emfyseem in de bovenkwabben, geen verdachte letsels. Eosinofielen 220/µl, alfa-1-antitrypsine normaal, NT-proBNP normaal.": {
+    "en": "FURTHER INVESTIGATIONS Spirometry after bronchodilation: FEV1 1.52 l (51%), FVC 3.10 l (80%), FEV1/FVC 0.49, not significantly reversible. DLCO 58%. Six-minute walk test 380 m with desaturation up to 89%. CT chest: centrilobular emphysema in the upper lobes, no suspicious lesions. Eosinophils 220/µl, alpha-1-antitrypsin normal, NT-proBNP normal.",
+    "fr": "EXAMENS COMPLÉMENTAIRES Spirométrie après bronchodilatation : FEV1 1,52 l (51 %), FVC 3,10 l (80 %), FEV1/FVC 0,49, non significativement réversible. DLCO 58%. Test de marche de six minutes sur 380 m avec désaturation jusqu'à 89 %. TDM thoracique : emphysème centrolobulaire des lobes supérieurs, pas de lésion suspecte. Éosinophiles 220/µl, alpha-1-antitrypsine normale, NT-proBNP normale."
+  },
+  "DIAGNOSE COPD GOLD 2, groep E, met emfyseem. Actief roker. Lichte desaturatie bij inspanning.": {
+    "en": "DIAGNOSIS COPD GOLD 2, group E, with emphysema. Active smoker. Slight desaturation with exertion.",
+    "fr": "DIAGNOSTIC BPCO GOLD 2, groupe E, avec emphysème. Fumeur actif. Légère désaturation à l'effort."
+  },
+  "BELEID We vervangen tiotropium door tiotropium/olodaterol (Spiolto Respimat), twee inhalaties eenmaal daags. Salbutamol voortaan met voorzetkamer. Geen inhalatiecorticoïd op dit moment; we heroverwegen dit bij een nieuwe opstoot. Paul wil stoppen met roken: hij gaat naar de tabacoloog en start nicotinevervanging. We vragen ambulante longrevalidatie aan. Graag uw hulp voor de vaccinaties tegen griep, pneumokokken, COVID-19 en RSV. Hij kreeg een schriftelijk actieplan bij een opstoot. Gezien de prostaatvergroting volgen we plasklachten op. Herevaluatie over drie maanden met spirometrie. Hij weet dat hij 112 belt bij ernstige kortademigheid in rust, blauwe lippen of sufheid, en dezelfde dag contact opneemt bij een opstoot of bloed in het slijm.": {
+    "en": "PLAN We replace tiotropium with tiotropium/olodaterol (Spiolto Respimat), two inhalations once a day. Salbutamol from now on with spacer. No inhaled corticoid at this time; we will reconsider this in the event of a new exacerbation. Paul wants to quit smoking: he goes to the tobaccologist and starts nicotine replacement. We request outpatient pulmonary rehabilitation. Please help with vaccinations against flu, pneumococcal, COVID-19 and RSV. He received a written action plan in the event of an exacerbation. Given the prostate enlargement, we monitor urinary complaints. Re-evaluation in three months with spirometry. He knows to call 112 in case of severe shortness of breath at rest, blue lips or drowsiness, and to contact him the same day in case of a exacerbation or blood in the mucus.",
+    "fr": "CONDUITE À TENIR On remplace le tiotropium par du tiotropium/olodaterol (Spiolto Respimat), deux inhalations une fois par jour. Salbutamol désormais avec espaceur. Pas de corticoïde inhalé pour le moment ; nous reconsidérerons cela en cas de nouvelle exacerbation. Paul veut arrêter de fumer : il se rend chez le tabacologue et se met aux substituts nicotiniques. Nous demandons une rééducation pulmonaire ambulatoire. S'il vous plaît, aidez-nous à vous faire vacciner contre la grippe, le pneumocoque, le COVID-19 et le VRS. Il a reçu un plan d'action écrit en cas d'exacerbation. Compte tenu de l’hypertrophie de la prostate, nous surveillons les plaintes urinaires. Réévaluation à trois mois avec spirométrie. Il sait appeler le 112 en cas d'essoufflement sévère au repos, de lèvres bleues ou de somnolence, et le contacter le jour même en cas de exacerbation ou de sang dans les glaires."
+  },
+  "Met vriendelijke groeten, Dr. Andreas Vesalius, pneumoloog": {
+    "en": "Kind regards, Dr. Andreas Vesalius, pneumologist",
+    "fr": "Cordialement, Dr Andreas Vesalius, pneumologue"
+  },
+  "COPD · maand 3": {
+    "en": "COPD · month 3",
+    "fr": "COPD · mois 3"
+  },
+  "Inhalatietherapie + rookstop · maand 3 · CAT ingevuld": {
+    "en": "Inhalation therapy + smoking cessation · month 3 · CAT completed",
+    "fr": "Thérapie par inhalation + arrêt du tabac · mois 3 · CAT terminé"
+  },
+  "Na opname voor opstoot · week 4": {
+    "en": "After admission for exacerbation · week 4",
+    "fr": "Après admission pour exacerbation · semaine 4"
+  },
+  "Longrevalidatie · einde": {
+    "en": "Pulmonary rehabilitation · end",
+    "fr": "Rééducation pulmonaire · fin"
+  },
+  "Meldt sinds twee dagen meer kortademigheid, groen slijm en koorts (38,4 °C). Mogelijke opstoot. Neem vandaag contact op.": {
+    "en": "Reports increased shortness of breath, green mucus and fever (38.4 °C) for the past two days. Possible exacerbation. Get in touch today.",
+    "fr": "Il signale une augmentation de l'essoufflement, du mucus vert et de la fièvre (38,4 °C) au cours des deux derniers jours. Poussée possible. Contactez-nous dès aujourd'hui."
+  },
+  "Hoe gaat het met uw ademhaling sinds uw vorige consult?": {
+    "en": "How has your breathing been since your last consultation?",
+    "fr": "Comment est votre respiration depuis votre dernière consultation ?"
+  },
+  "Beter. Ik rook al zeven weken niet meer, en de Ventolin heb ik nog maar één keer per dag nodig.": {
+    "en": "Better. I haven't smoked for seven weeks, and I only need the Ventolin once a day.",
+    "fr": "Mieux. Je n'ai pas fumé depuis sept semaines et je n'ai besoin du Ventolin qu'une fois par jour."
+  },
+  "Proficiat. Is er iets dat nog niet lukt?": {
+    "en": "Congratulations. Is there something that still isn't working?",
+    "fr": "Félicitations. Y a-t-il quelque chose qui ne fonctionne toujours pas ?"
+  },
+  "Het hele rondje met de hond. Ik haal nu 1 km, met één pauze.": {
+    "en": "The whole walk with the dog. I now reach 1 km, with one break.",
+    "fr": "Toute la promenade avec le chien. J'arrive maintenant à 1 km, avec une pause."
+  },
+  "Heeft u bloed opgehoest, koorts gehad, of meer of groen slijm?": {
+    "en": "Have you coughed up blood, had a fever, or more or green mucus?",
+    "fr": "Avez-vous craché du sang, eu de la fièvre, ou davantage de mucus vert ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tel."
+  },
+  "CAT (0 tot 40, lager = beter)": {
+    "en": "CAT (0 to 40, lower = better)",
+    "fr": "CAT (0 à 40, inférieur = meilleur)"
+  },
+  "mMRC (0 tot 4, lager = beter)": {
+    "en": "mMRC (0 to 4, lower = better)",
+    "fr": "mMRC (0 à 4, inférieur = meilleur)"
+  },
+  "2 het voorbije jaar": {
+    "en": "2 in the past year",
+    "fr": "2 au cours de la dernière année"
+  },
+  "15 sigaretten per dag": {
+    "en": "15 cigarettes a day",
+    "fr": "15 cigarettes par jour"
+  },
+  "Rookvrij sinds 7 weken": {
+    "en": "Non-smoking for 7 weeks",
+    "fr": "Non-fumeur pendant 7 semaines"
+  },
+  "Noodpuffer": {
+    "en": "Emergency puffer",
+    "fr": "Injecteur d'urgence"
+  },
+  "4 à 5× per dag": {
+    "en": "4 to 5 times a day",
+    "fr": "4 à 5 fois par jour"
+  },
+  "1× per dag": {
+    "en": "1× a day",
+    "fr": "1× par jour"
+  },
+  "Wandelen met de hond": {
+    "en": "Walking the dog",
+    "fr": "Promener le chien"
+  },
+  "500 m": {
+    "en": "500 m",
+    "fr": "500 m"
+  },
+  "1 km met één pauze": {
+    "en": "1 km with one break",
+    "fr": "1 km avec une pause"
+  },
+  "Longrevalidatie": {
+    "en": "Pulmonary rehabilitation",
+    "fr": "Rééducation pulmonaire"
+  },
+  "n.v.t.": {
+    "en": "N/A",
+    "fr": "Sans objet"
+  },
+  "30 van 36 sessies": {
+    "en": "30 of 36 sessions",
+    "fr": "30 sur 36 séances"
+  },
+  "Vissen": {
+    "en": "Pisces",
+    "fr": "Poissons"
+  },
+  "Lukt niet meer": {
+    "en": "Doesn't work anymore",
+    "fr": "Ne fonctionne plus"
+  },
+  "Met de auto tot aan het water": {
+    "en": "By car to the water",
+    "fr": "En voiture jusqu'à l'eau"
+  },
+  "Inhalatietherapie + rookstop (Paul)": {
+    "en": "Inhalation therapy + smoking cessation (Paul)",
+    "fr": "Thérapie par inhalation + arrêt du tabac (Paul)"
+  },
+  "Week 2": {
+    "en": "Week 2",
+    "fr": "Semaine 2"
+  },
+  "Start nieuwe inhalator": {
+    "en": "Start new inhaler",
+    "fr": "Démarrer un nouvel inhalateur"
+  },
+  "Inname, techniek, droge mond, plasklachten, noodpuffer, rookstatus": {
+    "en": "Intake, technique, dry mouth, urinary complaints, emergency puffer, smoking status",
+    "fr": "Prise, technique, bouche sèche, troubles urinaires, inhalateur d'urgence, statut tabagique"
+  },
+  "Maand 3": {
+    "en": "Month 3",
+    "fr": "Mois 3"
+  },
+  "Opvolging COPD": {
+    "en": "Succession COPD",
+    "fr": "Succession COPD"
+  },
+  "CAT, mMRC, opstoten, rookstatus, noodpuffer, wandelafstand, slaap, hobby's, open vragen, rode vlaggen": {
+    "en": "CAT, mMRC, exacerbations, smoking status, emergency puffer, walking distance, sleep, hobbies, open questions, red flags",
+    "fr": "CAT, mMRC, exacerbations, statut tabagique, inhalateur d'urgence, distance de marche, sommeil, loisirs, questions ouvertes, signaux d'alarme"
+  },
+  "Maand 12": {
+    "en": "Month 12",
+    "fr": "Mois 12"
+  },
+  "Opvolging COPD + welzijn": {
+    "en": "Follow-up COPD + well-being",
+    "fr": "Suivi COPD + bien-être"
+  },
+  "Idem, aangevuld met EQ-5D-5L en vaccinaties": {
+    "en": "The same, supplemented with EQ-5D-5L and vaccinations",
+    "fr": "Le même, complété par EQ-5D-5L et vaccinations"
+  },
+  "Start": {
+    "en": "Go",
+    "fr": "Allez"
+  },
+  "Doelen revalidatie": {
+    "en": "Rehabilitation goals",
+    "fr": "Objectifs de réadaptation"
+  },
+  "CAT, mMRC, persoonlijke doelen": {
+    "en": "CAT, mMRC, personal goals",
+    "fr": "CAT, mMRC, objectifs personnels"
+  },
+  "Einde (maand 3)": {
+    "en": "End (month 3)",
+    "fr": "Fin (mois 3)"
+  },
+  "Uitkomst revalidatie": {
+    "en": "Outcome rehabilitation",
+    "fr": "Résultat réadaptation"
+  },
+  "CAT, mMRC, doelen bereikt, PREM": {
+    "en": "CAT, mMRC, goals achieved, PREM",
+    "fr": "CAT, mMRC, objectifs atteints, PREM"
+  },
+  "Na opname voor opstoot": {
+    "en": "After admission for a exacerbation",
+    "fr": "Après une admission pour exacerbation"
+  },
+  "Dag 3 na ontslag": {
+    "en": "Day 3 after discharge",
+    "fr": "Jour 3 après la sortie"
+  },
+  "Thuis na opname": {
+    "en": "At home after admission",
+    "fr": "À la maison après l'admission"
+  },
+  "Kortademigheid, cortisone en antibiotica afgewerkt, actieplan, controle afgesproken": {
+    "en": "Shortness of breath, cortisone and antibiotics finished, action plan, check-up agreed",
+    "fr": "Essoufflement, cortisone et antibiotiques terminés, plan d'action, check-up convenu"
+  },
+  "Week 4": {
+    "en": "Week 4",
+    "fr": "Semaine 4"
+  },
+  "Herstel na opstoot": {
+    "en": "Recovery after exacerbation",
+    "fr": "Récupération après une exacerbation"
+  },
+  "CAT, terug op het oude niveau, rode vlaggen": {
+    "en": "CAT, back to old levels, red flags",
+    "fr": "CAT, retour à l'ancien niveau, drapeaux rouges"
+  },
+  "Rookstop": {
+    "en": "Stop smoking",
+    "fr": "Arrêter de fumer"
+  },
+  "Week 1, 4 en 12": {
+    "en": "Weeks 1, 4 and 12",
+    "fr": "Semaines 1, 4 et 12"
+  },
+  "Rookvrij": {
+    "en": "Non-smoking",
+    "fr": "Non-fumeur"
+  },
+  "Rookstatus, ontwenning, nicotinevervanging, steun": {
+    "en": "Smoking status, withdrawal, nicotine replacement, support",
+    "fr": "Statut tabagique, sevrage, substitut nicotinique, accompagnement"
+  },
+  "De opvolging volgt de behandeling die de arts kiest. Wordt Paul later opgenomen voor een opstoot, of start hij longrevalidatie, dan schakelt de opvolging mee.": {
+    "en": "Follow-up follows the treatment chosen by the doctor. If Paul is admitted later for a exacerbation, or if he starts pulmonary rehabilitation, the follow-up will follow suit.",
+    "fr": "Le suivi suit le traitement choisi par le médecin. Si Paul est admis plus tard pour une exacerbation, ou s'il entame une rééducation pulmonaire, le suivi suivra."
+  },
+  "Elke vragenlijst gaat opnieuw de rode vlaggen na.": {
+    "en": "Every questionnaire checks for red flags again.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte."
+  },
+  "Ik had nooit gedacht dat ik zou stoppen met roken. De pleisters helpen, en in de revalidatie zie ik mannen die er slechter aan toe zijn. Dat is genoeg motivatie.": {
+    "en": "I never thought I would quit smoking. The plasters help, and in rehabilitation I see men who are in worse shape. That's enough motivation.",
+    "fr": "Je n'ai jamais pensé que j'arrêterais de fumer. Les pansements aident, et en rééducation je vois des hommes qui sont dans un état pire. C'est assez de motivation."
+  },
+  "Neemt u geneesmiddelen of puffers? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Are you taking medicines or puffers? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ou des inhalateurs ? Vous pouvez simplement envoyer une photo de votre programme de médicaments, une ordonnance ou les boîtes."
+  },
+  "Dank u, ik heb 4 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 4 medicines:",
+    "fr": "Merci, j’ai trouvé 4 médicaments :"
+  },
+  "Ja. De Duodart was ik vergeten, die is voor de plas. De Ventolin neem ik nu wel 4 à 5 keer per dag.": {
+    "en": "Yes. I forgot the Duodart, it's for the puddle. I now take the Ventolin 4 to 5 times a day.",
+    "fr": "Oui. J'ai oublié le Duodart, c'est pour la flaque d'eau. Je prends désormais le Ventolin 4 à 5 fois par jour."
+  },
+  "Genoteerd. Gebruikt u de Ventolin met een voorzetkamer?": {
+    "en": "Noted. Do you use the Ventolin with a spacer?",
+    "fr": "Noté. Utilisez-vous le Ventolin avec une entretoise ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Neemt u bloedverdunners, zoals Marevan, Xarelto of Eliquis?": {
+    "en": "Are you taking blood thinners, such as Marevan, Xarelto or Eliquis?",
+    "fr": "Prenez-vous des anticoagulants, comme Marevan, Xarelto ou Eliquis ?"
+  },
+  "Apotheek Sint-Jozef · Medicatieschema · P. Bronchus, ° 22-08-1962": {
+    "en": "Sint-Jozef Pharmacy · Medication schedule · P. Bronchus, ° 22-08-1962",
+    "fr": "Pharmacie Sint-Jozef · Calendrier des médicaments · P. Bronchus, ° 22-08-1962"
+  },
+  "Spiriva Respimat 2,5 microgram oplossing voor inhalatie": {
+    "en": "Spiriva Respimat 2.5 microgram solution for inhalation",
+    "fr": "Spiriva Respimat 2,5 microgrammes, solution pour inhalation"
+  },
+  "2 inhalaties 1× per dag, 's ochtends": {
+    "en": "2 inhalations 1× per day, in the morning",
+    "fr": "2 inhalations 1× par jour, le matin"
+  },
+  "Ventolin 100 microgram aërosol": {
+    "en": "Ventolin 100 microgram aerosol",
+    "fr": "Ventolin Aérosol de 100 microgrammes"
+  },
+  "1 à 2 puffs bij kortademigheid": {
+    "en": "1 to 2 puffs for shortness of breath",
+    "fr": "1 à 2 bouffées en cas d'essoufflement"
+  },
+  "Amlor 5 mg capsules": {
+    "en": "Amlor 5mg capsules",
+    "fr": "Gélules Amlor 5 mg"
+  },
+  "1 capsule 's ochtends": {
+    "en": "1 capsule in the morning",
+    "fr": "1 gélule le matin"
+  },
+  "Duodart 0,5 mg/0,4 mg harde capsules": {
+    "en": "Duodart 0.5 mg/0.4 mg hard capsules",
+    "fr": "Duodart 0.5 mg/0,4 mg gélules"
+  },
+  "1 capsule 's avonds": {
+    "en": "1 capsule in the evening",
+    "fr": "1 gélule le soir"
+  },
+  "Spiriva Respimat": {
+    "en": "Spiriva Respimat",
+    "fr": "Spiriva Respimat"
+  },
+  "Tiotropium": {
+    "en": "Tiotropium",
+    "fr": "Tiotropium"
+  },
+  "2,5 µg per inhalatie": {
+    "en": "2.5 µg per inhalation",
+    "fr": "2,5 µg par inhalation"
+  },
+  "Inhalatievloeistof (Respimat)": {
+    "en": "Inhalation fluid (Respimat)",
+    "fr": "Liquide pour inhalation (Respimat)"
+  },
+  "COPD (onderhoud)": {
+    "en": "COPD (maintenance)",
+    "fr": "COPD (entretien)"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Spiriva Respimat 2,5 µg · 2 inhalaties 1× per dag ’s ochtends": {
+    "en": "Spiriva Respimat 2.5 µg 2 inhalations 1x per day in the morning",
+    "fr": "Spiriva Respimat 2,5 µg 2 inhalations 1x par jour le matin"
+  },
+  "Ventolin": {
+    "en": "Ventolin",
+    "fr": "Ventoline"
+  },
+  "Salbutamol": {
+    "en": "Salbutamol",
+    "fr": "Salbutamol"
+  },
+  "100 µg per puff": {
+    "en": "100 µg per puff",
+    "fr": "100 µg par bouffée"
+  },
+  "Dosisaërosol": {
+    "en": "Metered-dose aerosol",
+    "fr": "Aérosol-doseur"
+  },
+  "Bij nood, nu 4 à 5× per dag, zonder voorzetkamer": {
+    "en": "In case of emergency, now 4 to 5 times a day, without a spacer",
+    "fr": "En cas d'urgence, désormais 4 à 5 fois par jour, sans espaceur"
+  },
+  "Kortademigheid (noodpuffer)": {
+    "en": "Shortness of breath (emergency breathing)",
+    "fr": "Essoufflement (respiration d'urgence)"
+  },
+  "Foto in chat + chat": {
+    "en": "Photo in chat + chat",
+    "fr": "Photo dans le chat + chat"
+  },
+  "Ventolin 100 µg · 1 à 2 puffs bij kortademigheid": {
+    "en": "Ventolin 100 µg 1 to 2 puffs for shortness of breath",
+    "fr": "Ventolin 100 µg 1 à 2 bouffées en cas d'essoufflement"
+  },
+  "Amlor": {
+    "en": "Amlor",
+    "fr": "Amlor"
+  },
+  "Amlodipine": {
+    "en": "Amlodipine",
+    "fr": "Amlodipine"
+  },
+  "5 mg": {
+    "en": "5 mg",
+    "fr": "5 mg"
+  },
+  "Capsule": {
+    "en": "Capsule",
+    "fr": "Gélule"
+  },
+  "1× per dag, 's ochtends": {
+    "en": "1× a day, in the morning",
+    "fr": "1× par jour, le matin"
+  },
+  "Hypertensie": {
+    "en": "Hypertension",
+    "fr": "Hypertension"
+  },
+  "Amlor 5 mg · 1× per dag ’s ochtends": {
+    "en": "Amlor 5 mg · 1x per day in the morning",
+    "fr": "Amlor 5 mg · 1x par jour le matin"
+  },
+  "Duodart": {
+    "en": "Duodart",
+    "fr": "Duodart"
+  },
+  "Dutasteride + tamsulosine": {
+    "en": "Dutasteride + tamsulosin",
+    "fr": "Dutastéride + tamsulosine"
+  },
+  "0,5 mg / 0,4 mg": {
+    "en": "0.5 mg / 0,4 mg",
+    "fr": "0.5 mg / 0,4 mg"
+  },
+  "1× per dag, 's avonds": {
+    "en": "1× a day, in the evening",
+    "fr": "1× par jour, le soir"
+  },
+  "Prostaatvergroting": {
+    "en": "Prostate enlargement",
+    "fr": "L'élargissement de la prostate"
+  },
+  "Duodart 0,5 mg/0,4 mg · 1× per dag ’s avonds": {
+    "en": "Duodart 0.5 mg/0,4 mg 1x per day in the evening",
+    "fr": "Duodart 0.5 mg/0,4 mg 1x par jour le soir"
+  },
+  "Niet zelf vermeld": {
+    "en": "Not mentioned by the patient",
+    "fr": "Non mentionné spontanément"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Let op": {
+    "en": "Caution",
+    "fr": "Attention"
+  },
+  "Tiotropium bij prostaatvergroting: plasklachten nagaan": {
+    "en": "Tiotropium for prostate enlargement: check urinary complaints",
+    "fr": "Tiotropium pour l'hypertrophie de la prostate : vérifier les troubles urinaires"
+  },
+  "4 à 5× per dag, zonder voorzetkamer": {
+    "en": "4 to 5 times a day, without spacer",
+    "fr": "4 à 5 fois par jour, sans espaceur"
+  },
+  "Geen": {
+    "en": "None",
+    "fr": "Aucun"
+  },
+  "Bevestigd door patiënt": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par la patiente"
+  },
+  "use client": {
+    "en": "useclient",
+    "fr": "utiliser le client"
+  },
+  "Paul Bronchus": {
+    "en": "Paul Bronchus",
+    "fr": "Paul Bronchus"
+  },
+  "2 patiënten doorgestuurd naar een collega": {
+    "en": "2 patients referred to a colleague",
+    "fr": "2 patients orientés vers un collègue"
+  },
+  "Nooit": {
+    "en": "Never",
+    "fr": "Jamais"
+  },
+  "1 keer": {
+    "en": "1 time",
+    "fr": "1 fois"
+  },
+  "2 keer of meer": {
+    "en": "2 times or more",
+    "fr": "2 fois ou plus"
+  },
+  "Pneumologie": {
+    "en": "Pneumology",
+    "fr": "Pneumologie"
+  },
+  "Slaapapneu": {
+    "en": "Sleep apnea",
+    "fr": "Apnée du sommeil"
+  },
+  "mMRC": {
+    "en": "mMRC",
+    "fr": "mMRC"
+  },
+  "Check-in maand 3": {
+    "en": "Month 3 check-in",
+    "fr": "Point au mois 3"
+  },
+  "Baseline → maand 3": {
+    "en": "Baseline → month 3",
+    "fr": "Bilan initial → mois 3"
+  },
+  "Rookvrij · 7 weken": {
+    "en": "Smoke-free · 7 weeks",
+    "fr": "Sans fumée · 7 semaines"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  }
+}

@@ -1,0 +1,1086 @@
+{
+  "M. Metatarsus": {
+    "en": "M. Metatarsus",
+    "fr": "M. Metatarsus"
+  },
+  "MM": {
+    "en": "MM",
+    "fr": "MM"
+  },
+  "telefoon": {
+    "en": "phone",
+    "fr": "téléphone"
+  },
+  "Diabetes type 2, wonde onder de bal van de grote teen, voet rood en warm sinds gisteren": {
+    "en": "Type 2 diabetes, wound under the ball of the big toe, foot red and warm since yesterday",
+    "fr": "Diabète de type 2, plaie sous l’avant-pied au niveau du gros orteil, pied rouge et chaud depuis hier"
+  },
+  "Vandaag contact": {
+    "en": "Contact today",
+    "fr": "Contact aujourd’hui"
+  },
+  "S. Calcaneus": {
+    "en": "S. Calcaneus",
+    "fr": "S. Calcaneus"
+  },
+  "SC": {
+    "en": "SC",
+    "fr": "SC"
+  },
+  "Hielpijn rechts sinds 4 maanden, startpijn 's ochtends, loopster, verwezen door huisarts": {
+    "en": "Right heel pain for 4 months, pain on the first steps in the morning, runner, referred by GP",
+    "fr": "Douleur au talon droit depuis 4 mois, douleur aux premiers pas le matin, coureuse, adressée par le médecin traitant"
+  },
+  "Biomechanica en sport": {
+    "en": "Biomechanics and sport",
+    "fr": "Biomécanique et sport"
+  },
+  "B. Navicularis": {
+    "en": "B. Navicularis",
+    "fr": "B. Navicularis"
+  },
+  "BN": {
+    "en": "BN",
+    "fr": "BN"
+  },
+  "Pijn middenvoet bij elke stap sinds loopvolume verdubbelde, drukpijn op het bot · beeldvorming via de huisarts": {
+    "en": "Midfoot pain with every step since doubling running volume, bony tenderness · imaging via the GP",
+    "fr": "Douleur du médio-pied à chaque pas depuis le doublement du volume de course, douleur osseuse à la pression · imagerie via le médecin traitant"
+  },
+  "Advies huisarts": {
+    "en": "GP advice",
+    "fr": "Avis du médecin traitant"
+  },
+  "N. Tibialis": {
+    "en": "N. Tibialis",
+    "fr": "N. Tibialis"
+  },
+  "NT": {
+    "en": "NT",
+    "fr": "NT"
+  },
+  "Branderige, tintelende voetzool, 's nachts erger · neurologie via de huisarts": {
+    "en": "Burning, tingling sole, worse at night · neurology via the GP",
+    "fr": "Brûlures et fourmillements de la plante du pied, aggravés la nuit · neurologie via le médecin traitant"
+  },
+  "K. Clavus": {
+    "en": "K. Clavus",
+    "fr": "K. Clavus"
+  },
+  "KC": {
+    "en": "KC",
+    "fr": "KC"
+  },
+  "Pijnlijke likdoorn onder de voorvoet, geen diabetes": {
+    "en": "Painful corn under the forefoot, no diabetes",
+    "fr": "Cor douloureux sous l’avant-pied, pas de diabète"
+  },
+  "Voetverzorging": {
+    "en": "Foot care",
+    "fr": "Soins des pieds"
+  },
+  "A. Achilles": {
+    "en": "A. Achilles",
+    "fr": "A. Achilles"
+  },
+  "AA": {
+    "en": "AA",
+    "fr": "AA"
+  },
+  "Vraag over afspraak": {
+    "en": "Question about an appointment",
+    "fr": "Question concernant un rendez-vous"
+  },
+  "Diabetes met een wonde onder de grote teen en een rode, warme voet. Secretariaat belt vandaag terug.": {
+    "en": "Diabetes with a wound under the big toe and a red, warm foot. Reception will call back today.",
+    "fr": "Diabète avec plaie sous le gros orteil et pied rouge et chaud. Le secrétariat rappelle aujourd’hui."
+  },
+  "Controle achillespees, steunzolen week 6": {
+    "en": "Achilles tendon review, orthoses week 6",
+    "fr": "Contrôle du tendon d’Achille, orthèses plantaires à la semaine 6"
+  },
+  "Dringend · wonde bij diabetes, in afwachting van voetkliniek": {
+    "en": "Urgent · diabetic wound, awaiting the diabetic foot clinic",
+    "fr": "Urgent · plaie chez une personne diabétique, en attente de la clinique du pied"
+  },
+  "Voetverzorging, likdoorn": {
+    "en": "Foot care, corn",
+    "fr": "Soins des pieds, cor"
+  },
+  "Nieuwe patiënte · hielpijn, voet- en loopanalyse": {
+    "en": "New patient · heel pain, foot and gait analysis",
+    "fr": "Nouvelle patiente · douleur au talon, analyse du pied et de la marche"
+  },
+  "O. Unguis": {
+    "en": "O. Unguis",
+    "fr": "O. Unguis"
+  },
+  "OU": {
+    "en": "OU",
+    "fr": "OU"
+  },
+  "Nagelingreep teen rechts": {
+    "en": "Nail procedure, right toe",
+    "fr": "Intervention unguéale, orteil droit"
+  },
+  "L. Hallux": {
+    "en": "L. Hallux",
+    "fr": "L. Hallux"
+  },
+  "LH": {
+    "en": "LH",
+    "fr": "LH"
+  },
+  "Afhalen steunzolen": {
+    "en": "Collection of orthoses",
+    "fr": "Retrait des orthèses plantaires"
+  },
+  "Kunt u mij vertellen wat de aanleiding is van uw klachten en sinds wanneer u daar last van heeft?": {
+    "en": "Could you tell me what brought on your symptoms and how long you have had them?",
+    "fr": "Pouvez-vous me dire ce qui a déclenché vos symptômes et depuis quand vous les ressentez ?"
+  },
+  "Al vier maanden pijn onder mijn rechterhiel. Het begon toen ik meer ging lopen, met nieuwe schoenen.": {
+    "en": "I’ve had pain under my right heel for four months. It started when I began running more, with new shoes.",
+    "fr": "J’ai mal sous le talon droit depuis quatre mois. Cela a commencé quand je me suis mise à courir davantage, avec de nouvelles chaussures."
+  },
+  "Hoe erg is de pijn bij de eerste stappen 's ochtends, op 10? En na een lange werkdag?": {
+    "en": "How bad is the pain on your first steps in the morning, out of 10? And after a long working day?",
+    "fr": "Quelle est l’intensité de la douleur aux premiers pas le matin, sur 10 ? Et après une longue journée de travail ?"
+  },
+  "'s Ochtends 7, na een dienst van 12 uur een 6. Na tien minuten stappen zakt het naar 3.": {
+    "en": "In the morning 7, and after a 12-hour shift 6. After ten minutes of walking it drops to 3.",
+    "fr": "Le matin 7, et après un service de 12 heures 6. Après dix minutes de marche, elle descend à 3."
+  },
+  "Voelt u tintelingen, branden of een doof gevoel in uw voet?": {
+    "en": "Do you feel tingling, burning or numbness in your foot?",
+    "fr": "Ressentez-vous des fourmillements, des brûlures ou un engourdissement du pied ?"
+  },
+  "Reden van consultatie": {
+    "en": "Reason for consultation",
+    "fr": "Motif de consultation"
+  },
+  "Aanleiding": {
+    "en": "Presenting complaint",
+    "fr": "Motif"
+  },
+  "Pijn onder de hiel rechts, mediaal. Vermoeden van plantaire fasciitis volgens de huisarts, verwezen voor steunzolen.": {
+    "en": "Pain beneath the right heel, medially. GP suspects plantar fasciitis, referred for orthoses.",
+    "fr": "Douleur sous le talon droit, du côté médial. Suspicion de fasciite plantaire selon le médecin traitant, adressée pour des orthèses plantaires."
+  },
+  "Duur": {
+    "en": "Duration",
+    "fr": "Durée"
+  },
+  "Vier maanden": {
+    "en": "Four months",
+    "fr": "Quatre mois"
+  },
+  "Zijde": {
+    "en": "Side",
+    "fr": "Côté"
+  },
+  "Rechts (links klachtenvrij)": {
+    "en": "Right (left symptom-free)",
+    "fr": "Droit (gauche asymptomatique)"
+  },
+  "Aard van de pijn": {
+    "en": "Nature of the pain",
+    "fr": "Caractéristiques de la douleur"
+  },
+  "Eerste stappen 's ochtends": {
+    "en": "First steps in the morning",
+    "fr": "Premiers pas le matin"
+  },
+  "7/10, stekend, \"alsof ik op een steentje stap\"": {
+    "en": "7/10, stabbing, “as if I’m stepping on a small stone”",
+    "fr": "7/10, en coup d’aiguille, « comme si je marchais sur un petit caillou »"
+  },
+  "Na 10 minuten stappen": {
+    "en": "After 10 minutes of walking",
+    "fr": "Après 10 minutes de marche"
+  },
+  "Na een dienst van 12 uur": {
+    "en": "After a 12-hour shift",
+    "fr": "Après un service de 12 heures"
+  },
+  "Wanneer heb je pijn": {
+    "en": "When do you have pain?",
+    "fr": "Quand avez-vous mal ?"
+  },
+  "Erger bij": {
+    "en": "Worse with",
+    "fr": "Aggravation"
+  },
+  "Eerste stappen na rust, lang staan, blootsvoets op tegels, na het lopen": {
+    "en": "First steps after rest, prolonged standing, barefoot on tiles, after running",
+    "fr": "Premiers pas après le repos, station debout prolongée, pieds nus sur du carrelage, après la course"
+  },
+  "Beter bij": {
+    "en": "Better with",
+    "fr": "Soulagement"
+  },
+  "Inlopen, schoenen met wat hak, ijs, ibuprofen": {
+    "en": "Walking it off, shoes with a slight heel, ice, ibuprofen",
+    "fr": "Après quelques pas, chaussures avec un léger talon, glace, ibuprofène"
+  },
+  "Uitlokkend moment": {
+    "en": "Triggering event",
+    "fr": "Facteur déclenchant"
+  },
+  "Begin": {
+    "en": "Onset",
+    "fr": "Début"
+  },
+  "Loopvolume van 20 naar 35 km per week, nieuwe loopschoenen met 4 mm drop": {
+    "en": "Running volume increased from 20 to 35 km per week, new running shoes with a 4 mm drop",
+    "fr": "Volume de course passé de 20 à 35 km par semaine, nouvelles chaussures de course avec un drop de 4 mm"
+  },
+  "Rode vlaggen": {
+    "en": "Red flags",
+    "fr": "Signes d’alerte"
+  },
+  "Tintelingen of doof gevoel": {
+    "en": "Tingling or numbness",
+    "fr": "Fourmillements ou engourdissement"
+  },
+  "Nee": {
+    "en": "No",
+    "fr": "Non"
+  },
+  "Zwelling, roodheid, nachtpijn": {
+    "en": "Swelling, redness, night pain",
+    "fr": "Gonflement, rougeur, douleur nocturne"
+  },
+  "Diabetes, wonde aan de voet": {
+    "en": "Diabetes, foot wound",
+    "fr": "Diabète, plaie du pied"
+  },
+  "Schoeisel": {
+    "en": "Footwear",
+    "fr": "Chaussures"
+  },
+  "Loopschoenen": {
+    "en": "Running shoes",
+    "fr": "Chaussures de course"
+  },
+  "4 mm drop, ±600 km": {
+    "en": "4 mm drop, ±600 km",
+    "fr": "Drop de 4 mm, ±600 km"
+  },
+  "Werkschoenen": {
+    "en": "Work shoes",
+    "fr": "Chaussures de travail"
+  },
+  "Klompen, twee jaar oud": {
+    "en": "Clogs, two years old",
+    "fr": "Sabots, portés depuis deux ans"
+  },
+  "Medische achtergrond": {
+    "en": "Medical history",
+    "fr": "Antécédents médicaux"
+  },
+  "Eerdere behandeling": {
+    "en": "Previous treatment",
+    "fr": "Traitements antérieurs"
+  },
+  "Twee weken rust, ijs, rekoefeningen van YouTube, ibuprofen. Telkens tijdelijk beter.": {
+    "en": "Two weeks’ rest, ice, stretching exercises from YouTube, ibuprofen. Temporary improvement each time.",
+    "fr": "Deux semaines de repos, glace, étirements trouvés sur YouTube, ibuprofène. Amélioration temporaire à chaque fois."
+  },
+  "Beeldvorming elders": {
+    "en": "Imaging elsewhere",
+    "fr": "Imagerie réalisée ailleurs"
+  },
+  "Echo bij de huisarts, september 2026: plantaire fascia rechts 6,1 mm, links 3,4 mm": {
+    "en": "Ultrasound at the GP, September 2026: right plantar fascia 6.1 mm, left 3.4 mm",
+    "fr": "Échographie chez le médecin traitant, septembre 2026 : fascia plantaire droit 6,1 mm, gauche 3,4 mm"
+  },
+  "Voorgeschiedenis": {
+    "en": "Medical history",
+    "fr": "Antécédents"
+  },
+  "Hypothyreoïdie sinds 2019, keizersnede 2012": {
+    "en": "Hypothyroidism since 2019, caesarean section in 2012",
+    "fr": "Hypothyroïdie depuis 2019, césarienne en 2012"
+  },
+  "Allergieën": {
+    "en": "Allergies",
+    "fr": "Allergies"
+  },
+  "Kleefpleister (jeuk en roodheid)": {
+    "en": "Adhesive dressings (itching and redness)",
+    "fr": "Pansements adhésifs (démangeaisons et rougeurs)"
+  },
+  "Bloedverdunners": {
+    "en": "Blood thinners",
+    "fr": "Anticoagulants et antiagrégants"
+  },
+  "Familie": {
+    "en": "Family",
+    "fr": "Famille"
+  },
+  "Moeder reumatoïde artritis": {
+    "en": "Mother has rheumatoid arthritis",
+    "fr": "Mère atteinte de polyarthrite rhumatoïde"
+  },
+  "Sociale anamnese": {
+    "en": "Social history",
+    "fr": "Anamnèse sociale"
+  },
+  "Roken / alcohol": {
+    "en": "Smoking / alcohol",
+    "fr": "Tabac / alcool"
+  },
+  "Nee / 3 glazen per week": {
+    "en": "No / 3 glasses a week",
+    "fr": "Non / 3 verres par semaine"
+  },
+  "Algemeen": {
+    "en": "General",
+    "fr": "Général"
+  },
+  "Beroep": {
+    "en": "Occupation",
+    "fr": "Profession"
+  },
+  "Verpleegkundige spoedgevallen, diensten van 10 tot 12 uur": {
+    "en": "Emergency department nurse, 10- to 12-hour shifts",
+    "fr": "Infirmière aux urgences, services de 10 à 12 heures"
+  },
+  "Sport": {
+    "en": "Sport",
+    "fr": "Sport"
+  },
+  "Loopt 3× per week, ±30 km. Traint voor de 20 km door Brussel. Gestopt sinds drie weken.": {
+    "en": "Runs 3× a week, ±30 km. Training for the Brussels 20 km. Stopped three weeks ago.",
+    "fr": "Court 3× par semaine, ±30 km. Prépare les 20 km de Bruxelles. A arrêté il y a trois semaines."
+  },
+  "Hobby": {
+    "en": "Hobby",
+    "fr": "Loisir"
+  },
+  "Wandelen met de hond, tuinieren": {
+    "en": "Walking the dog, gardening",
+    "fr": "Promenades avec le chien, jardinage"
+  },
+  "Lengte / gewicht": {
+    "en": "Height / weight",
+    "fr": "Taille / poids"
+  },
+  "1,68 m / 74 kg": {
+    "en": "1.68 m / 74 kg",
+    "fr": "1,68 m / 74 kg"
+  },
+  "Leeftijd": {
+    "en": "Age",
+    "fr": "Âge"
+  },
+  "46 jaar": {
+    "en": "46 years",
+    "fr": "46 ans"
+  },
+  "Verwijzing": {
+    "en": "Referral",
+    "fr": "Orientation"
+  },
+  "Via dr. Peeters, huisarts": {
+    "en": "Via dr. Peeters, GP",
+    "fr": "Via le dr. Peeters, médecin traitant"
+  },
+  "Baseline": {
+    "en": "Baseline",
+    "fr": "Bilan initial"
+  },
+  "FFI": {
+    "en": "FFI",
+    "fr": "FFI"
+  },
+  "Diabetische voet": {
+    "en": "Diabetic foot",
+    "fr": "Pied diabétique"
+  },
+  "Jaarlijkse voetcontrole bij type 2-diabetes, eelt onder de voorvoet": {
+    "en": "Annual foot check for type 2 diabetes, callus under the forefoot",
+    "fr": "Contrôle annuel des pieds pour un diabète de type 2, callosités sous l’avant-pied"
+  },
+  "Wonde of verkleuring": {
+    "en": "Wound or discolouration",
+    "fr": "Plaie ou changement de couleur"
+  },
+  "Rode, warme of gezwollen voet": {
+    "en": "Red, warm or swollen foot",
+    "fr": "Pied rouge, chaud ou gonflé"
+  },
+  "Neuropathie": {
+    "en": "Neuropathy",
+    "fr": "Neuropathie"
+  },
+  "Tintelingen, doof gevoel": {
+    "en": "Tingling, numbness",
+    "fr": "Fourmillements, engourdissement"
+  },
+  "Ja, beide voeten, 's avonds": {
+    "en": "Yes, both feet, in the evening",
+    "fr": "Oui, les deux pieds, le soir"
+  },
+  "Laatste HbA1c": {
+    "en": "Latest HbA1c",
+    "fr": "Dernière HbA1c"
+  },
+  "7,4% (augustus 2026)": {
+    "en": "7.4% (August 2026)",
+    "fr": "7,4 % (août 2026)"
+  },
+  "Beroep / leeftijd": {
+    "en": "Occupation / age",
+    "fr": "Profession / âge"
+  },
+  "Gepensioneerd / 71 jaar": {
+    "en": "Retired / 71 years",
+    "fr": "À la retraite / 71 ans"
+  },
+  "Nagels en huid": {
+    "en": "Nails and skin",
+    "fr": "Ongles et peau"
+  },
+  "Ingegroeide teennagel grote teen rechts, rood en pijnlijk sinds 3 weken": {
+    "en": "Ingrown toenail on the right big toe, red and painful for 3 weeks",
+    "fr": "Ongle incarné du gros orteil droit, rouge et douloureux depuis 3 semaines"
+  },
+  "Koorts, uitbreidende roodheid": {
+    "en": "Fever, spreading redness",
+    "fr": "Fièvre, rougeur qui s’étend"
+  },
+  "Ja, Xarelto 20 mg": {
+    "en": "Yes, Xarelto 20 mg",
+    "fr": "Oui, Xarelto 20 mg"
+  },
+  "Twee keer eerder ingegroeid, telkens zelf geknipt": {
+    "en": "Ingrown twice before, trimmed it himself both times",
+    "fr": "Deux épisodes d’ongle incarné auparavant, coupé lui-même à chaque fois"
+  },
+  "Bouwvakker / 38 jaar": {
+    "en": "Construction worker / 38 years",
+    "fr": "Ouvrier du bâtiment / 38 ans"
+  },
+  "Hallo, mijn huisarts denkt dat ik een plantaire fasciitis heb. Kan ik een afspraak maken voor steunzolen?": {
+    "en": "Hello, my GP thinks I have plantar fasciitis. Could I book an appointment for orthoses?",
+    "fr": "Bonjour, mon médecin traitant pense que j’ai une fasciite plantaire. Puis-je prendre rendez-vous pour des orthèses plantaires ?"
+  },
+  "Vervelend om te horen. Is de pijn het ergst bij de eerste stappen 's ochtends en wordt ze beter als u wat gestapt hebt?": {
+    "en": "Sorry to hear that. Is the pain worst on your first steps in the morning, and does it improve once you have walked a little?",
+    "fr": "Je suis désolé de l’apprendre. La douleur est-elle la plus forte aux premiers pas le matin et diminue-t-elle après quelques pas ?"
+  },
+  "Ja, precies. 's Ochtends strompel ik, na tien minuten gaat het.": {
+    "en": "Yes, exactly. I hobble in the morning; after ten minutes it’s all right.",
+    "fr": "Oui, exactement. Le matin je boite, après dix minutes ça va."
+  },
+  "Heeft u diabetes, of een wonde, zwelling of roodheid aan de voet?": {
+    "en": "Do you have diabetes, or a wound, swelling or redness on your foot?",
+    "fr": "Avez-vous du diabète, ou une plaie, un gonflement ou une rougeur du pied ?"
+  },
+  "Nee, dat niet.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tout cela."
+  },
+  "Dank u. Ik plan u in voor een voet- en loopanalyse en stuur u een korte vragenlijst. Neem gerust uw loopschoenen en werkschoenen mee.": {
+    "en": "Thank you. I’ll book you in for a foot and gait analysis and send you a short questionnaire. Please bring your running shoes and work shoes.",
+    "fr": "Merci. Je vous inscris pour une analyse du pied et de la marche et vous envoie un court questionnaire. N’hésitez pas à apporter vos chaussures de course et de travail."
+  },
+  "Afspraak ingepland bij de podoloog, biomechanica en sport: hielpijn met startpijn, geen rode vlaggen": {
+    "en": "Appointment booked with the podiatrist, biomechanics and sport: heel pain on first steps, no red flags",
+    "fr": "Rendez-vous pris chez le podologue, biomécanique et sport : douleur au talon aux premiers pas, aucun signe d’alerte"
+  },
+  "Ik druk hier even aan de binnenkant van uw hiel. Zeg maar wat u voelt.": {
+    "en": "I’m going to press here on the inside of your heel. Tell me what you feel.",
+    "fr": "Je vais appuyer ici sur la face interne de votre talon. Dites-moi ce que vous ressentez."
+  },
+  "Au, ja, daar zit het. Precies daar.": {
+    "en": "Ouch, yes, that’s the spot. Right there.",
+    "fr": "Aïe, oui, c’est là. Exactement là."
+  },
+  "Nu trek ik uw grote teen omhoog, terwijl u op uw voet staat.": {
+    "en": "Now I’m lifting your big toe while you stand on your foot.",
+    "fr": "Je relève maintenant votre gros orteil pendant que vous êtes debout sur votre pied."
+  },
+  "Dat trekt onder mijn voet, tot in de hiel.": {
+    "en": "That pulls under my foot, all the way to the heel.",
+    "fr": "Cela tire sous mon pied, jusque dans le talon."
+  },
+  "Anamnese": {
+    "en": "History",
+    "fr": "Anamnèse"
+  },
+  "Pijn mediaal onder de hiel rechts sinds vier maanden. Verwezen door dr. Peeters met vermoeden van plantaire fasciitis, voor steunzolen. Startpijn 's ochtends 7/10, na 10 minuten stappen 3/10, na een dienst van 12 uur 6/10. Begonnen na toename loopvolume van 20 naar 35 km per week en nieuwe loopschoenen (4 mm drop). Verpleegkundige spoedgevallen, werkt in klompen. Rust, ijs, rekoefeningen en ibuprofen telkens tijdelijk beter. Geen tintelingen, zwelling of nachtpijn. Geen diabetes, geen bloedverdunners. Allergie voor kleefpleister.": {
+    "en": "Pain medially beneath the right heel for four months. Referred by dr. Peeters with suspected plantar fasciitis, for orthoses. Pain on first steps in the morning 7/10, after 10 minutes of walking 3/10, after a 12-hour shift 6/10. Started after increasing running volume from 20 to 35 km per week and buying new running shoes (4 mm drop). Emergency department nurse, works in clogs. Rest, ice, stretches and ibuprofen provide only temporary relief each time. No tingling, swelling or night pain. No diabetes, no blood thinners. Allergy to adhesive dressings.",
+    "fr": "Douleur médiale sous le talon droit depuis quatre mois. Adressée par le dr. Peeters pour suspicion de fasciite plantaire et réalisation d’orthèses plantaires. Douleur aux premiers pas le matin 7/10, après 10 minutes de marche 3/10, après un service de 12 heures 6/10. Apparue après une augmentation du volume de course de 20 à 35 km par semaine et l’achat de nouvelles chaussures de course (drop de 4 mm). Infirmière aux urgences, travaille en sabots. Repos, glace, étirements et ibuprofène ne soulagent que temporairement à chaque fois. Aucun fourmillement, gonflement ni douleur nocturne. Pas de diabète, aucun anticoagulant ni antiagrégant. Allergie aux pansements adhésifs."
+  },
+  "Klinisch onderzoek (statisch)": {
+    "en": "Clinical examination (static)",
+    "fr": "Examen clinique (statique)"
+  },
+  "BMI 26,2. Drukpijn mediaal tuberculum calcanei rechts. Windlass-test rechts positief. Dorsiflexie enkel met gestrekte knie rechts 5°, links 10°. Met gebogen knie rechts 15°: Silfverskiöld positief. FPI-6 rechts +8, links +5. Navicular drop rechts 11 mm, links 7 mm. Squeeze-test calcaneus negatief. Tinel tarsaletunnel negatief. Achillespees pijnvrij. Sensibiliteit en pulsaties normaal.": {
+    "en": "BMI 26.2. Tenderness at the right medial calcaneal tubercle. Positive right Windlass test. Ankle dorsiflexion with the knee extended: right 5°, left 10°. With the knee bent, right 15°: positive Silfverskiöld test. FPI-6 right +8, left +5. Navicular drop right 11 mm, left 7 mm. Calcaneal squeeze test negative. Tinel’s test at the tarsal tunnel negative. Achilles tendon pain-free. Normal sensation and pulses.",
+    "fr": "IMC 26,2. Douleur à la pression du tubercule médial du calcanéum droit. Test de Windlass positif à droite. Dorsiflexion de cheville genou tendu : droite 5°, gauche 10°. Genou fléchi : droite 15°, test de Silfverskiöld positif. FPI-6 droit +8, gauche +5. Navicular drop droit 11 mm, gauche 7 mm. Test de compression du calcanéum négatif. Signe de Tinel au tunnel tarsien négatif. Tendon d’Achille indolore. Sensibilité et pouls normaux."
+  },
+  "Dynamisch onderzoek": {
+    "en": "Dynamic examination",
+    "fr": "Examen dynamique"
+  },
+  "Verlengde pronatie in midstance rechts, vroege hielheffing rechts. Verhoogde drukpiek mediaal onder de hiel rechts.": {
+    "en": "Prolonged pronation in right midstance, early right heel rise. Increased peak pressure medially under the right heel.",
+    "fr": "Pronation prolongée en milieu d’appui à droite, décollement précoce du talon droit. Pic de pression accru sous la partie médiale du talon droit."
+  },
+  "Loopschoenen 4 mm drop, demping versleten na ±600 km. Klompen met versleten hielkap.": {
+    "en": "Running shoes with 4 mm drop, cushioning worn after ±600 km. Clogs with a worn heel counter.",
+    "fr": "Chaussures de course avec un drop de 4 mm, amorti usé après ±600 km. Sabots avec contrefort usé."
+  },
+  "Aanvullende onderzoeken": {
+    "en": "Further investigations",
+    "fr": "Examens complémentaires"
+  },
+  "Echo (september 2026, via huisarts): plantaire fascia rechts 6,1 mm, links 3,4 mm.": {
+    "en": "Ultrasound (September 2026, via GP): right plantar fascia 6.1 mm, left 3.4 mm.",
+    "fr": "Échographie (septembre 2026, via le médecin traitant) : fascia plantaire droit 6,1 mm, gauche 3,4 mm."
+  },
+  "Conclusie": {
+    "en": "Conclusion",
+    "fr": "Conclusion"
+  },
+  "Plantaire fasciopathie rechts, met verhoogde pronatie en verkorte gastrocnemius.": {
+    "en": "Right plantar fasciopathy, with increased pronation and a tight gastrocnemius.",
+    "fr": "Fasciopathie plantaire droite, avec pronation accrue et rétraction du gastrocnémien."
+  },
+  "Behandelplan": {
+    "en": "Treatment plan",
+    "fr": "Plan de traitement"
+  },
+  "Steunzolen op maat voor loop- en werkschoenen: mediale ondersteuning, diepe hielcup, zachte hielzone. Tijdelijk low-dye taping met hypoallergene tape. Oefenschema: rekken kuit en plantaire fascia, hielheffingen op een trede, om de andere dag. Schoenadvies: loopschoen 8 tot 10 mm drop, werkschoen met stevige hielkap. Lopen hervatten na twee weken pijnvrij stappen, opbouw max. 10% per week. Ibuprofen afbouwen, overleg huisarts. Herevaluatie na zes weken. Bij onvoldoende verbetering na drie maanden: via huisarts naar sportarts of fysische geneeskunde (shockwave). Vangnet: plotse scherpe pijn met zwelling onder de hiel, pijn in rust of 's nachts, tintelingen. Opvolging met FFI en NRS eerste stappen.": {
+    "en": "Custom orthoses for running shoes and work shoes: medial support, deep heel cup, soft heel zone. Temporary low-Dye taping with hypoallergenic tape. Exercise plan: calf and plantar fascia stretches, heel raises on a step, every other day. Footwear advice: running shoes with 8 to 10 mm drop, work shoes with a firm heel counter. Resume running after two weeks of pain-free walking, increasing by no more than 10% per week. Reduce ibuprofen, discuss with GP. Reassess after six weeks. If insufficient improvement after three months: referral via the GP to sports medicine or physical and rehabilitation medicine (shockwave therapy). Safety-net advice: sudden sharp pain with swelling beneath the heel, pain at rest or at night, tingling. Follow up with FFI and NRS for first steps.",
+    "fr": "Orthèses plantaires sur mesure pour les chaussures de course et de travail : soutien médial, coque talonnière profonde, zone talonnière souple. Taping low-Dye temporaire avec une bande hypoallergénique. Programme d’exercices : étirements du mollet et du fascia plantaire, montées sur pointe sur une marche, un jour sur deux. Conseils de chaussage : chaussure de course avec un drop de 8 à 10 mm, chaussure de travail avec un contrefort ferme. Reprise de la course après deux semaines de marche indolore, progression maximale de 10 % par semaine. Réduction de l’ibuprofène, à discuter avec le médecin traitant. Réévaluation après six semaines. En l’absence d’amélioration suffisante après trois mois : orientation via le médecin traitant vers un médecin du sport ou la médecine physique (ondes de choc). Consignes de sécurité : douleur vive soudaine avec gonflement sous le talon, douleur au repos ou la nuit, fourmillements. Suivi par FFI et NRS aux premiers pas."
+  },
+  "Consultatieverslag": {
+    "en": "Consultation report",
+    "fr": "Compte rendu de consultation"
+  },
+  "Sjabloon Podologie, voor het patiëntendossier": {
+    "en": "Podiatry template, for the patient record",
+    "fr": "Modèle de podologie, pour le dossier patient"
+  },
+  "Gegenereerd": {
+    "en": "Generated",
+    "fr": "Généré"
+  },
+  "Verslag aan de huisarts": {
+    "en": "Report to the GP",
+    "fr": "Compte rendu au médecin traitant"
+  },
+  "Bevindingen, conclusie en behandelplan voor de verwijzer": {
+    "en": "Findings, conclusion and treatment plan for the referrer",
+    "fr": "Constatations, conclusion et plan de traitement pour le médecin adresseur"
+  },
+  "Zolenfiche": {
+    "en": "Orthosis specification",
+    "fr": "Fiche des orthèses plantaires"
+  },
+  "Werkopdracht voor de vervaardiging van de steunzolen": {
+    "en": "Work order for manufacturing the orthoses",
+    "fr": "Bon de fabrication des orthèses plantaires"
+  },
+  "Oefenschema": {
+    "en": "Exercise plan",
+    "fr": "Programme d’exercices"
+  },
+  "Rek- en versterkingsoefeningen met schoenadvies, voor de patiënte": {
+    "en": "Stretching and strengthening exercises with footwear advice, for the patient",
+    "fr": "Exercices d’étirement et de renforcement avec conseils de chaussage, pour la patiente"
+  },
+  "Nog niet gegenereerd": {
+    "en": "Not yet generated",
+    "fr": "Pas encore généré"
+  },
+  "Attest mutualiteit": {
+    "en": "Health insurance fund certificate",
+    "fr": "Attestation pour la mutualité"
+  },
+  "Voor terugbetaling uit de aanvullende verzekering": {
+    "en": "For reimbursement through supplementary insurance",
+    "fr": "Pour le remboursement par l’assurance complémentaire"
+  },
+  "Geachte collega, ik zag uw patiënte mevrouw Calcaneus voor pijn onder de hiel rechts sinds vier maanden. Het onderzoek past bij een plantaire fasciopathie rechts, met verhoogde pronatie en een verkorte kuitspier. We starten met steunzolen op maat, oefeningen en schoenadvies, en herevalueren na zes weken.": {
+    "en": "Dear colleague, I saw your patient Ms Calcaneus for pain beneath her right heel lasting four months. Examination is consistent with right plantar fasciopathy, with increased pronation and a tight calf muscle. We are starting custom orthoses, exercises and footwear advice, and will reassess after six weeks.",
+    "fr": "Cher confrère, chère consœur, j’ai reçu votre patiente Mme Calcaneus pour une douleur sous le talon droit depuis quatre mois. L’examen est compatible avec une fasciopathie plantaire droite, avec pronation accrue et rétraction du mollet. Nous commençons par des orthèses plantaires sur mesure, des exercices et des conseils de chaussage, avec réévaluation après six semaines."
+  },
+  "Geachte collega,": {
+    "en": "Dear colleague,",
+    "fr": "Cher confrère, chère consœur,"
+  },
+  "Ik schrijf u over uw patiënte Sara Calcaneus, geboren op 9 februari 1980, die ik recent op consultatie zag.": {
+    "en": "I am writing about your patient Sara Calcaneus, born on 9 February 1980, whom I recently saw in consultation.",
+    "fr": "Je vous écris au sujet de votre patiente Sara Calcaneus, née le 9 février 1980, que j’ai récemment vue en consultation."
+  },
+  "REDEN VOOR CONTACT Verwezen met een vermoeden van plantaire fasciitis rechts, voor steunzolen. Pijn onder de hiel rechts sinds vier maanden.": {
+    "en": "REASON FOR CONTACT Referred with suspected right plantar fasciitis, for orthoses. Pain beneath the right heel for four months.",
+    "fr": "MOTIF DE CONTACT Adressée pour suspicion de fasciite plantaire droite et réalisation d’orthèses plantaires. Douleur sous le talon droit depuis quatre mois."
+  },
+  "ANAMNESE Stekende pijn mediaal onder de hiel rechts, het ergst bij de eerste stappen 's ochtends (7/10) en na een dienst van 12 uur (6/10). Na tien minuten stappen beter (3/10). Begonnen na een toename van het loopvolume van 20 naar 35 km per week en nieuwe loopschoenen met weinig demping. Werkt als verpleegkundige op de spoedgevallen, lange diensten staand, in klompen. Twee weken rust, ijs, rekoefeningen en ibuprofen gaven telkens tijdelijk verbetering. Geen gevoelsstoornissen, geen zwelling, geen nachtpijn. Hypothyreoïdie, behandeld met levothyroxine. Neemt sinds vier maanden bijna dagelijks ibuprofen 400 mg en gebruikt diclofenacgel. Geen bloedverdunners, geen diabetes. Allergie voor kleefpleister.": {
+    "en": "HISTORY Stabbing pain medially beneath the right heel, worst on the first steps in the morning (7/10) and after a 12-hour shift (6/10). Better after ten minutes of walking (3/10). Started after increasing running volume from 20 to 35 km per week and buying new running shoes with little cushioning. Works as an emergency department nurse, long shifts standing, in clogs. Two weeks’ rest, ice, stretching exercises and ibuprofen each brought temporary improvement. No sensory disturbance, swelling or night pain. Hypothyroidism, treated with levothyroxine. Has taken ibuprofen 400 mg almost daily for four months and uses diclofenac gel. No blood thinners, no diabetes. Allergy to adhesive dressings.",
+    "fr": "ANAMNÈSE Douleur en coup d’aiguille sous la partie médiale du talon droit, maximale aux premiers pas le matin (7/10) et après un service de 12 heures (6/10). Amélioration après dix minutes de marche (3/10). Apparue après une augmentation du volume de course de 20 à 35 km par semaine et l’achat de nouvelles chaussures de course peu amortissantes. Travaille comme infirmière aux urgences, longs services debout, en sabots. Deux semaines de repos, glace, étirements et ibuprofène ont apporté une amélioration temporaire à chaque fois. Aucun trouble sensitif, gonflement ni douleur nocturne. Hypothyroïdie traitée par lévothyroxine. Prend de l’ibuprofène 400 mg presque chaque jour depuis quatre mois et utilise du gel de diclofénac. Aucun anticoagulant ni antiagrégant, pas de diabète. Allergie aux pansements adhésifs."
+  },
+  "KLINISCH ONDERZOEK Drukpijn mediaal tuberculum calcanei rechts. Windlass-test rechts positief. Dorsiflexie van de enkel met gestrekte knie rechts 5°, links 10°, met gebogen knie rechts 15°: verkorte gastrocnemius. Foot Posture Index rechts +8, links +5. Navicular drop rechts 11 mm. Squeeze-test calcaneus negatief, Tinel ter hoogte van de tarsaletunnel negatief, achillespees pijnvrij. Loopanalyse: verlengde pronatie in midstance rechts en verhoogde drukpiek mediaal onder de hiel rechts. Loopschoenen met versleten demping.": {
+    "en": "CLINICAL EXAMINATION Tenderness at the right medial calcaneal tubercle. Right Windlass test positive. Ankle dorsiflexion with the knee extended: right 5°, left 10°; with the knee bent: right 15°, indicating a tight gastrocnemius. Foot Posture Index right +8, left +5. Right navicular drop 11 mm. Calcaneal squeeze test negative, Tinel’s test at the tarsal tunnel negative, Achilles tendon pain-free. Gait analysis: prolonged pronation in right midstance and increased peak pressure medially beneath the right heel. Running shoes with worn cushioning.",
+    "fr": "EXAMEN CLINIQUE Douleur à la pression du tubercule médial du calcanéum droit. Test de Windlass positif à droite. Dorsiflexion de cheville genou tendu : droite 5°, gauche 10° ; genou fléchi : droite 15°, indiquant une rétraction du gastrocnémien. Foot Posture Index droit +8, gauche +5. Navicular drop droit 11 mm. Test de compression du calcanéum négatif, signe de Tinel au tunnel tarsien négatif, tendon d’Achille indolore. Analyse de la marche : pronation prolongée en milieu d’appui à droite et pic de pression accru sous la partie médiale du talon droit. Chaussures de course avec amorti usé."
+  },
+  "AANVULLENDE ONDERZOEKEN Echo (september 2026, via u): verdikte plantaire fascia rechts, 6,1 mm, links 3,4 mm.": {
+    "en": "FURTHER INVESTIGATIONS Ultrasound (September 2026, via you): thickened right plantar fascia, 6.1 mm, left 3.4 mm.",
+    "fr": "EXAMENS COMPLÉMENTAIRES Échographie (septembre 2026, via vous) : épaississement du fascia plantaire droit, 6,1 mm, gauche 3,4 mm."
+  },
+  "CONCLUSIE Plantaire fasciopathie rechts, met verhoogde pronatie en een verkorte gastrocnemius, uitgelokt door een snelle toename van het loopvolume, schoeisel en lange diensten staand.": {
+    "en": "CONCLUSION Right plantar fasciopathy, with increased pronation and a tight gastrocnemius, triggered by a rapid increase in running volume, footwear and long shifts standing.",
+    "fr": "CONCLUSION Fasciopathie plantaire droite, avec pronation accrue et rétraction du gastrocnémien, déclenchée par une augmentation rapide du volume de course, le chaussage et de longs services debout."
+  },
+  "BELEID Steunzolen op maat voor loop- en werkschoenen, tijdelijk taping met hypoallergene tape, een oefenschema voor rekken en versterken, en schoenadvies. Lopen pas hervatten na twee weken pijnvrij stappen, met geleidelijke opbouw. Mevrouw neemt sinds vier maanden bijna dagelijks ibuprofen: ik stelde voor dat af te bouwen en dit met u te bespreken. Herevaluatie na zes weken. Bij onvoldoende verbetering na drie maanden stel ik voor haar naar een sportarts of fysische geneeskunde te verwijzen voor shockwavetherapie. Ze weet dat ze contact moet opnemen bij een plotse scherpe pijn met zwelling onder de hiel, pijn in rust of 's nachts, of tintelingen.": {
+    "en": "PLAN Custom orthoses for running shoes and work shoes, temporary taping with hypoallergenic tape, a stretching and strengthening programme, and footwear advice. Resume running only after two weeks of pain-free walking, increasing gradually. Ms Calcaneus has taken ibuprofen almost daily for four months: I suggested reducing it and discussing this with you. Reassess after six weeks. If there is insufficient improvement after three months, I suggest referral to sports medicine or physical and rehabilitation medicine for shockwave therapy. She knows to contact us if she experiences sudden sharp pain with swelling beneath the heel, pain at rest or at night, or tingling.",
+    "fr": "CONDUITE À TENIR Orthèses plantaires sur mesure pour les chaussures de course et de travail, taping temporaire avec une bande hypoallergénique, programme d’étirement et de renforcement et conseils de chaussage. Reprise de la course uniquement après deux semaines de marche indolore, avec progression graduelle. Madame prend de l’ibuprofène presque chaque jour depuis quatre mois : je lui ai proposé de réduire sa prise et d’en discuter avec vous. Réévaluation après six semaines. En l’absence d’amélioration suffisante après trois mois, je propose de l’adresser en médecine du sport ou en médecine physique pour des ondes de choc. Elle sait qu’elle doit prendre contact en cas de douleur vive soudaine avec gonflement sous le talon, de douleur au repos ou la nuit, ou de fourmillements."
+  },
+  "Met vriendelijke groeten, Andreas Vesalius, podoloog": {
+    "en": "Kind regards, Andreas Vesalius, podiatrist",
+    "fr": "Bien confraternellement, Andreas Vesalius, podologue"
+  },
+  "Nagelingreep · dag 2": {
+    "en": "Nail procedure · day 2",
+    "fr": "Intervention unguéale · jour 2"
+  },
+  "Steunzolen + oefeningen · week 6 · FFI ingevuld": {
+    "en": "Orthoses + exercises · week 6 · FFI completed",
+    "fr": "Orthèses plantaires + exercices · semaine 6 · FFI rempli"
+  },
+  "Steunzolen + oefeningen · maand 3": {
+    "en": "Orthoses + exercises · month 3",
+    "fr": "Orthèses plantaires + exercices · mois 3"
+  },
+  "Steunzolen · week 2 gewenning": {
+    "en": "Orthoses · week 2 adaptation",
+    "fr": "Orthèses plantaires · semaine 2 d’adaptation"
+  },
+  "Meldt toenemende roodheid rond de teen en koorts (38,2 °C), twee dagen na de nagelingreep. Neemt Xarelto. Neem contact op.": {
+    "en": "Reports increasing redness around the toe and fever (38.2 °C), two days after the nail procedure. Takes Xarelto. Contact the patient.",
+    "fr": "Signale une rougeur croissante autour de l’orteil et de la fièvre (38,2 °C), deux jours après l’intervention unguéale. Prend du Xarelto. Prenez contact."
+  },
+  "Hoe gaat het met de pijn onder uw hiel bij de eerste stappen 's ochtends?": {
+    "en": "How is the pain beneath your heel on your first steps in the morning?",
+    "fr": "Comment évolue la douleur sous le talon aux premiers pas le matin ?"
+  },
+  "Veel beter. Nog een paar stappen voorzichtig, daarna lukt het.": {
+    "en": "Much better. I still need to take a few careful steps, then it’s all right.",
+    "fr": "Beaucoup mieux. Encore quelques pas prudents, puis ça va."
+  },
+  "Fijn om te horen. Hoe gaat het met de zolen en de oefeningen?": {
+    "en": "Glad to hear it. How are you getting on with the orthoses and exercises?",
+    "fr": "C’est une bonne nouvelle. Comment cela se passe-t-il avec les orthèses et les exercices ?"
+  },
+  "De zolen zitten goed in mijn nieuwe werkschoenen. De oefeningen doe ik meestal, behalve na een nachtdienst.": {
+    "en": "The orthoses fit well in my new work shoes. I usually do the exercises, except after a night shift.",
+    "fr": "Les orthèses sont bien dans mes nouvelles chaussures de travail. Je fais les exercices la plupart du temps, sauf après une garde de nuit."
+  },
+  "Is er iets dat nog niet lukt?": {
+    "en": "Is there anything you still cannot manage?",
+    "fr": "Y a-t-il quelque chose qui reste difficile ?"
+  },
+  "Blootsvoets in huis, dan voel ik het meteen. En ik durf nog niet langer dan 20 minuten te lopen.": {
+    "en": "Walking barefoot at home—I feel it straight away. And I still don’t dare run for more than 20 minutes.",
+    "fr": "Marcher pieds nus chez moi, je le sens tout de suite. Et je n’ose pas encore courir plus de 20 minutes."
+  },
+  "Heeft u een plotse scherpe pijn gehad, zwelling, of tintelingen in uw voet?": {
+    "en": "Have you had any sudden sharp pain, swelling or tingling in your foot?",
+    "fr": "Avez-vous eu une douleur vive soudaine, un gonflement ou des fourmillements dans le pied ?"
+  },
+  "Nee, niets van dat.": {
+    "en": "No, nothing like that.",
+    "fr": "Non, rien de tout cela."
+  },
+  "NRS eerste stappen (0 tot 10, lager = beter)": {
+    "en": "First-step pain NRS (0 to 10, lower = better)",
+    "fr": "NRS aux premiers pas (0 à 10, plus bas = mieux)"
+  },
+  "NRS na een dienst (0 tot 10, lager = beter)": {
+    "en": "Post-shift pain NRS (0 to 10, lower = better)",
+    "fr": "NRS après un service (0 à 10, plus bas = mieux)"
+  },
+  "FFI (0 tot 100%, lager = beter)": {
+    "en": "FFI (0 to 100%, lower = better)",
+    "fr": "FFI (0 à 100 %, plus bas = mieux)"
+  },
+  "Slaap": {
+    "en": "Sleep",
+    "fr": "Sommeil"
+  },
+  "Goed": {
+    "en": "Good",
+    "fr": "Bon"
+  },
+  "Werk": {
+    "en": "Work",
+    "fr": "Travail"
+  },
+  "Volledig, met pijn na de dienst": {
+    "en": "Full duties, pain after the shift",
+    "fr": "Activité complète, douleur après le service"
+  },
+  "Volledig, minder pijn": {
+    "en": "Full duties, less pain",
+    "fr": "Activité complète, moins de douleur"
+  },
+  "Lopen": {
+    "en": "Running",
+    "fr": "Course"
+  },
+  "Gestopt": {
+    "en": "Stopped",
+    "fr": "Arrêtée"
+  },
+  "2× 20 minuten per week": {
+    "en": "2× 20 minutes a week",
+    "fr": "2× 20 minutes par semaine"
+  },
+  "Steunzolen + oefeningen (Sara)": {
+    "en": "Orthoses + exercises (Sara)",
+    "fr": "Orthèses plantaires + exercices (Sara)"
+  },
+  "Week 2": {
+    "en": "Week 2",
+    "fr": "Semaine 2"
+  },
+  "Gewenning steunzolen": {
+    "en": "Adapting to orthoses",
+    "fr": "Adaptation aux orthèses plantaires"
+  },
+  "Past de zool in de schoen, drukplekken, blaren, draagtijd per dag": {
+    "en": "Fit in the shoe, pressure areas, blisters, daily wearing time",
+    "fr": "Adaptation dans la chaussure, points de pression, ampoules, durée de port quotidienne"
+  },
+  "Week 6": {
+    "en": "Week 6",
+    "fr": "Semaine 6"
+  },
+  "Opvolging hielpijn": {
+    "en": "Heel pain follow-up",
+    "fr": "Suivi de la douleur au talon"
+  },
+  "NRS eerste stappen en na een dienst, FFI, oefeningen gedaan, werk, lopen, open vragen, rode vlaggen": {
+    "en": "NRS on first steps and after a shift, FFI, exercises completed, work, running, open questions, red flags",
+    "fr": "NRS aux premiers pas et après un service, FFI, réalisation des exercices, travail, course, questions ouvertes, signes d’alerte"
+  },
+  "Maand 3 en 6": {
+    "en": "Months 3 and 6",
+    "fr": "Mois 3 et 6"
+  },
+  "Opvolging hielpijn + welzijn": {
+    "en": "Heel pain follow-up + well-being",
+    "fr": "Suivi de la douleur au talon + bien-être"
+  },
+  "Idem, aangevuld met EQ-5D-5L en PREM": {
+    "en": "Same, with EQ-5D-5L and PREM added",
+    "fr": "Idem, avec EQ-5D-5L et PREM en complément"
+  },
+  "Oefeningen + schoenadvies": {
+    "en": "Exercises + footwear advice",
+    "fr": "Exercices + conseils de chaussage"
+  },
+  "Week 4 en maand 3": {
+    "en": "Week 4 and month 3",
+    "fr": "Semaine 4 et mois 3"
+  },
+  "Opvolging oefentherapie": {
+    "en": "Exercise therapy follow-up",
+    "fr": "Suivi des exercices thérapeutiques"
+  },
+  "NRS, FFI, hoe vaak de oefeningen lukten, schoenen": {
+    "en": "NRS, FFI, exercise adherence, footwear",
+    "fr": "NRS, FFI, fréquence des exercices, chaussures"
+  },
+  "Nagelingreep": {
+    "en": "Nail procedure",
+    "fr": "Intervention unguéale"
+  },
+  "Dag 2": {
+    "en": "Day 2",
+    "fr": "Jour 2"
+  },
+  "Wondcontrole": {
+    "en": "Wound check",
+    "fr": "Contrôle de la plaie"
+  },
+  "Roodheid, pus, koorts, pijn, bloeding (bij bloedverdunners)": {
+    "en": "Redness, pus, fever, pain, bleeding (with blood thinners)",
+    "fr": "Rougeur, pus, fièvre, douleur, saignement (sous anticoagulants ou antiagrégants)"
+  },
+  "Week 3": {
+    "en": "Week 3",
+    "fr": "Semaine 3"
+  },
+  "Genezing": {
+    "en": "Healing",
+    "fr": "Cicatrisation"
+  },
+  "Wonde gesloten, kan de schoen weer aan, terug aan het werk": {
+    "en": "Wound closed, able to wear the shoe again, back at work",
+    "fr": "Plaie fermée, chaussure de nouveau supportée, reprise du travail"
+  },
+  "De opvolging volgt de behandeling die de podoloog kiest. Komen er later shockwavesessies via de huisarts bij, dan blijft de opvolging lopen.": {
+    "en": "Follow-up follows the treatment chosen by the podiatrist. If shockwave sessions are added later via the GP, follow-up continues.",
+    "fr": "Le suivi s’adapte au traitement choisi par le podologue. Si des séances d’ondes de choc s’ajoutent ensuite via le médecin traitant, le suivi se poursuit."
+  },
+  "Elke vragenlijst gaat de rode vlaggen opnieuw na. Bij diabetes: elke keer de vraag naar een nieuwe wonde of verkleuring.": {
+    "en": "Every questionnaire checks for red flags again. In diabetes: ask about a new wound or discolouration every time.",
+    "fr": "Chaque questionnaire recherche à nouveau les signes d’alerte. En cas de diabète : demander à chaque fois s’il y a une nouvelle plaie ou un changement de couleur."
+  },
+  "Neemt u geneesmiddelen of gebruikt u zalven? U mag gewoon een foto sturen van uw medicatieschema, een voorschrift of de doosjes.": {
+    "en": "Do you take any medicines or use any creams? You can simply send a photo of your medication schedule, a prescription or the boxes.",
+    "fr": "Prenez-vous des médicaments ou utilisez-vous des pommades ? Vous pouvez simplement envoyer une photo de votre schéma de médication, d’une ordonnance ou des boîtes."
+  },
+  "Dank u, ik heb 4 geneesmiddelen gevonden:": {
+    "en": "Thank you, I found 4 medicines:",
+    "fr": "Merci, j’ai trouvé 4 médicaments :"
+  },
+  "Ja, klopt. De Euthyrox was ik vergeten, dat is voor mijn schildklier. De ibuprofen neem ik nu bijna elke dag.": {
+    "en": "Yes, that’s right. I forgot about the Euthyrox, that’s for my thyroid. I now take the ibuprofen almost every day.",
+    "fr": "Oui, c’est exact. J’avais oublié l’Euthyrox, c’est pour ma thyroïde. Je prends maintenant l’ibuprofène presque tous les jours."
+  },
+  "Bevestigd door patiënte": {
+    "en": "Confirmed by the patient",
+    "fr": "Confirmé par la patiente"
+  },
+  "Genoteerd. Neemt u bloedverdunners, zoals Marevan, Xarelto of Eliquis?": {
+    "en": "Noted. Do you take blood thinners, such as Marevan, Xarelto or Eliquis?",
+    "fr": "C’est noté. Prenez-vous des anticoagulants, comme Marevan, Xarelto ou Eliquis ?"
+  },
+  "Ja": {
+    "en": "Yes",
+    "fr": "Oui"
+  },
+  "Bent u allergisch voor een geneesmiddel, pleister of tape?": {
+    "en": "Are you allergic to any medicine, adhesive dressing or tape?",
+    "fr": "Êtes-vous allergique à un médicament, un pansement adhésif ou une bande adhésive ?"
+  },
+  "Van gewone kleefpleisters krijg ik jeuk en rode plekken.": {
+    "en": "Ordinary adhesive dressings make my skin itchy and leave red patches.",
+    "fr": "Les pansements adhésifs ordinaires me donnent des démangeaisons et des plaques rouges."
+  },
+  "Apotheek Sint-Anna · Medicatieschema · S. Calcaneus, ° 09-02-1980": {
+    "en": "Apotheek Sint-Anna · Medication schedule · S. Calcaneus, ° 09-02-1980",
+    "fr": "Apotheek Sint-Anna · Schéma de médication · S. Calcaneus, ° 09-02-1980"
+  },
+  "Euthyrox 75 microgram tabletten": {
+    "en": "Euthyrox 75 microgram tablets",
+    "fr": "Euthyrox 75 microgrammes comprimés"
+  },
+  "1 tablet 's ochtends nuchter, 30 minuten voor het ontbijt": {
+    "en": "1 tablet in the morning on an empty stomach, 30 minutes before breakfast",
+    "fr": "1 comprimé le matin à jeun, 30 minutes avant le petit-déjeuner"
+  },
+  "Ibuprofen Sandoz 400 mg filmomhulde tabletten": {
+    "en": "Ibuprofen Sandoz 400 mg film-coated tablets",
+    "fr": "Ibuprofen Sandoz 400 mg comprimés pelliculés"
+  },
+  "1 tablet bij pijn, max. 3× per dag, bij de maaltijd": {
+    "en": "1 tablet for pain, max. 3× a day, with food",
+    "fr": "1 comprimé en cas de douleur, max. 3× par jour, au repas"
+  },
+  "Cetirizine EG 10 mg filmomhulde tabletten": {
+    "en": "Cetirizine EG 10 mg film-coated tablets",
+    "fr": "Cetirizine EG 10 mg comprimés pelliculés"
+  },
+  "1 tablet per dag, april tot juli": {
+    "en": "1 tablet a day, April to July",
+    "fr": "1 comprimé par jour, d’avril à juillet"
+  },
+  "Voltaren Emulgel 1% gel": {
+    "en": "Voltaren Emulgel 1% gel",
+    "fr": "Voltaren Emulgel 1 % gel"
+  },
+  "Dun aanbrengen op de hiel, 2 tot 3× per dag": {
+    "en": "Apply thinly to the heel, 2 to 3× a day",
+    "fr": "Appliquer en couche fine sur le talon, 2 à 3× par jour"
+  },
+  "Euthyrox": {
+    "en": "Euthyrox",
+    "fr": "Euthyrox"
+  },
+  "Levothyroxine": {
+    "en": "Levothyroxine",
+    "fr": "Lévothyroxine"
+  },
+  "75 µg": {
+    "en": "75 µg",
+    "fr": "75 µg"
+  },
+  "Tablet": {
+    "en": "Tablet",
+    "fr": "Comprimé"
+  },
+  "1× per dag, 's ochtends nuchter": {
+    "en": "1× a day, in the morning on an empty stomach",
+    "fr": "1× par jour, le matin à jeun"
+  },
+  "Hypothyreoïdie": {
+    "en": "Hypothyroidism",
+    "fr": "Hypothyroïdie"
+  },
+  "Foto in chat": {
+    "en": "Photo in chat",
+    "fr": "Photo dans le chat"
+  },
+  "Euthyrox 75 µg · 's ochtends nuchter": {
+    "en": "Euthyrox 75 µg · in the morning on an empty stomach",
+    "fr": "Euthyrox 75 µg · le matin à jeun"
+  },
+  "Ibuprofen Sandoz": {
+    "en": "Ibuprofen Sandoz",
+    "fr": "Ibuprofen Sandoz"
+  },
+  "Ibuprofen": {
+    "en": "Ibuprofen",
+    "fr": "Ibuprofène"
+  },
+  "400 mg": {
+    "en": "400 mg",
+    "fr": "400 mg"
+  },
+  "Bij pijn, max. 3× per dag (nu bijna dagelijks)": {
+    "en": "For pain, max. 3× a day (now almost daily)",
+    "fr": "En cas de douleur, max. 3× par jour (maintenant presque chaque jour)"
+  },
+  "Pijn (NSAID)": {
+    "en": "Pain (NSAID)",
+    "fr": "Douleur (AINS)"
+  },
+  "Ibuprofen 400 mg · bij pijn, max. 3× per dag": {
+    "en": "Ibuprofen 400 mg · for pain, max. 3× a day",
+    "fr": "Ibuprofen 400 mg · en cas de douleur, max. 3× par jour"
+  },
+  "Cetirizine EG": {
+    "en": "Cetirizine EG",
+    "fr": "Cetirizine EG"
+  },
+  "Cetirizine": {
+    "en": "Cetirizine",
+    "fr": "Cétirizine"
+  },
+  "10 mg": {
+    "en": "10 mg",
+    "fr": "10 mg"
+  },
+  "1× per dag, april tot juli": {
+    "en": "1× a day, April to July",
+    "fr": "1× par jour, d’avril à juillet"
+  },
+  "Hooikoorts": {
+    "en": "Hay fever",
+    "fr": "Rhume des foins"
+  },
+  "Cetirizine 10 mg · 1× per dag, april tot juli": {
+    "en": "Cetirizine 10 mg · 1× a day, April to July",
+    "fr": "Cetirizine 10 mg · 1× par jour, d’avril à juillet"
+  },
+  "Voltaren Emulgel": {
+    "en": "Voltaren Emulgel",
+    "fr": "Voltaren Emulgel"
+  },
+  "Diclofenac": {
+    "en": "Diclofenac",
+    "fr": "Diclofénac"
+  },
+  "Gel": {
+    "en": "Gel",
+    "fr": "Gel"
+  },
+  "2 tot 3× per dag op de hiel": {
+    "en": "2 to 3× a day on the heel",
+    "fr": "2 à 3× par jour sur le talon"
+  },
+  "Pijn": {
+    "en": "Pain",
+    "fr": "Douleur"
+  },
+  "Voltaren Emulgel · 2 à 3× per dag op de hiel": {
+    "en": "Voltaren Emulgel · 2 to 3× a day on the heel",
+    "fr": "Voltaren Emulgel · 2 à 3× par jour sur le talon"
+  },
+  "Geen (bevestigd in de chat)": {
+    "en": "None (confirmed in the chat)",
+    "fr": "Aucun (confirmé dans le chat)"
+  },
+  "Kleefpleister: hypoallergene tape gebruiken (chat)": {
+    "en": "Adhesive dressing: use hypoallergenic tape (chat)",
+    "fr": "Pansement adhésif : utiliser une bande hypoallergénique (chat)"
+  },
+  "use client": {
+    "en": "use client",
+    "fr": "use client"
+  },
+  "Sara Calcaneus": {
+    "en": "Sara Calcaneus",
+    "fr": "Sara Calcaneus"
+  },
+  "2 patiënten eerst naar de huisarts": {
+    "en": "2 patients referred to the GP first",
+    "fr": "2 patients orientés d’abord vers le médecin traitant"
+  },
+  "Herinnering: loop- en werkschoenen meebrengen": {
+    "en": "Reminder: bring running shoes and work shoes",
+    "fr": "Rappel : apporter les chaussures de course et de travail"
+  },
+  "Podologie": {
+    "en": "Podiatry",
+    "fr": "Podologie"
+  },
+  "Kinderpodologie": {
+    "en": "Paediatric podiatry",
+    "fr": "Podologie pédiatrique"
+  },
+  "Hielpijn": {
+    "en": "Heel pain",
+    "fr": "Douleur au talon"
+  },
+  "Podoloog": {
+    "en": "Podiatrist",
+    "fr": "Podologue"
+  },
+  "Voetsilhouet met de mediale ondersteuning en de diepe hielcup in groen": {
+    "en": "Foot outline with the medial support and deep heel cup shown in green",
+    "fr": "Silhouette du pied avec le soutien médial et la coque talonnière profonde en vert"
+  },
+  "Steunzolen voor loop- en werkschoenen": {
+    "en": "Orthoses for running shoes and work shoes",
+    "fr": "Orthèses plantaires pour les chaussures de course et de travail"
+  },
+  "Mediale ondersteuning, diepe hielcup en zachte hielzone.": {
+    "en": "Medial support, deep heel cup and soft heel zone.",
+    "fr": "Soutien médial, coque talonnière profonde et zone talonnière souple."
+  },
+  "NRS eerste stappen": {
+    "en": "First-step pain NRS",
+    "fr": "NRS aux premiers pas"
+  },
+  "NRS na een dienst": {
+    "en": "Post-shift pain NRS",
+    "fr": "NRS après un service"
+  },
+  "Hallo Andreas!": {
+    "en": "Hello Andreas!",
+    "fr": "Bonjour Andreas !"
+  },
+  "Check-in week 6": {
+    "en": "Week 6 check-in",
+    "fr": "Point à la semaine 6"
+  },
+  "Baseline → week 6": {
+    "en": "Baseline → week 6",
+    "fr": "Bilan initial → semaine 6"
+  },
+  "Meting": {
+    "en": "Measure",
+    "fr": "Mesure"
+  }
+}

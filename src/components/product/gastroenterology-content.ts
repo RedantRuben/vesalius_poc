@@ -132,6 +132,6 @@ export const GASTRO_STEPS: Record<SiteLocale, Record<ModuleKey, [string, string,
 
 export const GASTRO_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Eva Sigma, 32, prikkelbare darm · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Eva Sigma, 32, irritable bowel syndrome · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Eva Sigma, 32 ans, intestin irritable · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Eva Sigma, 32, irritable bowel syndrome · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Eva Sigma, 32 ans, intestin irritable · étape ${step} sur ${total}`,
 };

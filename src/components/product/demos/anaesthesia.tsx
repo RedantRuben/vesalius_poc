@@ -1,5 +1,7 @@
 'use client';
 
+import { useDemoText } from './demo-localization';
+
 import { motion } from 'framer-motion';
 import { APP, AppIcon } from '../app-ui';
 import {
@@ -59,27 +61,29 @@ export function AnaesthesiaTriageDemo() {
 }
 
 export function AnaesthesiaAgendaDemo() {
+  const t = useDemoText();
   return (
     <AgendaCaseDemo
       patient={FRANS}
       visits={VISITS}
       urgentInitials="CO"
-      referrals="6 patiënten beoordeeld op dossier, zonder raadpleging"
-      readyDetail="3 aandachtspunten"
+      referrals={t("6 patiënten beoordeeld op dossier, zonder raadpleging")}
+      readyDetail={t("3 aandachtspunten")}
       decision="Raadpleging bevestigd door Dr. Vesalius"
     />
   );
 }
 
 function AnaesthesiaAttention() {
+  const t = useDemoText();
   return (
     <div className="border-b border-[#E8EAEC] py-2.5">
-      <p className="mb-1.5 text-[13px] font-medium text-[#2A3A51]">Aandachtspunten voor de anesthesist</p>
+      <p className="mb-1.5 text-[13px] font-medium text-[#2A3A51]">{t("Aandachtspunten voor de anesthesist")}</p>
       <ul className="space-y-1">
         {INTAKE_ATTENTION.map(([label, detail]) => (
           <li key={label} className="flex items-start gap-2 text-[12.5px] leading-relaxed">
             <span className="mt-[7px] h-1.5 w-1.5 shrink-0 rounded-full bg-[#F59E0C]" aria-hidden="true" />
-            <span><b className="font-semibold">{label}:</b> {detail}</span>
+            <span><b className="font-semibold">{t(label)}:</b> {t(detail)}</span>
           </li>
         ))}
       </ul>
@@ -88,13 +92,14 @@ function AnaesthesiaAttention() {
 }
 
 export function AnaesthesiaPreConsultationDemo() {
+  const t = useDemoText();
   return (
     <PreConsultationCaseDemo
       patient={FRANS}
       chat={INTAKE_CHAT}
       summaries={INTAKE_SUMMARIES}
       openSections={['Ingreep', 'Inspanning', 'Slaap']}
-      highlightField="Trappen"
+      highlightField={t("Trappen")}
       revealAt={{ Ingreep: 1, Inspanning: 4 }}
       options={{ after: 3, rows: [['Mijn adem', 'Mijn hart', 'Iets anders']], selected: 'Iets anders' }}
       finalOptions={['Ja', 'Nee', 'Weet ik niet']}
@@ -108,15 +113,16 @@ export function AnaesthesiaVoiceDemo() {
 }
 
 export function AnaesthesiaScribeDemo() {
+  const t = useDemoText();
   return (
     <ScribeCaseDemo
       patient={FRANS}
       chat={SCRIBE_CHAT}
       note={SCRIBE_NOTE}
-      template="Pre-op anesthesie"
+      template={t("Pre-op anesthesie")}
       options={['Pre-op anesthesie', 'Dagchirurgie', 'Telefonische pre-op']}
-      questionnaire="Pre-op raadpleging"
-      featuredSource="Uit uw woorden · Dr. Vesalius"
+      questionnaire={t("Pre-op raadpleging")}
+      featuredSource={t("Uit uw woorden · Dr. Vesalius")}
     />
   );
 }
@@ -131,6 +137,7 @@ export function AnaesthesiaMedicationDemo() {
 const INSTRUCTION_ICONS = ['calendar', 'clock-three', 'pill', 'list-checked', 'phone'];
 
 export function AnaesthesiaDocumentDemo() {
+  const t = useDemoText();
   return (
     <DocumentCaseDemo
       patient={FRANS}
@@ -138,7 +145,7 @@ export function AnaesthesiaDocumentDemo() {
       letter={LETTER}
       letterPreview={DOCUMENTS[1][1]}
       generationOrder={[0, 1, 2]}
-      letterToggle="Toon brief aan de huisarts"
+      letterToggle={t("Toon brief aan de huisarts")}
       featuredDocument={{
         index: 2,
         title: 'Instructies voor Frans',
@@ -148,9 +155,9 @@ export function AnaesthesiaDocumentDemo() {
               <div key={title} className="flex items-start gap-2">
                 <AppIcon name={INSTRUCTION_ICONS[index]} size={14} color={APP.primary} className="mt-0.5" />
                 <div>
-                  <p className="font-semibold">{title}</p>
-                  <p>{detail}</p>
-                  {title === 'Uw medicatie' && <p className="text-[#4E5670]">Zoals besproken met Dr. Vesalius</p>}
+                  <p className="font-semibold">{t(title)}</p>
+                  <p>{t(detail)}</p>
+                  {title === 'Uw medicatie' && <p className="text-[#4E5670]">{t("Zoals besproken met Dr. Vesalius")}</p>}
                 </div>
               </div>
             ))}
@@ -164,19 +171,20 @@ export function AnaesthesiaDocumentDemo() {
 const RECOVERY_TIMELINE = ['Dag −7', 'Dag −1', 'Ingreep', 'Dag 1 na ontslag', 'Week 2'];
 
 function AnaesthesiaRecovery() {
+  const t = useDemoText();
   return (
     <div className="mb-3">
-      <ol className="mb-3 flex flex-wrap items-center gap-1.5 text-[10px]" aria-label="Opvolging rond de ingreep">
+      <ol className="mb-3 flex flex-wrap items-center gap-1.5 text-[10px]" aria-label={t("Opvolging rond de ingreep")}>
         {RECOVERY_TIMELINE.map((label) => (
           <li key={label} className={`rounded-full px-2 py-0.5 font-medium ${label === 'Ingreep' ? 'bg-[#EBF6F8] text-[#0B759F]' : 'bg-[#F4F5F8] text-[#4E5670]'}`}>
-            {label}
+            {t(label)}
           </li>
         ))}
       </ol>
       <p className="mb-1 flex justify-between gap-2 text-[11px]">
         <span className="inline-flex flex-wrap items-center gap-1.5">
-          QoR-15 <span className="text-[#949CB1]">· 0–150</span>
-          <span className="rounded-full bg-[#E9FFF7] px-1.5 py-px text-[9.5px] font-semibold text-[#1F9E6E]">↑ hoger = beter</span>
+          {t("QoR-15")}<span className="text-[#949CB1]">· 0–150</span>
+          <span className="rounded-full bg-[#E9FFF7] px-1.5 py-px text-[9.5px] font-semibold text-[#1F9E6E]">{t("↑ hoger = beter")}</span>
         </span>
         <span className="shrink-0 tabular-nums text-[#4E5670]">122 → <b className="text-[#2A3A51]">128</b></span>
       </p>
@@ -188,12 +196,13 @@ function AnaesthesiaRecovery() {
           <motion.span className="block h-full rounded-full" style={{ backgroundColor: FRANS.color }} initial={{ width: 0 }} animate={{ width: `${128 / 150 * 100}%` }} transition={{ duration: 1, delay: 0.5, ease: EASE }} />
         </span>
       </div>
-      <p className="mt-1 text-[10px] text-[#949CB1]">Baseline → week 2</p>
+      <p className="mt-1 text-[10px] text-[#949CB1]">{t("Baseline → week 2")}</p>
     </div>
   );
 }
 
 export function AnaesthesiaFollowUpDemo() {
+  const t = useDemoText();
   return (
     <FollowUpCaseDemo
       patient={FRANS}
@@ -201,14 +210,14 @@ export function AnaesthesiaFollowUpDemo() {
       initials={['DU', 'FL', 'MV', 'EP']}
       alert={{ name: 'D. Ura', detail: FOLLOW_ALERT }}
       chat={FOLLOW_CHAT}
-      checkInTitle="Check-in week 2"
+      checkInTitle={t("Check-in week 2")}
       charts={<AnaesthesiaRecovery />}
       scores={FOLLOW_SCORES}
       scoreHeaders={['Meting', 'Baseline (pre-op)', 'Dag 1 na ontslag', 'Week 2']}
       questionnaires={FOLLOW_QUESTIONNAIRES}
       planIntro={FOLLOW_PLAN_INTRO}
-      treatment="Opname (Frans)"
-      completedMoment="Dag 1 na ontslag"
+      treatment={t("Opname (Frans)")}
+      completedMoment={t("Dag 1 na ontslag")}
     />
   );
 }

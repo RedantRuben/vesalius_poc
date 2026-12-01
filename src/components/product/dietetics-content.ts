@@ -132,6 +132,6 @@ export const DIETETICS_STEPS: Record<SiteLocale, Record<ModuleKey, [string, stri
 
 export const DIETETICS_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Luc Pancreas, 58, diabetes type 2 · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Luc Pancreas, 58, type 2 diabetes · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Luc Pancreas, 58 ans, diabète de type 2 · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Luc Pancreas, 58, type 2 diabetes · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Luc Pancreas, 58 ans, diabète de type 2 · étape ${step} sur ${total}`,
 };

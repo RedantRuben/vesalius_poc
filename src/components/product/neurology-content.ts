@@ -132,6 +132,6 @@ export const NEUROLOGY_STEPS: Record<SiteLocale, Record<ModuleKey, [string, stri
 
 export const NEUROLOGY_TRAJECTORY: Record<SiteLocale, (step: number, total: number) => string> = {
   nl: (step, total) => `Voorbeeld: het traject van Eva Trigeminus, 34, chronische migraine · stap ${step} van ${total}`,
-  en: (step, total) => `Example in Dutch: Eva Trigeminus, 34, chronic migraine · step ${step} of ${total}`,
-  fr: (step, total) => `Exemple en néerlandais : Eva Trigeminus, 34 ans, migraine chronique · étape ${step} sur ${total}`,
+  en: (step, total) => `Example: Eva Trigeminus, 34, chronic migraine · step ${step} of ${total}`,
+  fr: (step, total) => `Exemple : Eva Trigeminus, 34 ans, migraine chronique · étape ${step} sur ${total}`,
 };
